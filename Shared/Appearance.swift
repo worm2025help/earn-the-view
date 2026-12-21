@@ -60,7 +60,7 @@ struct AppearanceCard: View {
 
     var body: some View {
         Card {
-            Text("Appearance").font(displayFont(26))
+            Text("Appearance").font(displayFont(26)).accessibilityAddTraits(.isHeader)
             HStack {
                 ForEach(AppearanceChoice.allCases, id: \.rawValue) { c in
                     Chip(title: c.title, on: raw == c.rawValue, id: "setup-appearance-" + c.rawValue) { raw = c.rawValue }
@@ -118,7 +118,7 @@ struct ExpiryBanner: View {
     var body: some View {
         if let n = SideloadExpiry.daysLeft, n <= 2, dismissedOn != today {
             HStack(alignment: .top, spacing: 10) {
-                Image(systemName: "exclamationmark.triangle.fill").foregroundColor(Color.etv.onWarning)
+                Image(systemName: "exclamationmark.triangle.fill").foregroundColor(Color.etv.onWarning).accessibilityHidden(true)
                 Text(SideloadExpiry.message(daysLeft: n)).font(Fonts.body(14, .semibold)).foregroundColor(Color.etv.onWarning)
                     .frame(maxWidth: .infinity, alignment: .leading)
                 Button { dismissedOn = today } label: {

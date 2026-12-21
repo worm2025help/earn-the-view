@@ -200,6 +200,9 @@ struct Band<Trailing: View>: View {
                     .frame(maxWidth: 560, alignment: .leading)
                     .contentShape(Rectangle())
                     .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
+                    .accessibilityAddTraits(.isButton)
+                    .accessibilityValue(lineOpen ? "expanded" : "collapsed")
+                    .accessibilityHint("Shows the whole sentence")
             }
         }
         .padding(.horizontal, Space.margin).padding(.top, Space.s).padding(.bottom, 40)

@@ -505,4 +505,23 @@ final class MacUITests: XCTestCase {
         app.typeKey("s", modifierFlags: [.command, .option])
         expectThere("session-window")
     }
+
+    // MARK: accessibility: every control on Today has a spoken name (4.9)
+
+    func testTodayControlsHaveLabels() {
+        startToday()
+        let prefixes = ["tick-", "weight-minus-", "weight-plus-", "day-", "easy-", "more-", "timer-"]
+        let pred = NSPredicate(format: prefixes.map { "identifier BEGINSWITH '\($0)'" }.joined(separator: " OR "))
+        let buttons = app.buttons.matching(pred)
+        wait("Today shows its tick, stepper and day buttons") { buttons.count >= 4 }
+        var unlabelled: [String] = []
+        for i in 0..<buttons.count {
+            let b = buttons.element(boundBy: i)
+            if b.label.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { unlabelled.append(b.identifier) }
+        }
+        dump("accessibility tree of Today (\(buttons.count) controls checked)")      // attached for the ci-ui branch
+        XCTAssertTrue(unlabelled.isEmpty, "buttons without an accessibility label: \(unlabelled)")
+        // the tick says what it ticks and whether it is done
+        XCTAssertFalse(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'tick-'")).firstMatch.label.isEmpty)
+    }
 }

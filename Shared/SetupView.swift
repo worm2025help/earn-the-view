@@ -35,10 +35,10 @@ struct SetupView: View {
 
     private func planCard(_ engine: PlanEngine, _ c: Config) -> some View {
         Card {
-            Text(ScreenText.setupPlanTitle).font(displayFont(26))
+            Text(ScreenText.setupPlanTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
 
             field(ScreenText.setupStartLabel) {
-                DatePicker("", selection: Binding<Date>(
+                DatePicker(ScreenText.setupStartLabel, selection: Binding<Date>(
                     get: { c.start.date() },
                     set: { model.act(.setStart(Day(date: $0))) }
                 ), displayedComponents: .date)
@@ -138,7 +138,7 @@ struct SetupView: View {
     private func whereCard(_ engine: PlanEngine) -> some View {
         let day = model.viewing
         return Card {
-            Text(ScreenText.setupWhereTitle).font(displayFont(26))
+            Text(ScreenText.setupWhereTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
             InlineText(engine.whereYouAreLine(viewing: day)).accessibilityIdentifier("setup-where")
             let hinge = engine.hingeStatus(at: day)
             Hint(hinge.text)
@@ -166,7 +166,7 @@ struct SetupView: View {
 
     private func prepCard(_ engine: PlanEngine) -> some View {
         Card {
-            Text(TodayText.preStartTitle).font(displayFont(26))
+            Text(TodayText.preStartTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
             ForEach(Array(Content.prepItems.enumerated()), id: \.offset) { i, p in
                 if i > 0 { Divider() }
                 HStack(alignment: .top, spacing: 12) {
@@ -197,6 +197,7 @@ struct BodyweightField: View {
             .decimalKeyboard()
             .frame(width: 110)
             .focused($focused)
+            .accessibilityLabel("Bodyweight")
             .accessibilityIdentifier("setup-bodyweight")
             .onSubmit { commit() }
             .onChange(of: focused) { f in if !f { commit() } }
@@ -223,7 +224,7 @@ struct DataCard: View {
 
     var body: some View {
         Card {
-            Text(ScreenText.dataTitle).font(displayFont(26))
+            Text(ScreenText.dataTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
             InlineText(model.storageLine)
 
             importSection
@@ -243,7 +244,7 @@ struct DataCard: View {
 
     private var importSection: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text(ScreenText.importTitle).font(displayFont(21)).padding(.top, 8)
+            Text(ScreenText.importTitle).font(displayFont(21)).padding(.top, 8).accessibilityAddTraits(.isHeader)
             InlineText(ScreenText.importHowTo, size: 15)
             Hint(ScreenText.importAccountNote)
             TextEditor(text: $importText)
@@ -253,6 +254,7 @@ struct DataCard: View {
                 .padding(4)
                 .background(Theme.bg)
                 .overlay(RoundedRectangle(cornerRadius: 8).stroke(Theme.line, lineWidth: 1))
+                .accessibilityLabel("Data to import")
                 .accessibilityIdentifier("import-text")
             ButtonRow {
                 ActionButton(title: "Paste from clipboard", small: true, id: "import-paste") { importText = Platform.clipboardString() ?? importText }
@@ -275,7 +277,7 @@ struct DataCard: View {
 
     private var exportSection: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text(ScreenText.exportTitle).font(displayFont(21)).padding(.top, 12)
+            Text(ScreenText.exportTitle).font(displayFont(21)).padding(.top, 12).accessibilityAddTraits(.isHeader)
             Hint(ScreenText.exportHint)
             ButtonRow {
                 ActionButton(title: "Copy to clipboard", small: true, id: "export-copy") {
@@ -317,7 +319,7 @@ struct ExpiryNoteCard: View {
     var body: some View {
         if let n = SideloadExpiry.daysLeft {
             Card {
-                Text("This install").font(displayFont(26))
+                Text("This install").font(displayFont(26)).accessibilityAddTraits(.isHeader)
                 Text(SideloadExpiry.message(daysLeft: n)).font(Fonts.body(17)).accessibilityIdentifier("setup-expiry")
                 Hint("Apps signed with a free Apple ID stop opening after 7 days. Reinstalling over the old copy keeps your data. Deleting the app deletes it.")
             }

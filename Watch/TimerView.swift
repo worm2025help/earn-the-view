@@ -57,6 +57,10 @@ struct TimerView: View {
             .buttonStyle(.plain)
             .accessibilityLabel(t.isRunning ? "Pause timer" : "Resume timer")
             .accessibilityValue("\(t.remainingText) left")
+            .accessibilityAddTraits(.updatesFrequently)
+            // The Crown's ±15 s has no touch equivalent but the rotor.
+            .accessibilityAction(named: "Add 15 seconds") { model.nudgeTimer(by: 15) }
+            .accessibilityAction(named: "Remove 15 seconds") { model.nudgeTimer(by: -15) }
             if !dim {
                 HStack(spacing: 8) {
                     Button { model.togglePauseTimer() } label: {
@@ -116,7 +120,8 @@ struct TimerView: View {
     private func finished(_ t: SessionTimer) -> some View {
         VStack(spacing: 8) {
             Image(systemName: "checkmark.circle.fill").font(.system(size: 40)).foregroundStyle(dim ? WT.textSecondary : WT.green)
-            Text("Done").font(Fonts.display(28)).foregroundStyle(WT.textPrimary)
+                .accessibilityHidden(true)
+            Text("Done").font(Fonts.display(28)).foregroundStyle(WT.textPrimary).accessibilityAddTraits(.isHeader)
             Text(t.spec.label).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(2)
             if !dim { Button("Close") { model.stopTimer() }.frame(minHeight: 44) }
         }
