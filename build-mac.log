@@ -1,0 +1,861 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Mac" -destination platform=macOS -derivedDataPath /Users/runner/work/_temp/dd/mac -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  EarnTheViewCore: /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore @ local
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:macOS, arch:arm64, id:b66aa7196bf9449da0a87052a616cb7709376b02, name:My Mac }
+{ platform:macOS, arch:x86_64, id:b66aa7196bf9449da0a87052a616cb7709376b02, name:My Mac }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'EarnTheView Mac' in project 'EarnTheView'
+        ➜ Explicit dependency on target 'EarnTheViewCore' in project 'EarnTheViewCore'
+    Target 'EarnTheViewCore' in project 'EarnTheViewCore'
+        ➜ Explicit dependency on target 'EarnTheViewCore' in project 'EarnTheViewCore'
+    Target 'EarnTheViewCore' in project 'EarnTheViewCore' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 08b506ea5588bd82f1a9155677461707
+Build description path: /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/XCBuildData/08b506ea5588bd82f1a9155677461707.xcbuilddata
+CreateBuildDirectory /Users/runner/work/_temp/dd/mac/Build/Products
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/mac/Build/Products
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk /Users/runner/work/_temp/dd/mac/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -o /Users/runner/work/_temp/dd/mac/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/mac/Build/Products/Debug
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/mac/Build/Products/Debug
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS/all-product-headers.yaml
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EagerLinkingTBDs/Debug
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EagerLinkingTBDs/Debug
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftConstValuesFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.LinkFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.modulemap (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.modulemap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.DependencyStaticMetadataFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.DependencyMetadataFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.DependencyMetadataFileList
+
+Copy /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/GeneratedModuleMaps/EarnTheViewCore.modulemap /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.modulemap (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.modulemap /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/GeneratedModuleMaps
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/empty-EarnTheView.plist (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/empty-EarnTheView.plist
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.SwiftConstValuesFileList (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.SwiftFileList (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.LinkFileList (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac_const_extract_protocols.json (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac-OutputFileMap.json (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView.hmap (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView.DependencyStaticMetadataFileList (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView.DependencyMetadataFileList (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-project-headers.hmap (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-own-target-headers.hmap (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-generated-files.hmap (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-all-target-headers.hmap (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-all-non-framework-target-headers.hmap (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-DebugDylibPath-normal-arm64.txt (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-DebugDylibInstallName-normal-arm64.txt (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /bin/mkdir -p /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources
+
+MkDir /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /bin/mkdir -p /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS
+
+MkDir /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /bin/mkdir -p /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents
+
+MkDir /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /bin/mkdir -p /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks
+
+SwiftDriver EarnTheViewCore normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheViewCore -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/_temp/dd/mac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/mac/Build/Products/Debug -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/dd/mac/Build/Products/Debug -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/mac/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Session.modulevalidation -package-name earntheviewcore -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Products/Debug/include -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_stddef-7DHLPSN0BFW7G82U8MGVBA5T2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/ptrcheck-87RP2D2VUFUM6CA8QCHI0JCZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/ptrauth-E4KKOZOX32L8U4DXLL3A5VPYH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_AvailabilityInternal-B6DL3NXH8ZR42OZJH1Z6NNQ0M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_stdarg-DZRIJZBWGVMJFQM3S5VZLAZEZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/SwiftShims-2GUPZ881UMW89N6SA6QEMFNUJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_stdbool-2ZF75HBYXDNQ224GWRWYNDHU5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_float-1NPEZRY79H4M31M8ODG5HKVRO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_DarwinFoundation1-2R9TIBFBT355YV6C5HUVBR9U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_SwiftConcurrencyShims-DFPWHG7J6JBX3UDLNNRPK2Z2E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_limits-IXK25H5NQHMIU3LCK1H4H7YS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_DarwinFoundation2-1TVKV2BSTLEMM2PVGZPFMUTM5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/sys_types-3VVDXG4VEXELCYB7TM2JRAKL1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_stdint-1TP3JWFAAQALOCVKY9XIFUEWR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_DarwinFoundation3-SSCISO13HOGDRHK337OZR1CN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/libDER-6KV6UUD15OKI365YK40OWCVU0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_inttypes-6W9LERSFT40RMTXTDPSXVVSAP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Darwin-AQFTJG2HL49MPDOQLX298RIQL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/libkern-7CHUL7ZTOE66GNF8WTJZ34UWT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/launch-63EA4EQI9V1Z091GIZM3N14TD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/MachO-3W9E7DEYH5QGUMO8QDQ14XGDZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/ObjectiveC-EB67OSQ3MZCHV4AVMG79LL8HC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/os_object-9LH7SC6UMDRE3H0CY0V6MT4VA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/os_workgroup-D90NH17R3713675IWU7DLK91K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Dispatch-EP70GNIEL6HW9ZSIAF5ZPU6JZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/XPC-MAGH5VZIP1SU45F5Z1J36FOK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreFoundation-2FHQ6DHXW0OIMJ1C7FSQ5TDVP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Security-7IGVTYZN73PJQMZ3Y2Z3EF6V3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CFNetwork-601QVOI9MDZNZB5D03SV22SC4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/IOKit-DA9QRSZW198KB68CPC40VPO1P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/DiskArbitration-DGGA0BRK7T6RTY0VEDPYJOPQJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreServices-AFMH32QK5NDGND24K317EBY62.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Foundation-4H3G4SFFKBAE6Q8C2W00JPRHK.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ EarnTheViewCore (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+EmitSwiftModule normal arm64 (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 Compiling\ Presentation.swift,\ ScreenText.swift,\ SessionTimer.swift,\ Store.swift,\ Sync.swift,\ Trends.swift,\ WatchToday.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Presentation.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ScreenText.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/SessionTimer.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Store.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Sync.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Trends.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/WatchToday.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Presentation.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ScreenText.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/SessionTimer.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Store.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Sync.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Trends.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/WatchToday.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 Compiling\ ActionCoding.swift,\ Actions.swift,\ AppCore.swift,\ CheckIn.swift,\ Content.generated.swift,\ ContentTypes.swift,\ Day.swift,\ DemoData.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ActionCoding.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Actions.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/AppCore.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/CheckIn.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Content.generated.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ContentTypes.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Day.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/DemoData.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ActionCoding.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Actions.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/AppCore.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/CheckIn.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Content.generated.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ContentTypes.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Day.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/DemoData.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 Compiling\ FileStore.swift,\ InlineMarkup.swift,\ JSONValue.swift,\ LiftCarry.swift,\ PlanEngine.swift,\ PlanLogic.swift,\ PlanModels.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/FileStore.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/InlineMarkup.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/JSONValue.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/LiftCarry.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanEngine.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanLogic.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanModels.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/FileStore.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/InlineMarkup.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/JSONValue.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/LiftCarry.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanEngine.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanLogic.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanModels.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for EarnTheViewCore (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftDriver\ Compilation\ Requirements EarnTheViewCore normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheViewCore -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/_temp/dd/mac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/mac/Build/Products/Debug -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/dd/mac/Build/Products/Debug -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/mac/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Session.modulevalidation -package-name earntheviewcore -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Products/Debug/include -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling FileStore.swift, InlineMarkup.swift, JSONValue.swift, LiftCarry.swift, PlanEngine.swift, PlanLogic.swift, PlanModels.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/GeneratedModuleMaps/EarnTheViewCore-Swift.h /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h -o /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/GeneratedModuleMaps/EarnTheViewCore-Swift.h
+
+Copy /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.swiftmodule/arm64-apple-macos.swiftmodule /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.swiftmodule/arm64-apple-macos.swiftdoc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftdoc (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftdoc /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.swiftmodule/arm64-apple-macos.abi.json /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.abi.json (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.abi.json /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.swiftmodule/arm64-apple-macos.abi.json
+
+Copy /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftsourceinfo (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftsourceinfo /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Presentation.swift, ScreenText.swift, SessionTimer.swift, Store.swift, Sync.swift, Trends.swift, WatchToday.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ActionCoding.swift, Actions.swift, AppCore.swift, CheckIn.swift, Content.generated.swift, ContentTypes.swift, Day.swift, DemoData.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftDriver\ Compilation EarnTheViewCore normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheViewCore -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/_temp/dd/mac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/mac/Build/Products/Debug -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /Users/runner/work/_temp/dd/mac/Build/Products/Debug -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/mac/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Session.modulevalidation -package-name earntheviewcore -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Products/Debug/include -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.o normal (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -r -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -O0 -w -L/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EagerLinkingTBDs/Debug -L/Users/runner/work/_temp/dd/mac/Build/Products/Debug -L/Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EagerLinkingTBDs/Debug -F/Users/runner/work/_temp/dd/mac/Build/Products/Debug -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -filelist /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule @/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-linker-args.resp -o /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.o
+
+MkDir /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_output/unthinned (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /bin/mkdir -p /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_output/thinned (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /bin/mkdir -p /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/earn-the-view/earn-the-view/Mac/Assets.xcassets (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/earn-the-view/earn-the-view/Mac/Assets.xcassets --compile /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --enable-on-demand-resources NO --development-region en --target-device mac --minimum-deployment-target 13.0 --platform macosx --bundle-identifier com.example.earntheview.mac --generate-swift-asset-symbols /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView Mac.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView Mac.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView Mac.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources /Users/runner/work/earn-the-view/earn-the-view/Mac/Assets.xcassets (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/earn-the-view/earn-the-view/Mac/Assets.xcassets --compile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --enable-on-demand-resources NO --development-region en --target-device mac --minimum-deployment-target 13.0 --platform macosx
+dyld[3753]: symbol '_kFigCaptionRegionDisplayAlign_Before' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigCaptionRegionDisplayAlign_After' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigCaptionRegionDisplayAlign_Center' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigCaptionTextAlign_Start' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigCaptionTextAlign_End' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigCaptionTextAlign_Center' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigCaptionTextAlign_Left' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigCaptionTextAlign_Right' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigEndpointNotification_AuthenticationSucceeded' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigEndpointNotification_iOSUIRequested' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigEndpointNotification_SiriRequested' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigEndPointNotification_EnhancedSiriParametersChanged' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigEndpointNotification_NightModeChanged' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigEndpointNotification_LimitedUIChanged' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigEndpointNotification_PerformanceReportPosted' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigEndpointNotification_UnhandledRemoteEvent' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigEndpointNotification_CarPlayTest' missing from root that overrides /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigVideoQueueNotification_NowBelowLowWaterLevel' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigVideoQueueNotification_DecodeError' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigVideoQueueNotification_Failed' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigVideoQueueNotification_ExternalProtectionStatusChanged' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigVideoQueueNotification_FlushComplete' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigVideoQueueNotification_CompletedDecodeForPreroll' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigVideoQueueNotification_FirstVideoFrameEnqueued' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_kFigVideoQueueNotification_LostDecoderState' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_OBJC_CLASS_$_FigBaseCALayer' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+dyld[3753]: symbol '_OBJC_METACLASS_$_FigBaseCALayer' missing from root that overrides /System/Library/Frameworks/MediaToolbox.framework/Versions/A/MediaToolbox. Use of that symbol in /System/Library/PrivateFrameworks/AVFCore.framework/Versions/A/AVFCore is being set to 0xBAD4007.
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView Mac.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView Mac.build/assetcatalog_output/thinned/AppIcon.icns
+/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView Mac.build/assetcatalog_output/thinned/Assets.car
+
+
+ExtractAppIntentsMetadata (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.OVowzR/Metal.xctoolchain --module-name EarnTheViewCore --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk --xcode-version 17C529 --platform-family macOS --deployment-target 13.0 --bundle-identifier earntheviewcore.EarnTheViewCore --output /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.appintents --target-triple arm64-apple-macos13.0 --binary-file /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.o --dependency-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList --metadata-file-list /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/EarnTheViewCore.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftConstValuesFileList --force --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-21 02:57:46.982 appintentsmetadataprocessor[3752:14699] Starting appintentsmetadataprocessor export
+2026-12-21 02:57:47.192 appintentsmetadataprocessor[3752:14699] Extracted no relevant App Intents symbols, skipping writing output
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.o (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheViewCore.o
+
+CpResource /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources/gifs /Users/runner/work/earn-the-view/earn-the-view/Shared/gifs (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/earn-the-view/earn-the-view/Shared/gifs /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources
+
+Ld /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/__preview.dylib normal (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -O0 -L/Users/runner/work/_temp/dd/mac/Build/Products/Debug -F/Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/_temp/dd/mac/Build/Products/Debug -install_name @rpath/EarnTheView.debug.dylib -rdynamic -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView_dependency_info.dat -o /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/__preview.dylib
+
+CpResource /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources/Fonts /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources
+
+LinkAssetCatalog /Users/runner/work/earn-the-view/earn-the-view/Mac/Assets.xcassets (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-linkAssetCatalog --thinned /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources --plist-output /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources/AppIcon.icns (in target 'EarnTheView Mac' from project 'EarnTheView')
+note: Emplaced /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources/Assets.car (in target 'EarnTheView Mac' from project 'EarnTheView')
+
+ProcessInfoPlistFile /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Info.plist /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/empty-EarnTheView.plist (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-infoPlistUtility /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/empty-EarnTheView.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/PkgInfo -expandbuildsettings -platform macosx -additionalcontentfile /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/assetcatalog_generated_info.plist -o /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Info.plist
+
+SwiftDriver EarnTheView\ Mac normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheView -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/mac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/mac/Build/Products/Debug -F /Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/dd/mac/Build/Products/Debug -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/mac/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Products/Debug/include -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/ptrauth-DBCZ3DGTCUKFKAKO783JZ51D4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/DeveloperToolsSupport-E03FL4AXAQL8B7RDA89DI3JZJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_SwiftConcurrencyShims-2GHZTMG5VBR0QHPUK1LWSGLCR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_float-1FFW7AO083MJI426WTQJPS5M8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/ptrcheck-9PJ0W7MSG08WUOWSV8DLSZKGA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_stddef-BCJN519H4Y889J0JGHMN9DX0D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_stdbool-A8A83ZJSZD1CLY17K4CDDZKYB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_AvailabilityInternal-BVQXC3TPVUCU94EOLR9IDJ3Z6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_stdarg-3REPKSVFHU44TD5K9L8LDO15D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/SwiftShims-1S8A4W1PCU5D908GR8QEXK89I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_DarwinFoundation1-62O3Z2KOOU2SCRL6L181234S5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_limits-2FZ3EA3C5UIYXFK0A65GIK6C7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_DarwinFoundation2-9PF915UYWMSW5RBMCYX83JSG2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_tgmath-D693VGI1SHPFY768DCFVKU1O4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_stdint-2D520ITHAVX1FZ0HLBMUCYHF6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/sys_types-3Y10CQKT8GUOHWZAFBU8L6Y7B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_DarwinFoundation3-DDA9DA7MOPRGTEQWP26TLROMV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/OpenGL-353UDOK46QQ1Z9L99Z4KMYAMZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/libDER-LOQREQR1HRQDEOL8W97O0ZPZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_stdatomic-B33I7NQ8C7169HAWA7YMQX9A0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_intrinsics-DJX8EIFZ3C5ZNSS6JAN48NYH1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/_Builtin_inttypes-PZ93ERAW2P70TUOVN9ZD6WWO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Darwin-NRH1O5L43C81A52VULSBOIWJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/simd-6LOXPT5DVE1CZCBI7JZ5A9UDH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/libkern-DJI78VJ09VZ71AXHHYWGMBJTB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/MachO-4GY95OO1ECCN8I50DBI1EZP7D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/launch-96N9XLUQ9KAQXP4NX03KOMD4S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CUPS-2GI18R60XMIPAFZLY7PD6D2SS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/ObjectiveC-BXBI19LVKEVYD0O4KHIUR0FG6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/os_object-5N684VK7XHVB48FZNGMQ05PE5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/os_workgroup-2XP6DR6ZQRWZHZCNSNS9PCHWG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Spatial-7JM3OR28AS6213IWOWOPK3XTN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Dispatch-3LBKO2GOPRF4Y4UGLVWCZCHS1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreFoundation-66DAB6BBWBG6956N9BE2UT4D3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/XPC-7T451FZL4HEBOW2HORLUI82K9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/os-7DSUBEJ3TKNAT1S7N7HKQACF9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Security-6GVESBMSUXVIBEZPOR7EO8JF5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/IOKit-70M4VB7HS8PSICLAQLECEFIEM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CFNetwork-29B9NXEIK4UHZ7S1TVSCU6H2W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/ColorSync-EO70A0A771LZC9EA1EVJDIO8T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreGraphics-3G5F677FBWTDHPATM66D64Y30.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/DiskArbitration-881QMXAI776JKMGFIYO4CNYYU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreServices-B0ZYU8OZVJLSCO6MKOT47GXZ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/ImageIO-93LSQMF7NP4NUOO6FC1V6E5EP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreText-43N34WDWXUIS34RH7KB3DZE6P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Foundation-3UV1LC003V3YEKO8QSQ72UG6X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreData-8KZYG7PK4AKP6S9A8NPZ9X1NZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/DataDetection-AAQCZJKKF7IOV19FFS7HJ7A7Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Accessibility-CEO04YJR874VKY9HSBNQCOHWK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/OSLog-BDOMO338SG83SGFSVL7PJ2UB2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/UniformTypeIdentifiers-DH7VXTY4STKHY1IRGYMO20UGT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/ApplicationServices-3Q485LTS0IGJM8YS9ZMAGM5K3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/IOSurface-4V82MY0Y9GGGAM26PLVDASRCY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreTransferable-7PKT6PHT731DKUP0NW1I1XAJ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Symbols-AQ72PD877LAXKXN1TQOJILLDZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Metal-7CUPMDRS0XCY0KO9FYWXE17WG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreVideo-534ZW6AN55EHS3ROJZ7JR65SL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/QuartzCore-BSFYBZKZEANPCZVGGOU6GYA20.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/CoreImage-1N3IWTMCQTH8WSCX0MKAGTI45.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/SwiftUICore-9ZWGF2V8E8EM1BEG97FMNXH2J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/AppKit-2UCMXU5V5OSGKJWLCZGAWQPW5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/SwiftUI-50QVC69HHL2ZM4SXY42OMNP1J.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ EarnTheView (in target 'EarnTheView Mac' from project 'EarnTheView')
+
+EmitSwiftModule normal arm64 (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 Compiling\ PagesView.swift,\ PlanView.swift,\ Platform.swift,\ Previews.swift,\ SafetyViews.swift,\ SetupView.swift,\ Spacing.swift,\ SummitMark.swift,\ Theme.swift,\ TickControl.swift,\ TimerBar.swift,\ TimerNotifications.swift,\ TodaySession.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/PagesView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/PlanView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Platform.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Previews.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/SafetyViews.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/SetupView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Spacing.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/SummitMark.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Theme.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TickControl.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerBar.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerNotifications.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TodaySession.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/PagesView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/PlanView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Platform.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Previews.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/SafetyViews.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/SetupView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Spacing.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/SummitMark.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Theme.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TickControl.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerBar.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerNotifications.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TodaySession.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 Compiling\ App.swift,\ AppModel.swift,\ Appearance.swift,\ CheckInView.swift,\ Colors.swift,\ DaySummaryCard.swift,\ Demo.swift,\ Fonts.swift,\ GIFDecoder.swift,\ GIFView.swift,\ ItemRow.swift,\ Metrics.swift,\ OnboardingView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/App.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/AppModel.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Appearance.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/CheckInView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Colors.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/DaySummaryCard.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Demo.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFDecoder.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/ItemRow.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Metrics.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/OnboardingView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/App.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/AppModel.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Appearance.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/CheckInView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Colors.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/DaySummaryCard.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Demo.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFDecoder.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/ItemRow.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Metrics.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/OnboardingView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 Compiling\ TodayView.swift,\ TrendCharts.swift,\ Typography.swift,\ WeekView.swift,\ BigSessionView.swift,\ GIFViewMac.swift,\ MacActions.swift,\ MacCommands.swift,\ MacRootView.swift,\ MenuBarTimer.swift,\ NowPanel.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TodayView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TrendCharts.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Typography.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/WeekView.swift /Users/runner/work/earn-the-view/earn-the-view/Mac/BigSessionView.swift /Users/runner/work/earn-the-view/earn-the-view/Mac/GIFViewMac.swift /Users/runner/work/earn-the-view/earn-the-view/Mac/MacActions.swift /Users/runner/work/earn-the-view/earn-the-view/Mac/MacCommands.swift /Users/runner/work/earn-the-view/earn-the-view/Mac/MacRootView.swift /Users/runner/work/earn-the-view/earn-the-view/Mac/MenuBarTimer.swift /Users/runner/work/earn-the-view/earn-the-view/Mac/NowPanel.swift /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TodayView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TrendCharts.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Typography.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/WeekView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Mac/BigSessionView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Mac/GIFViewMac.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Mac/MacActions.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Mac/MacCommands.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Mac/MacRootView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Mac/MenuBarTimer.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Mac/NowPanel.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for EarnTheView (in target 'EarnTheView Mac' from project 'EarnTheView')
+
+SwiftDriver\ Compilation\ Requirements EarnTheView\ Mac normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheView -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/mac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/mac/Build/Products/Debug -F /Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/dd/mac/Build/Products/Debug -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/mac/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Products/Debug/include -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling App.swift, AppModel.swift, Appearance.swift, CheckInView.swift, Colors.swift, DaySummaryCard.swift, Demo.swift, Fonts.swift, GIFDecoder.swift, GIFView.swift, ItemRow.swift, Metrics.swift, OnboardingView.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+
+SwiftDriverJobDiscovery normal arm64 Compiling PagesView.swift, PlanView.swift, Platform.swift, Previews.swift, SafetyViews.swift, SetupView.swift, Spacing.swift, SummitMark.swift, Theme.swift, TickControl.swift, TimerBar.swift, TimerNotifications.swift, TodaySession.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+
+SwiftDriverJobDiscovery normal arm64 Compiling TodayView.swift, TrendCharts.swift, Typography.swift, WeekView.swift, BigSessionView.swift, GIFViewMac.swift, MacActions.swift, MacCommands.swift, MacRootView.swift, MenuBarTimer.swift, NowPanel.swift, GeneratedAssetSymbols.swift (in target 'EarnTheView Mac' from project 'EarnTheView')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/EarnTheView-Swift.h /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView-Swift.h (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView-Swift.h -o /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/EarnTheView-Swift.h
+
+SwiftDriver\ Compilation EarnTheView\ Mac normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheView -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/mac/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/mac/Build/Products/Debug -F /Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks -F /Users/runner/work/_temp/dd/mac/Build/Products/Debug -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64 -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/mac/SDKStatCaches.noindex/macosx26.2-25C58-dc75598d0054f22ec865fa860f139d723a7ae8a47380b252078bfe6190e59ef2.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/mac/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/mac/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView\ Mac_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Products/Debug/include -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.swiftmodule/arm64-apple-macos.swiftmodule /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftmodule (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftmodule /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.swiftmodule/arm64-apple-macos.swiftdoc /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftdoc (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftdoc /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.swiftmodule/arm64-apple-macos.abi.json /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.abi.json (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.abi.json /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.swiftmodule/arm64-apple-macos.abi.json
+
+Copy /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftsourceinfo (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftsourceinfo /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Ld /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/EarnTheView.debug.dylib normal (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -O0 -L/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EagerLinkingTBDs/Debug -L/Users/runner/work/_temp/dd/mac/Build/Products/Debug -F/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EagerLinkingTBDs/Debug -F/Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/_temp/dd/mac/Build/Products/Debug -filelist /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.LinkFileList -install_name @rpath/EarnTheView.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/../Frameworks -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.swiftmodule @/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView-linker-args.resp -Wl,-no_warn_duplicate_libraries -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/EarnTheView.debug.dylib -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule @/Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheViewCore.build/Debug/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-linker-args.resp
+
+ConstructStubExecutorLinkFileList /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-ExecutorLinkFileList-normal-arm64.txt (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    construct-stub-executor-link-file-list /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/EarnTheView.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'EarnTheView Mac' from project 'EarnTheView')
+
+Ld /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/EarnTheView normal (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk -O0 -L/Users/runner/work/_temp/dd/mac/Build/Products/Debug -F/Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks -F/Users/runner/work/_temp/dd/mac/Build/Products/Debug -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/mac/Build/Products/Debug/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/../Frameworks -rdynamic -Xlinker -no_deduplicate -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/EarnTheView.debug.dylib -o /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/EarnTheView
+
+CopySwiftLibs /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/EarnTheView.debug.dylib --scan-folder /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Frameworks --scan-folder /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/PlugIns --scan-folder /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Library/SystemExtensions --scan-folder /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Extensions --platform macosx --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.OVowzR/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.3.7003.10.OVowzR/Metal.xctoolchain --module-name EarnTheView --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk --xcode-version 17C529 --platform-family macOS --deployment-target 13.0 --bundle-identifier com.example.earntheview.mac --output /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/Resources --target-triple arm64-apple-macos13.0 --binary-file /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app/Contents/MacOS/EarnTheView --dependency-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.SwiftFileList --metadata-file-list /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/EarnTheView.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/dd/mac/Build/Intermediates.noindex/EarnTheView.build/Debug/EarnTheView\ Mac.build/Objects-normal/arm64/EarnTheView.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-21 02:58:09.072 appintentsmetadataprocessor[5068:18006] Starting appintentsmetadataprocessor export
+2026-12-21 02:58:09.074 appintentsmetadataprocessor[5068:18006] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app
+
+Validate /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-validationUtility /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app -no-validate-extension -infoplist-subpath Contents/Info.plist
+
+Touch /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /usr/bin/touch -c /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app
+
+RegisterWithLaunchServices /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app (in target 'EarnTheView Mac' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister -f -R -trusted /Users/runner/work/_temp/dd/mac/Build/Products/Debug/EarnTheView.app
+
+** BUILD SUCCEEDED **
+
