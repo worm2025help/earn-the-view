@@ -189,6 +189,7 @@ final class AppModel: ObservableObject {
     }
 
     private func refreshTimerBar() {
+        if !DemoMode.isOn { TimerLiveActivity.sync(core.timer) }
         guard let t = core.timer else {
             if timerBar.display?.finished != true, timerBar.display != nil { timerBar.display = nil }
             lastAnnounced = -1
