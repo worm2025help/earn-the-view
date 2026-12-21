@@ -30,28 +30,81 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Select newest Xcode
+        id: xcode
         run: |
           X=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
           sudo xcode-select -s "$X/Contents/Developer"
           xcodebuild -version
           mkdir -p ui-out
+          echo "ver=$(xcodebuild -version | tr -c 'A-Za-z0-9.\n' '-' | tr '\n' '_')" >> "$GITHUB_OUTPUT"
+
+      # The cache is keyed on the Xcode build and the sources. The build system still re-checks every input
+      # (unchanged files get their old mtime back, changed files do not), so a stale cache cannot hide a failure.
+      - name: Restore DerivedData cache
+        id: ddcache
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/dd
+          key: dd-ui-${{ runner.os }}-${{ steps.xcode.outputs.ver }}-${{ hashFiles('EarnTheView.xcodeproj/**', 'Shared/**', 'Mac/**', 'iOS/**', 'Watch/**', 'PhoneSync/**', 'MacUITests/**', 'iOSUITests/**', 'EarnTheViewCore/Package.swift', 'EarnTheViewCore/Sources/**') }}-${{ (github.event_name == 'workflow_dispatch' && inputs.mac_only) && 'mac' || contains(github.event.head_commit.message, '[mac-only]') && 'mac' || 'all' }}
+          restore-keys: |
+            dd-ui-${{ runner.os }}-${{ steps.xcode.outputs.ver }}-
 
       - name: Allow UI automation
         run: |
           sudo automationmodetool enable-automationmode-without-authentication 2>&1 || true
           automationmodetool 2>&1 | head -5 || true
 
+      # Build the app and the test bundles once (shared DerivedData), then run each suite without rebuilding.
+      - name: Build for testing (Mac, Release)
+        id: macbuild
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          Tools/ci_cache_mtime.sh restore "$RUNNER_TEMP/dd/etv-mtimes.json"
+          xcodebuild build-for-testing -project EarnTheView.xcodeproj -scheme "EarnTheView Mac" -configuration Release \
+            -destination 'platform=macOS' -derivedDataPath "$RUNNER_TEMP/dd" \
+            -skipPackagePluginValidation -skipMacroValidation COMPILER_INDEX_STORE_ENABLE=NO \
+            CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= \
+            2>&1 | tee ui-out/xcodebuild-mac.log
+
+      - name: Build for testing (iPhone simulator)
+        id: iosbuild
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.mac_only) && !(github.event_name == 'push' && contains(github.event.head_commit.message, '[mac-only]')) }}
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          eval "$(python3 Tools/pick_sims.py)"
+          echo "iOS sim: $IOS_NAME"
+          xcodebuild build-for-testing -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" \
+            -destination "platform=iOS Simulator,name=${IOS_NAME%% /*}" -derivedDataPath "$RUNNER_TEMP/dd" \
+            -skipPackagePluginValidation -skipMacroValidation COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO \
+            2>&1 | tee ui-out/xcodebuild-ios.log
+
+      - name: Prepare DerivedData cache
+        if: always() && steps.ddcache.outputs.cache-hit != 'true'
+        run: |
+          # logs and the index store are not needed to reuse the build
+          rm -rf "$RUNNER_TEMP/dd/Logs" "$RUNNER_TEMP/dd/Index.noindex"
+          [ -d "$RUNNER_TEMP/dd/Build" ] && Tools/ci_cache_mtime.sh record "$RUNNER_TEMP/dd/etv-mtimes.json" || true
+
+      - name: Save DerivedData cache
+        if: always() && steps.ddcache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/dd
+          key: dd-ui-${{ runner.os }}-${{ steps.xcode.outputs.ver }}-${{ hashFiles('EarnTheView.xcodeproj/**', 'Shared/**', 'Mac/**', 'iOS/**', 'Watch/**', 'PhoneSync/**', 'MacUITests/**', 'iOSUITests/**', 'EarnTheViewCore/Package.swift', 'EarnTheViewCore/Sources/**') }}-${{ (github.event_name == 'workflow_dispatch' && inputs.mac_only) && 'mac' || contains(github.event.head_commit.message, '[mac-only]') && 'mac' || 'all' }}
+
       - name: Mac UI tests (Release build, like update.sh)
         id: mac
         continue-on-error: true
         run: |
           set -o pipefail
-          xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView Mac" -configuration Release \
+          xcodebuild test-without-building -project EarnTheView.xcodeproj -scheme "EarnTheView Mac" -configuration Release \
             -destination 'platform=macOS' -only-testing:MacUITests \
-            -resultBundlePath "$RUNNER_TEMP/mac.xcresult" -derivedDataPath "$RUNNER_TEMP/dd/macui" \
+            -resultBundlePath "$RUNNER_TEMP/mac.xcresult" -derivedDataPath "$RUNNER_TEMP/dd" \
             -skipPackagePluginValidation -skipMacroValidation \
             CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= \
-            2>&1 | tee ui-out/xcodebuild-mac.log
+            2>&1 | tee -a ui-out/xcodebuild-mac.log
 
       - name: iPhone UI tests (simulator)
         id: ios
@@ -62,11 +115,11 @@ jobs:
           set -o pipefail
           eval "$(python3 Tools/pick_sims.py)"
           echo "iOS sim: $IOS_NAME"
-          xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" \
+          xcodebuild test-without-building -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" \
             -destination "platform=iOS Simulator,name=${IOS_NAME%% /*}" -only-testing:iOSUITests \
-            -resultBundlePath "$RUNNER_TEMP/ios.xcresult" -derivedDataPath "$RUNNER_TEMP/dd/iosui" \
+            -resultBundlePath "$RUNNER_TEMP/ios.xcresult" -derivedDataPath "$RUNNER_TEMP/dd" \
             -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO \
-            2>&1 | tee ui-out/xcodebuild-ios.log
+            2>&1 | tee -a ui-out/xcodebuild-ios.log
 
       - name: Collect and publish results to ci-ui
         if: always()

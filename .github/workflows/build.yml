@@ -22,41 +22,93 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Select newest Xcode
+        id: xcode
         run: |
           X=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
           echo "Using $X"
           sudo xcode-select -s "$X/Contents/Developer"
           mkdir -p ci-logs
           xcodebuild -version | tee ci-logs/xcode-version.txt
+          echo "ver=$(xcodebuild -version | tr -c 'A-Za-z0-9.\n' '-' | tr '\n' '_')" >> "$GITHUB_OUTPUT"
+
+      # Caches are keyed on the Xcode build and the sources. The build system still re-checks every input
+      # (unchanged files get their old mtime back, changed files do not), so a stale cache cannot hide a failure.
+      - name: Restore SwiftPM cache
+        id: corecache
+        uses: actions/cache/restore@v4
+        with:
+          path: EarnTheViewCore/.build
+          key: core-${{ runner.os }}-${{ steps.xcode.outputs.ver }}-${{ hashFiles('EarnTheViewCore/Package.swift', 'EarnTheViewCore/Sources/**', 'EarnTheViewCore/Tests/**') }}
+          restore-keys: |
+            core-${{ runner.os }}-${{ steps.xcode.outputs.ver }}-
 
       - name: Core tests (swift test)
         id: core
         continue-on-error: true
-        run: Tools/ci_step.sh swift-test bash -c 'cd EarnTheViewCore && swift test'
+        run: |
+          Tools/ci_cache_mtime.sh restore EarnTheViewCore/.build/etv-mtimes.json
+          rc=0; Tools/ci_step.sh swift-test bash -c 'cd EarnTheViewCore && swift test' || rc=$?
+          Tools/ci_cache_mtime.sh record EarnTheViewCore/.build/etv-mtimes.json
+          exit $rc
+
+      - name: Save SwiftPM cache
+        if: always() && steps.corecache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: EarnTheViewCore/.build
+          key: core-${{ runner.os }}-${{ steps.xcode.outputs.ver }}-${{ hashFiles('EarnTheViewCore/Package.swift', 'EarnTheViewCore/Sources/**', 'EarnTheViewCore/Tests/**') }}
+
+      - name: Restore DerivedData cache
+        id: ddcache
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/dd
+          key: dd-build-${{ runner.os }}-${{ steps.xcode.outputs.ver }}-${{ hashFiles('EarnTheView.xcodeproj/**', 'Shared/**', 'Mac/**', 'iOS/**', 'Watch/**', 'PhoneSync/**', 'EarnTheViewCore/Package.swift', 'EarnTheViewCore/Sources/**') }}-${{ contains(github.event.head_commit.message, '[mac-only]') && 'mac' || 'all' }}
+          restore-keys: |
+            dd-build-${{ runner.os }}-${{ steps.xcode.outputs.ver }}-
 
       - name: Build macOS
         id: mac
         continue-on-error: true
         run: |
+          Tools/ci_cache_mtime.sh restore "$RUNNER_TEMP/dd/etv-mtimes.json"
           Tools/ci_step.sh build-mac xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Mac" \
-            -destination 'platform=macOS' -derivedDataPath "$RUNNER_TEMP/dd/mac" -skipPackagePluginValidation \
-            -skipMacroValidation CODE_SIGNING_ALLOWED=NO build
+            -destination 'platform=macOS' -derivedDataPath "$RUNNER_TEMP/dd" -skipPackagePluginValidation \
+            -skipMacroValidation COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO build
 
       - name: Build iOS (simulator SDK)
         id: ios
+        # a [mac-only] commit skips the iOS and watchOS simulator builds
+        if: ${{ !contains(github.event.head_commit.message, '[mac-only]') }}
         continue-on-error: true
         run: |
           Tools/ci_step.sh build-ios xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" \
-            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd/ios" -skipPackagePluginValidation \
-            -skipMacroValidation CODE_SIGNING_ALLOWED=NO build
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd" -skipPackagePluginValidation \
+            -skipMacroValidation COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO build
 
       - name: Build watchOS (simulator SDK)
         id: watch
+        # a [mac-only] commit skips the iOS and watchOS simulator builds
+        if: ${{ !contains(github.event.head_commit.message, '[mac-only]') }}
         continue-on-error: true
         run: |
           Tools/ci_step.sh build-watch xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Watch" \
-            -destination 'generic/platform=watchOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd/watch" -skipPackagePluginValidation \
-            -skipMacroValidation CODE_SIGNING_ALLOWED=NO build
+            -destination 'generic/platform=watchOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd" -skipPackagePluginValidation \
+            -skipMacroValidation COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO build
+
+      - name: Prepare DerivedData cache
+        if: always() && steps.ddcache.outputs.cache-hit != 'true'
+        run: |
+          # logs and the index store are not needed to reuse the build
+          rm -rf "$RUNNER_TEMP/dd/Logs" "$RUNNER_TEMP/dd/Index.noindex"
+          [ -d "$RUNNER_TEMP/dd/Build" ] && Tools/ci_cache_mtime.sh record "$RUNNER_TEMP/dd/etv-mtimes.json" || true
+
+      - name: Save DerivedData cache
+        if: always() && steps.ddcache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/dd
+          key: dd-build-${{ runner.os }}-${{ steps.xcode.outputs.ver }}-${{ hashFiles('EarnTheView.xcodeproj/**', 'Shared/**', 'Mac/**', 'iOS/**', 'Watch/**', 'PhoneSync/**', 'EarnTheViewCore/Package.swift', 'EarnTheViewCore/Sources/**') }}-${{ contains(github.event.head_commit.message, '[mac-only]') && 'mac' || 'all' }}
 
       - name: Summary and publish logs
         if: always()
@@ -104,4 +156,5 @@ jobs:
         if: always()
         run: |
           [ "${{ steps.core.outcome }}" = success ] && [ "${{ steps.mac.outcome }}" = success ] \
-            && [ "${{ steps.ios.outcome }}" = success ] && [ "${{ steps.watch.outcome }}" = success ]
+            && { [ "${{ steps.ios.outcome }}" = success ] || [ "${{ steps.ios.outcome }}" = skipped ]; } \
+            && { [ "${{ steps.watch.outcome }}" = success ] || [ "${{ steps.watch.outcome }}" = skipped ]; }

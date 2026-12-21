@@ -8,7 +8,7 @@ LOG=shots/log.txt
 say() { echo "[$(date +%H:%M:%S)] $*" | tee -a "$LOG"; }
 DD="${RUNNER_TEMP:-/tmp}/dd"
 ARGS=(-ETVDemo YES -ETVDate 2026-12-21)
-FLAGS=(-skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO)
+FLAGS=(-skipPackagePluginValidation -skipMacroValidation COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO)
 
 eval "$(python3 Tools/pick_sims.py)"
 say "iOS sim: $IOS_NAME"; say "watch sim: $WATCH_NAME"
@@ -16,8 +16,8 @@ say "iOS sim: $IOS_NAME"; say "watch sim: $WATCH_NAME"
 # ---------------------------------------------------------------- iPhone
 say "build iOS"
 xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destination 'generic/platform=iOS Simulator' \
-  -derivedDataPath "$DD/ios" "${FLAGS[@]}" build > shots/build-ios.log 2>&1 && say "iOS built" || { say "iOS BUILD FAILED"; grep -E 'error:' shots/build-ios.log | head -20 | tee -a "$LOG"; }
-IOS_APP="$DD/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app"
+  -derivedDataPath "$DD" "${FLAGS[@]}" build > shots/build-ios.log 2>&1 && say "iOS built" || { say "iOS BUILD FAILED"; grep -E 'error:' shots/build-ios.log | head -20 | tee -a "$LOG"; }
+IOS_APP="$DD/Build/Products/Debug-iphonesimulator/EarnTheView.app"
 if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
   P=$(xcrun simctl create etv-phone "$IOS_DT" "$IOS_RT") && xcrun simctl boot "$P" && xcrun simctl bootstatus "$P" -b >/dev/null 2>&1
   xcrun simctl status_bar "$P" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularMode active --cellularBars 4 --wifiBars 3 >/dev/null 2>&1
@@ -55,8 +55,8 @@ fi
 # ---------------------------------------------------------------- Watch
 say "build watch"
 xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Watch" -destination 'generic/platform=watchOS Simulator' \
-  -derivedDataPath "$DD/watch" "${FLAGS[@]}" build > shots/build-watch.log 2>&1 && say "watch built" || { say "watch BUILD FAILED"; grep -E 'error:' shots/build-watch.log | head -20 | tee -a "$LOG"; }
-WATCH_APP=$(ls -d "$DD"/watch/Build/Products/Debug-watchsimulator/*.app 2>/dev/null | head -1)
+  -derivedDataPath "$DD" "${FLAGS[@]}" build > shots/build-watch.log 2>&1 && say "watch built" || { say "watch BUILD FAILED"; grep -E 'error:' shots/build-watch.log | head -20 | tee -a "$LOG"; }
+WATCH_APP=$(ls -d "$DD"/Build/Products/Debug-watchsimulator/*.app 2>/dev/null | head -1)
 if [ -n "$WATCH_APP" ] && [ -n "$WATCH_DT" ]; then
   W=$(xcrun simctl create etv-watch "$WATCH_DT" "$WATCH_RT") && xcrun simctl boot "$W" && xcrun simctl bootstatus "$W" -b >/dev/null 2>&1
   xcrun simctl install "$W" "$WATCH_APP" >> "$LOG" 2>&1 && say "watch installed"
@@ -79,8 +79,8 @@ fi
 # ---------------------------------------------------------------- Mac
 say "build mac"
 xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Mac" -destination 'platform=macOS' \
-  -derivedDataPath "$DD/mac" "${FLAGS[@]}" build > shots/build-mac.log 2>&1 && say "mac built" || { say "mac BUILD FAILED"; grep -E 'error:' shots/build-mac.log | head -20 | tee -a "$LOG"; }
-MAC_APP="$DD/mac/Build/Products/Debug/EarnTheView.app"
+  -derivedDataPath "$DD" "${FLAGS[@]}" build > shots/build-mac.log 2>&1 && say "mac built" || { say "mac BUILD FAILED"; grep -E 'error:' shots/build-mac.log | head -20 | tee -a "$LOG"; }
+MAC_APP="$DD/Build/Products/Debug/EarnTheView.app"
 if [ -d "$MAC_APP" ]; then
   MAC_W=1000; MAC_H=640
   mac_shot() {
