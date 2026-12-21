@@ -1,0 +1,208 @@
+Failed to synthesize event: Neither element nor any descendant has keyboard focus. Event dispatch snapshot: TextField, {{22.0, 116.0}, {110.0, 34.0}}, identifier: 'setup-bodyweight', value: 180
+Element debug description:
+Attributes: TextField, 0x102a67b80, {{22.0, 116.0}, {110.0, 34.0}}, identifier: 'setup-bodyweight', value: 180
+Element subtree:
+ →TextField, 0x102a67b80, {{22.0, 116.0}, {110.0, 34.0}}, identifier: 'setup-bodyweight', value: 180
+Path to element:
+ →Application, 0x102a63050, pid: 29850, label: 'Earn the View'
+  ↳Window (Main), 0x102a638b0, {{0.0, 0.0}, {402.0, 874.0}}
+   ↳Other, 0x102a64190, {{0.0, 0.0}, {402.0, 874.0}}
+    ↳Other, 0x102a642b0, {{0.0, 0.0}, {402.0, 874.0}}
+     ↳Other, 0x102a63ef0, {{0.0, 0.0}, {402.0, 874.0}}
+      ↳Other, 0x102a64010, {{0.0, 0.0}, {402.0, 874.0}}
+       ↳Other, 0x102a643d0, {{0.0, 0.0}, {402.0, 874.0}}
+        ↳Other, 0x102a644f0, {{0.0, 0.0}, {402.0, 874.0}}
+         ↳Other, 0x102a64610, {{0.0, 0.0}, {402.0, 874.0}}
+          ↳Other, 0x102a64730, {{0.0, 0.0}, {402.0, 874.0}}
+           ↳Other, 0x102a64850, {{0.0, 0.0}, {402.0, 874.0}}
+            ↳Other, 0x102a64970, {{0.0, 0.0}, {402.0, 874.0}}
+             ↳Other, 0x102a64a90, {{0.0, 0.0}, {402.0, 874.0}}
+              ↳Other, 0x102a64f10, {{0.0, 0.0}, {402.0, 874.0}}
+               ↳Other, 0x102a65030, {{0.0, 0.0}, {402.0, 874.0}}
+                ↳Other, 0x102a65150, {{0.0, 0.0}, {402.0, 874.0}}
+                 ↳Other, 0x102a65270, {{0.0, 0.0}, {402.0, 874.0}}
+                  ↳ScrollView, 0x102a65390, {{0.0, 0.0}, {402.0, 874.0}}
+                   ↳Other, 0x102a654b0, {{0.0, -938.0}, {402.0, 3314.0}}
+                    ↳TextField, 0x102a67b80, {{22.0, 116.0}, {110.0, 34.0}}, identifier: 'setup-bodyweight', value: 180
+Query chain:
+ →Find: Target Application 'com.example.earntheview'
+  Output: {
+    Application, 0x102cab850, pid: 29850, label: 'Earn the View'
+  }
+  ↪︎Find: Descendants matching type Any
+    Output: {
+      Window (Main), 0x102ca8f10, {{0.0, 0.0}, {402.0, 874.0}}
+      Window, 0x102aa9360, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102ca92a0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa9480, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102caa050, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa95a0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102ca8480, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102ca9620, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102caa3c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102ca80e0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa6e40, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x102caaad0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa6f60, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa8a60, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x102caa740, {{0.0, 0.0}, {402.0, 874.0}}
+      TabBar, 0x102aa7080, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar'
+      Other, 0x102aa8b80, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x102caae40, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa71a0, {{21.0, 791.0}, {360.0, 62.0}}
+      Other, 0x102aa8ca0, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x102a9d9d0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa72c0, {{21.0, 791.0}, {74.0, 54.0}}
+      Other, 0x102aa73e0, {{21.0, 791.0}, {360.0, 62.0}}
+      Other, 0x102aa8040, {{303.0, 795.0}, {74.0, 54.0}}
+      Other, 0x102aa8dc0, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x102aa9120, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x102a9d5b0, {{0.0, 0.0}, {402.0, 874.0}}
+      Button, 0x102aa7500, {{25.0, 795.0}, {74.0, 54.0}}, identifier: 'sun.max', label: 'Today'
+      Button, 0x102aa7740, {{93.1, 795.0}, {74.0, 54.0}}, identifier: 'calendar', label: 'Week'
+      Button, 0x102aa7980, {{161.2, 795.0}, {77.0, 54.0}}, identifier: 'map', label: '12 weeks'
+      Button, 0x102aa7bc0, {{232.3, 795.0}, {76.7, 54.0}}, identifier: 'checklist', label: 'Check-in'
+      Button, 0x102aa7e00, {{303.0, 795.0}, {74.0, 54.0}}, identifier: 'ellipsis.circle', label: 'More', Selected
+      Other, 0x102aa8160, {{303.0, 795.0}, {74.0, 54.0}}
+      Other, 0x102aa8ee0, {{0.0, 791.0}, {402.0, 83.0}}
+      Other, 0x102aa9240, {{0.0, 791.0}, {402.0, 83.0}}
+      NavigationBar, 0x102a9d190, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Setup'
+      Other, 0x102a9df10, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa6c00, {{0.0, 0.0}, {402.0, 874.0}}
+      Image, 0x102aa7620, {{48.0, 800.0}, {29.0, 29.3}}, identifier: 'sun.max.fill', label: 'brightness higher'
+      Image, 0x102aa7860, {{116.1, 802.3}, {29.0, 25.0}}, identifier: 'calendar', label: 'calendar'
+      Image, 0x102aa7aa0, {{185.2, 801.7}, {29.7, 26.3}}, identifier: 'map.fill', label: 'show map'
+      Image, 0x102aa7ce0, {{254.3, 801.3}, {32.0, 27.3}}, identifier: 'checklist', label: 'checklist'
+      Image, 0x102aa7f20, {{326.0, 801.3}, {27.3, 27.3}}, identifier: 'ellipsis.circle.fill', label: 'More'
+      Other, 0x102aa8280, {{303.0, 795.0}, {74.0, 54.0}}
+      Other, 0x102aa83a0, {{303.0, 795.0}, {74.0, 54.0}}
+      Other, 0x102aa9000, {{0.0, 791.0}, {402.0, 83.0}}
+      Button, 0x102a9cd70, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'More'
+      StaticText, 0x102a9ddf0, {{177.3, 73.7}, {47.0, 20.7}}, label: 'Setup'
+      Other, 0x102a9e030, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa6d20, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa84c0, {{303.0, 795.0}, {74.0, 54.0}}
+      Other, 0x102aa8940, {{303.0, 795.0}, {74.0, 54.0}}
+      Other, 0x102a9e410, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa85e0, {{303.0, 795.0}, {74.0, 54.0}}
+      Other, 0x102aa8820, {{303.0, 795.0}, {74.0, 54.0}}
+      Other, 0x102a9e530, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa8700, {{303.0, 795.0}, {74.0, 54.0}}
+      ScrollView, 0x102a9e650, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102a9e770, {{0.0, -938.0}, {402.0, 3314.0}}
+      Other, 0x102aa4fe0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa5340, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x102aa6780, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 5 pages', value: 40%
+      StaticText, 0x102a9e890, {{14.0, -930.0}, {162.3, 18.0}}, identifier: 'band-kicker', label: 'Make the plan fit your life'
+      StaticText, 0x102a9e9b0, {{14.0, -904.0}, {91.0, 53.0}}, identifier: 'screen-setup', label: 'Setup'
+      StaticText, 0x102a9ead0, {{14.0, -843.0}, {355.0, 20.3}}, label: 'Change anything here and every card updates.'
+      StaticText, 0x102a9ebf0, {{22.0, -748.7}, {84.7, 30.0}}, label: 'Your plan'
+      StaticText, 0x102a9ed10, {{22.0, -700.7}, {324.7, 20.7}}, label: 'Week 1 starts (any day; weeks run Mon–Sun)'
+      DatePicker, 0x102a9ee30, {{22.0, -674.0}, {125.0, 34.3}}, identifier: 'setup-start-date'
+      Button, 0x102a9f070, {{22.0, -633.7}, {100.3, 38.0}}, identifier: 'setup-start-today', label: 'Start today', value: off
+      Button, 0x102a9f190, {{130.3, -633.7}, {111.3, 38.0}}, identifier: 'setup-next-monday', label: 'Next Monday', value: off
+      StaticText, 0x102a9f2b0, {{22.0, -577.7}, {118.7, 20.7}}, label: 'Default hike day'
+      Button, 0x102a9f3d0, {{22.0, -551.0}, {86.0, 38.0}}, identifier: 'setup-hike-sat', label: 'Saturday', value: on, Selected
+      Button, 0x102a9f4f0, {{116.0, -551.0}, {75.7, 38.0}}, identifier: 'setup-hike-sun', label: 'Sunday', value: off
+      StaticText, 0x102a9f610, {{22.0, -507.0}, {322.3, 33.7}}, label: 'You can switch it for any single weekend from the hike card.'
+      StaticText, 0x102a9f730, {{22.0, -455.3}, {39.3, 20.7}}, label: 'Units'
+      Button, 0x102a9f850, {{22.0, -428.7}, {39.7, 38.0}}, identifier: 'setup-unit-lb', label: 'lb', value: on, Selected
+      Button, 0x102a9f970, {{69.7, -428.7}, {43.3, 38.0}}, identifier: 'setup-unit-kg', label: 'kg', value: off
+      StaticText, 0x102a9fa90, {{22.0, -372.7}, {78.0, 20.7}}, label: 'Rest timer'
+      Button, 0x102a9fbb0, {{22.0, -346.0}, {122.7, 38.0}}, identifier: 'setup-rest-on', label: 'Starts by itself', value: on, Selected
+      Button, 0x102a9fcd0, {{152.7, -346.0}, {78.7, 38.0}}, identifier: 'setup-rest-off', label: 'I start it', value: off
+      StaticText, 0x102a9fdf0, {{22.0, -302.0}, {337.3, 33.7}}, label: 'Ticking the second exercise of a pair (A2, B2) starts the 90 second rest.'
+      StaticText, 0x102a9ff10, {{22.0, -250.3}, {57.7, 20.7}}, label: 'Haptics'
+      Button, 0x102aa0030, {{22.0, -223.7}, {45.7, 38.0}}, identifier: 'setup-haptics-on', label: 'On', value: on, Selected
+      Button, 0x102aa0150, {{75.7, -223.7}, {48.3, 38.0}}, identifier: 'setup-haptics-off', label: 'Off', value: off
+      StaticText, 0x102aa0270, {{22.0, -179.7}, {320.0, 33.7}}, label: 'A tap when you tick, and a buzz at each phase of a timer.'
+      StaticText, 0x102aa0390, {{22.0, -128.0}, {90.7, 20.7}}, label: 'Timer alerts'
+      StaticText, 0x102aa04b0, {{22.0, -101.3}, {358.0, 33.7}}, label: 'Allow notifications so the rest buzzes when your phone is locked. They also reach your Watch.'
+      Button, 0x102aa05d0, {{22.0, -61.7}, {143.7, 38.0}}, identifier: 'setup-notify', label: 'Allow notifications'
+      StaticText, 0x102aa06f0, {{22.0, -5.7}, {94.0, 20.7}}, label: 'Apple Watch'
+      StaticText, 0x102aa0960, {{22.0, 21.0}, {358.0, 50.3}}, label: 'To keep a rest timer on your wrist when you lower it: on the Watch, open Settings, General, Return to Clock, Earn the View, and turn on Return to App.'
+      StaticText, 0x102aa0a80, {{22.0, 89.3}, {116.7, 20.7}}, label: 'Bodyweight (lb)'
+      TextField, 0x102aa0ba0, {{22.0, 116.0}, {110.0, 34.0}}, identifier: 'setup-bodyweight', value: 180
+      StaticText, 0x102aa0cc0, {{22.0, 156.0}, {280.7, 33.7}}, label: 'Used for vest percentages and the Stage 3 hinge target.'
+      StaticText, 0x102aa0de0, {{22.0, 207.7}, {153.0, 20.7}}, label: 'The 10: hold pyramid'
+      Button, 0x102aa0f00, {{22.0, 234.3}, {62.7, 38.0}}, identifier: 'setup-pyr-off', label: '5, 3, 1', value: on, Selected
+      Button, 0x102aa1020, {{92.7, 234.3}, {66.0, 38.0}}, identifier: 'setup-pyr-on', label: '6, 4, 2', value: off
+      StaticText, 0x102aa1140, {{22.0, 278.3}, {248.0, 17.0}}, label: 'Progress by adding reps, not seconds.'
+      StaticText, 0x102aa1260, {{22.0, 335.3}, {130.7, 30.0}}, label: 'Where you are'
+      StaticText, 0x102aa1380, {{22.0, 375.3}, {276.3, 38.3}}, identifier: 'setup-where', label: 'Hinge stage 1. Runs 0 week(s) behind the calendar.'
+      StaticText, 0x102aa14a0, {{22.0, 423.7}, {259.0, 17.0}}, label: 'Hinge stage 1, on the calendar: Stage 1. '
+      Button, 0x102aa15c0, {{22.0, 450.7}, {104.0, 38.0}}, identifier: 'hinge-back', label: 'Back a stage', Disabled
+      Button, 0x102aa16e0, {{134.0, 450.7}, {124.7, 38.0}}, identifier: 'hinge-up', label: 'Move up a stage'
+      StaticText, 0x102aa1800, {{22.0, 498.7}, {193.0, 17.0}}, identifier: 'run-status', label: 'Your runs are on the calendar.'
+      Button, 0x102aa1920, {{22.0, 523.7}, {198.7, 38.0}}, identifier: 'run-repeat', label: 'Repeat this level next week'
+      Button, 0x102aa1a40, {{22.0, 569.7}, {166.0, 38.0}}, identifier: 'run-drop', label: 'Drop back a week now'
+      StaticText, 0x102aa0810, {{22.0, 647.7}, {126.3, 30.0}}, label: 'Before Week 1'
+      Button, 0x102aa1d80, {{22.0, 693.7}, {56.0, 56.0}}, identifier: 'prep-0', label: 'Done: Buy microspikes.', value: not done
+      StaticText, 0x102aa1fc0, {{90.0, 693.7}, {135.7, 20.3}}, label: 'Buy microspikes.'
+      StaticText, 0x102aa20e0, {{90.0, 716.0}, {262.3, 54.0}}, label: 'Ice is the hazard most likely to end a season early, and traction devices cut winter falls.'
+      Button, 0x102aa2200, {{22.0, 802.3}, {56.0, 56.0}}, identifier: 'prep-1', label: 'Done: Make three Hevy routines for Block 1: Monday, Wednesday and Friday.', value: not done
+      StaticText, 0x102aa2440, {{90.0, 802.3}, {281.7, 40.7}}, label: 'Make three Hevy routines for Block 1: Monday, Wednesday and Friday.'
+      StaticText, 0x102aa2560, {{90.0, 845.0}, {258.3, 36.0}}, label: 'A routine that’s already built removes every decision at the gym.'
+      Button, 0x102aa2680, {{22.0, 913.3}, {56.0, 56.0}}, identifier: 'prep-2', label: 'Done: Save two Apple Watch Custom Workouts: “Run/walk” and “Thursday intervals”.', value: not done
+      StaticText, 0x102aa28c0, {{90.0, 913.3}, {247.0, 61.0}}, label: 'Save two Apple Watch Custom Workouts: “Run/walk” and “Thursday intervals”.'
+      StaticText, 0x102aa29e0, {{90.0, 976.3}, {289.3, 36.0}}, label: 'The watch taps you through every switch, so you never watch a clock.'
+      Button, 0x102aa2b00, {{22.0, 1044.7}, {56.0, 56.0}}, identifier: 'prep-3', label: 'Done: Do one gym session with your phone left in the locker, to test the watch.', value: not done
+      StaticText, 0x102aa2d40, {{90.0, 1044.7}, {275.0, 61.0}}, label: 'Do one gym session with your phone left in the locker, to test the watch.'
+      StaticText, 0x102aa2e60, {{90.0, 1107.7}, {278.7, 36.0}}, label: 'Your phone is the biggest threat to a 40-minute focus window.'
+      Button, 0x102aa2f80, {{22.0, 1176.0}, {56.0, 56.0}}, identifier: 'prep-4', label: 'Done: Agree on the walk and yoga evenings with your partner.', value: not done
+      StaticText, 0x102aa31c0, {{90.0, 1176.0}, {222.3, 40.7}}, label: 'Agree on the walk and yoga evenings with your partner.'
+      StaticText, 0x102aa32e0, {{90.0, 1218.7}, {289.0, 54.0}}, label: 'Plans made with someone else are harder to skip, and couples’ activity levels move together.'
+      Button, 0x102aa3400, {{22.0, 1305.0}, {56.0, 56.0}}, identifier: 'prep-5', label: 'Done: Do the Week 0 benchmarks (Check-in tab).', value: not done
+      StaticText, 0x102aa3640, {{90.0, 1305.0}, {286.0, 40.7}}, label: 'Do the Week 0 benchmarks (Check-in tab).'
+      StaticText, 0x102aa3760, {{90.0, 1347.7}, {264.0, 54.0}}, label: 'Without a starting point you can’t see progress, and seeing progress is what keeps you going.'
+      StaticText, 0x102aa3880, {{22.0, 1447.7}, {86.7, 30.0}}, label: 'Your data'
+      StaticText, 0x102aa39a0, {{22.0, 1487.7}, {345.7, 114.7}}, label: 'Saved on this device, in /Users/runner/Library/Developer/CoreSimulator/Devices/15ADD702-F910-4481-A923-7A030B0B44DB/data/Containers/Data/Application/AF7C35B6-B749-4F2E-9CBC-9884A8DCF7AB/tmp/etv-ui-D081284E-CDE2-4EE5-9C67-9517987B0C84.'
+      StaticText, 0x102aa3ac0, {{22.0, 1620.3}, {226.3, 25.3}}, label: 'Import data from the web app'
+      StaticText, 0x102aa3be0, {{22.0, 1653.7}, {353.7, 107.7}}, label: 'In the web app, open it in Safari, choose Develop › Show Web Inspector (turn on the Develop menu in Safari Settings › Advanced first), open the Console and run: copy(localStorage['etv-v1']). Then paste it below, or save it to a text file and choose the file. Importing replaces everything in this app.'
+      StaticText, 0x102aa3f80, {{22.0, 1769.3}, {358.0, 133.7}}, label: 'If you used the web app inside a hosted page, your data lives in your account on that service, not in the browser; that page has no export button. The page also keeps a copy in the browser when it is allowed to, so the console command may work; if it prints undefined or an empty value, the data is only in your account on that service, and the page needs an export button added before it can be moved.'
+      TextView, 0x102aa4250, {{26.0, 1915.0}, {350.0, 90.0}}, identifier: 'import-text'
+      Button, 0x102aa45b0, {{22.0, 2017.0}, {158.0, 38.0}}, identifier: 'import-paste', label: 'Paste from clipboard'
+      Button, 0x102aa1b60, {{22.0, 2063.0}, {117.0, 38.0}}, identifier: 'import-file', label: 'Choose a file…'
+      Button, 0x102aa4a40, {{22.0, 2109.0}, {207.0, 38.0}}, identifier: 'import-go', label: 'Import (replaces everything)', Disabled
+      StaticText, 0x102aa4b60, {{22.0, 2169.0}, {88.7, 25.3}}, label: 'Export data'
+      StaticText, 0x102aa4c80, {{22.0, 2202.3}, {355.0, 33.7}}, label: 'The same JSON the web app uses, so it can be loaded back into either one.'
+      Button, 0x102aa4da0, {{22.0, 2244.0}, {135.0, 38.0}}, identifier: 'export-copy', label: 'Copy to clipboard'
+      Button, 0x102aa4ec0, {{165.0, 2244.0}, {115.3, 38.0}}, identifier: 'export-file', label: 'Save to Files…'
+      Other, 0x102aa5100, {{0.0, 0.0}, {402.0, 170.8}}
+      Other, 0x102aa5220, {{0.0, 726.2}, {402.0, 147.8}}
+      Other, 0x102aa5460, {{0.0, 0.0}, {402.0, 170.8}}
+      Other, 0x102aa5fa0, {{0.0, 726.2}, {402.0, 147.8}}
+      Other, 0x102aa68a0, {{396.0, 319.7}, {3.0, 166.3}}
+      Button, 0x102a9ef50, {{22.0, -674.0}, {125.0, 34.3}}, label: 'Date Picker', value: Dec 21, 2026
+      Image, 0x102aa1ea0, {{22.0, 693.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+      Image, 0x102aa2320, {{22.0, 802.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+      Image, 0x102aa27a0, {{22.0, 913.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+      Image, 0x102aa2c20, {{22.0, 1044.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+      Image, 0x102aa30a0, {{22.0, 1176.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+      Image, 0x102aa3520, {{22.0, 1305.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+      Other, 0x102aa4370, {{343.0, 1915.0}, {30.0, 90.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+      Image, 0x102aa5580, {{-120.0, -166.0}, {642.0, 332.0}}, identifier: 'AdditionalDimmingOverlay'
+      Other, 0x102aa56a0, {{0.0, 0.0}, {402.0, 106.0}}
+      Other, 0x102aa57c0, {{0.0, 0.0}, {402.0, 170.8}}
+      Other, 0x102aa5a00, {{0.0, 0.0}, {402.0, 170.8}}
+      Other, 0x102aa5c40, {{0.0, 0.0}, {402.0, 170.8}}
+      Image, 0x102aa60c0, {{-120.0, 731.0}, {642.0, 286.0}}, identifier: 'AdditionalDimmingOverlay'
+      Other, 0x102aa61e0, {{0.0, 726.2}, {402.0, 147.8}}
+      Other, 0x102aa6420, {{0.0, 726.2}, {402.0, 147.8}}
+      Other, 0x102aa4490, {{370.0, 1976.0}, {3.0, 26.0}}
+      Other, 0x102aa58e0, {{0.0, 0.0}, {402.0, 170.8}}
+      Other, 0x102aa5b20, {{0.0, 0.0}, {402.0, 170.8}}
+      Other, 0x102aa5d60, {{0.0, 0.0}, {402.0, 170.8}}
+      Other, 0x102aa5e80, {{0.0, 0.0}, {402.0, 170.8}}
+      Other, 0x102aa6300, {{0.0, 726.2}, {402.0, 147.8}}
+      Other, 0x102aa6540, {{0.0, 726.2}, {402.0, 147.8}}
+      Other, 0x102aa6660, {{0.0, 726.2}, {402.0, 147.8}}
+    }
+    ↪︎Find: Elements matching predicate '"setup-bodyweight" IN identifiers'
+      Output: {
+        TextField, 0x102a978a0, {{22.0, 116.0}, {110.0, 34.0}}, identifier: 'setup-bodyweight', value: 180
+      }
+      ↪︎Find: First Match
+        Output: {
+          TextField, 0x102c741f0, {{22.0, 116.0}, {110.0, 34.0}}, identifier: 'setup-bodyweight', value: 180
+        }

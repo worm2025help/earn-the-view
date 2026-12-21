@@ -1,0 +1,169 @@
+Application, 0x102b05e60, pid: 29850, label: 'Earn the View' <App element pid: 29850>
+  Window (Main), 0x102b70560, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4380028896.3>
+    Other, 0x102b72270, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4378976448.4>
+      Other, 0x102b72390, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4379036336.5>
+        Other, 0x102b66120, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4380027888.6>
+          Other, 0x102b726f0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4487328496.7>
+            Other, 0x102b61490, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4382625600.8>
+              Other, 0x102b724b0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4379026880.9>
+                Other, 0x102b725d0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4379170000.11>
+                  Other, 0x102b71260, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4382708784.427>
+                    Other, 0x102b71380, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4379760464.428>
+                      Other, 0x102b714a0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4379646672.429>
+                        Other, 0x102b715c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4379433440.430>
+                          NavigationBar, 0x102b716e0, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Setup' <AX element pid: 29850, elementOrHash.elementID: 4379497328.431>
+                            Button, 0x102b71800, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'More' <AX element pid: 29850, elementOrHash.elementID: 105553141526272.494>
+                            StaticText, 0x102b71920, {{177.3, 73.7}, {47.0, 20.7}}, label: 'Setup' <AX element pid: 29850, elementOrHash.elementID: 4534868128.495>
+                          Other, 0x102b71a40, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4382901936.432>
+                            Other, 0x102b71b60, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4555133744.435>
+                              Other, 0x102b71c80, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4487123152.505>
+                                Other, 0x102b72ae0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4555772624.506>
+                                  ScrollView, 0x102b72c00, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4423677440.507>
+                                    Other, 0x102b72d20, {{0.0, -938.0}, {402.0, 3314.0}} <AX element pid: 29850, elementOrHash.elementID: 4555689376.510>
+                                      StaticText, 0x102b72e40, {{14.0, -930.0}, {162.3, 18.0}}, identifier: 'band-kicker', label: 'Make the plan fit your life' <AX element pid: 29850, elementOrHash.elementID: 4555554944.515>
+                                      StaticText, 0x102b72f60, {{14.0, -904.0}, {91.0, 53.0}}, identifier: 'screen-setup', label: 'Setup' <AX element pid: 29850, elementOrHash.elementID: 4555373696.516>
+                                      StaticText, 0x102b73080, {{14.0, -843.0}, {355.0, 20.3}}, label: 'Change anything here and every card updates.' <AX element pid: 29850, elementOrHash.elementID: 4555356784.517>
+                                      StaticText, 0x102b731a0, {{22.0, -748.7}, {84.7, 30.0}}, label: 'Your plan' <AX element pid: 29850, elementOrHash.elementID: 4555357216.518>
+                                      StaticText, 0x102b732c0, {{22.0, -700.7}, {324.7, 20.7}}, label: 'Week 1 starts (any day; weeks run Mon–Sun)' <AX element pid: 29850, elementOrHash.elementID: 4555419120.519>
+                                      DatePicker, 0x102b733e0, {{22.0, -674.0}, {125.0, 34.3}}, identifier: 'setup-start-date' <AX element pid: 29850, elementOrHash.elementID: 4555227040.520>
+                                        Button, 0x102b73500, {{22.0, -674.0}, {125.0, 34.3}}, label: 'Date Picker', value: Dec 21, 2026 <AX element pid: 29850, elementOrHash.elementID: 4555227568.594>
+                                      Button, 0x102b73620, {{22.0, -633.7}, {100.3, 38.0}}, identifier: 'setup-start-today', label: 'Start today', value: off <AX element pid: 29850, elementOrHash.elementID: 4555423200.521>
+                                      Button, 0x102b73740, {{130.3, -633.7}, {111.3, 38.0}}, identifier: 'setup-next-monday', label: 'Next Monday', value: off <AX element pid: 29850, elementOrHash.elementID: 4555445360.522>
+                                      StaticText, 0x102b73860, {{22.0, -577.7}, {118.7, 20.7}}, label: 'Default hike day' <AX element pid: 29850, elementOrHash.elementID: 4555446256.523>
+                                      Button, 0x102b73980, {{22.0, -551.0}, {86.0, 38.0}}, identifier: 'setup-hike-sat', label: 'Saturday', value: on, Selected <AX element pid: 29850, elementOrHash.elementID: 4555450544.524>
+                                      Button, 0x102b73aa0, {{116.0, -551.0}, {75.7, 38.0}}, identifier: 'setup-hike-sun', label: 'Sunday', value: off <AX element pid: 29850, elementOrHash.elementID: 4555451440.525>
+                                      StaticText, 0x102b73bc0, {{22.0, -507.0}, {322.3, 33.7}}, label: 'You can switch it for any single weekend from the hike card.' <AX element pid: 29850, elementOrHash.elementID: 4555377264.526>
+                                      StaticText, 0x102b73ce0, {{22.0, -455.3}, {39.3, 20.7}}, label: 'Units' <AX element pid: 29850, elementOrHash.elementID: 4555378048.527>
+                                      Button, 0x102b73e00, {{22.0, -428.7}, {39.7, 38.0}}, identifier: 'setup-unit-lb', label: 'lb', value: on, Selected <AX element pid: 29850, elementOrHash.elementID: 4555448208.528>
+                                      Button, 0x102b73f20, {{69.7, -428.7}, {43.3, 38.0}}, identifier: 'setup-unit-kg', label: 'kg', value: off <AX element pid: 29850, elementOrHash.elementID: 4555449104.529>
+                                      StaticText, 0x102b74040, {{22.0, -372.7}, {78.0, 20.7}}, label: 'Rest timer' <AX element pid: 29850, elementOrHash.elementID: 4555431616.530>
+                                      Button, 0x102b74160, {{22.0, -346.0}, {122.7, 38.0}}, identifier: 'setup-rest-on', label: 'Starts by itself', value: on, Selected <AX element pid: 29850, elementOrHash.elementID: 4555432400.531>
+                                      Button, 0x102b74280, {{152.7, -346.0}, {78.7, 38.0}}, identifier: 'setup-rest-off', label: 'I start it', value: off <AX element pid: 29850, elementOrHash.elementID: 4555433968.532>
+                                      StaticText, 0x102b743a0, {{22.0, -302.0}, {337.3, 33.7}}, label: 'Ticking the second exercise of a pair (A2, B2) starts the 90 second rest.' <AX element pid: 29850, elementOrHash.elementID: 4555434864.533>
+                                      StaticText, 0x102b744c0, {{22.0, -250.3}, {57.7, 20.7}}, label: 'Haptics' <AX element pid: 29850, elementOrHash.elementID: 4555436208.534>
+                                      Button, 0x102b745e0, {{22.0, -223.7}, {45.7, 38.0}}, identifier: 'setup-haptics-on', label: 'On', value: on, Selected <AX element pid: 29850, elementOrHash.elementID: 4555436992.535>
+                                      Button, 0x102b74700, {{75.7, -223.7}, {48.3, 38.0}}, identifier: 'setup-haptics-off', label: 'Off', value: off <AX element pid: 29850, elementOrHash.elementID: 4555438672.536>
+                                      StaticText, 0x102b74820, {{22.0, -179.7}, {320.0, 33.7}}, label: 'A tap when you tick, and a buzz at each phase of a timer.' <AX element pid: 29850, elementOrHash.elementID: 4555439568.537>
+                                      StaticText, 0x102b74940, {{22.0, -128.0}, {90.7, 20.7}}, label: 'Timer alerts' <AX element pid: 29850, elementOrHash.elementID: 4555440800.538>
+                                      StaticText, 0x102b74a60, {{22.0, -101.3}, {358.0, 33.7}}, label: 'Allow notifications so the rest buzzes when your phone is locked. They also reach your Watch.' <AX element pid: 29850, elementOrHash.elementID: 4555441584.539>
+                                      Button, 0x102b74b80, {{22.0, -61.7}, {143.7, 38.0}}, identifier: 'setup-notify', label: 'Allow notifications' <AX element pid: 29850, elementOrHash.elementID: 4555443376.540>
+                                      StaticText, 0x102b74ca0, {{22.0, -5.7}, {94.0, 20.7}}, label: 'Apple Watch' <AX element pid: 29850, elementOrHash.elementID: 4555458176.541>
+                                      StaticText, 0x102b74f10, {{22.0, 21.0}, {358.0, 50.3}}, label: 'To keep a rest timer on your wrist when you lower it: on the Watch, open Settings, General, Return to Clock, Earn the View, and turn on Return to App.' <AX element pid: 29850, elementOrHash.elementID: 4555458960.542>
+                                      StaticText, 0x102b75030, {{22.0, 89.3}, {116.7, 20.7}}, label: 'Bodyweight (lb)' <AX element pid: 29850, elementOrHash.elementID: 4555456768.543>
+                                      TextField, 0x102b75150, {{22.0, 116.0}, {110.0, 34.0}}, identifier: 'setup-bodyweight', value: 180 <AX element pid: 29850, elementOrHash.elementID: 4415053824.544>
+                                      StaticText, 0x102b75270, {{22.0, 156.0}, {280.7, 33.7}}, label: 'Used for vest percentages and the Stage 3 hinge target.' <AX element pid: 29850, elementOrHash.elementID: 4555417296.545>
+                                      StaticText, 0x102b75390, {{22.0, 207.7}, {153.0, 20.7}}, label: 'The 10: hold pyramid' <AX element pid: 29850, elementOrHash.elementID: 4555476960.546>
+                                      Button, 0x102b754b0, {{22.0, 234.3}, {62.7, 38.0}}, identifier: 'setup-pyr-off', label: '5, 3, 1', value: on, Selected <AX element pid: 29850, elementOrHash.elementID: 4555477744.547>
+                                      Button, 0x102b755d0, {{92.7, 234.3}, {66.0, 38.0}}, identifier: 'setup-pyr-on', label: '6, 4, 2', value: off <AX element pid: 29850, elementOrHash.elementID: 4555478640.548>
+                                      StaticText, 0x102b756f0, {{22.0, 278.3}, {248.0, 17.0}}, label: 'Progress by adding reps, not seconds.' <AX element pid: 29850, elementOrHash.elementID: 4555479536.549>
+                                      StaticText, 0x102b75810, {{22.0, 335.3}, {130.7, 30.0}}, label: 'Where you are' <AX element pid: 29850, elementOrHash.elementID: 4555480320.550>
+                                      StaticText, 0x102b75930, {{22.0, 375.3}, {276.3, 38.3}}, identifier: 'setup-where', label: 'Hinge stage 1. Runs 0 week(s) behind the calendar.' <AX element pid: 29850, elementOrHash.elementID: 4555465008.551>
+                                      StaticText, 0x102b75a50, {{22.0, 423.7}, {259.0, 17.0}}, label: 'Hinge stage 1, on the calendar: Stage 1. ' <AX element pid: 29850, elementOrHash.elementID: 4555494432.552>
+                                      Button, 0x102b75b70, {{22.0, 450.7}, {104.0, 38.0}}, identifier: 'hinge-back', label: 'Back a stage', Disabled <AX element pid: 29850, elementOrHash.elementID: 4555494864.553>
+                                      Button, 0x102b75c90, {{134.0, 450.7}, {124.7, 38.0}}, identifier: 'hinge-up', label: 'Move up a stage' <AX element pid: 29850, elementOrHash.elementID: 4555495760.554>
+                                      StaticText, 0x102b75db0, {{22.0, 498.7}, {193.0, 17.0}}, identifier: 'run-status', label: 'Your runs are on the calendar.' <AX element pid: 29850, elementOrHash.elementID: 4555496656.555>
+                                      Button, 0x102b75ed0, {{22.0, 523.7}, {198.7, 38.0}}, identifier: 'run-repeat', label: 'Repeat this level next week' <AX element pid: 29850, elementOrHash.elementID: 4555471664.556>
+                                      Button, 0x102b75ff0, {{22.0, 569.7}, {166.0, 38.0}}, identifier: 'run-drop', label: 'Drop back a week now' <AX element pid: 29850, elementOrHash.elementID: 4555473936.557>
+                                      StaticText, 0x102b74dc0, {{22.0, 647.7}, {126.3, 30.0}}, label: 'Before Week 1' <AX element pid: 29850, elementOrHash.elementID: 4555475248.558>
+                                      Button, 0x102b76330, {{22.0, 693.7}, {56.0, 56.0}}, identifier: 'prep-0', label: 'Done: Buy microspikes.', value: not done <AX element pid: 29850, elementOrHash.elementID: 4555482784.559>
+                                        Image, 0x102b76450, {{22.0, 693.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 29850, elementOrHash.elementID: 4555475680.595>
+                                      StaticText, 0x102b76570, {{90.0, 693.7}, {135.7, 20.3}}, label: 'Buy microspikes.' <AX element pid: 29850, elementOrHash.elementID: 4555484352.560>
+                                      StaticText, 0x102b76690, {{90.0, 716.0}, {262.3, 54.0}}, label: 'Ice is the hazard most likely to end a season early, and traction devices cut winter falls.' <AX element pid: 29850, elementOrHash.elementID: 4555484784.561>
+                                      Button, 0x102b767b0, {{22.0, 802.3}, {56.0, 56.0}}, identifier: 'prep-1', label: 'Done: Make three Hevy routines for Block 1: Monday, Wednesday and Friday.', value: not done <AX element pid: 29850, elementOrHash.elementID: 4555486000.562>
+                                        Image, 0x102b768d0, {{22.0, 802.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 29850, elementOrHash.elementID: 4555485568.596>
+                                      StaticText, 0x102b769f0, {{90.0, 802.3}, {281.7, 40.7}}, label: 'Make three Hevy routines for Block 1: Monday, Wednesday and Friday.' <AX element pid: 29850, elementOrHash.elementID: 4555513856.563>
+                                      StaticText, 0x102b76b10, {{90.0, 845.0}, {258.3, 36.0}}, label: 'A routine that’s already built removes every decision at the gym.' <AX element pid: 29850, elementOrHash.elementID: 4555498944.564>
+                                      Button, 0x102b76c30, {{22.0, 913.3}, {56.0, 56.0}}, identifier: 'prep-2', label: 'Done: Save two Apple Watch Custom Workouts: “Run/walk” and “Thursday intervals”.', value: not done <AX element pid: 29850, elementOrHash.elementID: 4555501056.565>
+                                        Image, 0x102b76d50, {{22.0, 913.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 29850, elementOrHash.elementID: 4555500624.597>
+                                      StaticText, 0x102b76e70, {{90.0, 913.3}, {247.0, 61.0}}, label: 'Save two Apple Watch Custom Workouts: “Run/walk” and “Thursday intervals”.' <AX element pid: 29850, elementOrHash.elementID: 4555501952.566>
+                                      StaticText, 0x102b76f90, {{90.0, 976.3}, {289.3, 36.0}}, label: 'The watch taps you through every switch, so you never watch a clock.' <AX element pid: 29850, elementOrHash.elementID: 4555503648.567>
+                                      Button, 0x102b770b0, {{22.0, 1044.7}, {56.0, 56.0}}, identifier: 'prep-3', label: 'Done: Do one gym session with your phone left in the locker, to test the watch.', value: not done <AX element pid: 29850, elementOrHash.elementID: 4555520512.568>
+                                        Image, 0x102b771d0, {{22.0, 1044.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 29850, elementOrHash.elementID: 4555520080.598>
+                                      StaticText, 0x102b772f0, {{90.0, 1044.7}, {275.0, 61.0}}, label: 'Do one gym session with your phone left in the locker, to test the watch.' <AX element pid: 29850, elementOrHash.elementID: 4555526128.569>
+                                      StaticText, 0x102b77410, {{90.0, 1107.7}, {278.7, 36.0}}, label: 'Your phone is the biggest threat to a 40-minute focus window.' <AX element pid: 29850, elementOrHash.elementID: 4555526560.570>
+                                      Button, 0x102b77530, {{22.0, 1176.0}, {56.0, 56.0}}, identifier: 'prep-4', label: 'Done: Agree on the walk and yoga evenings with your partner.', value: not done <AX element pid: 29850, elementOrHash.elementID: 4555527424.571>
+                                        Image, 0x102b77650, {{22.0, 1176.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 29850, elementOrHash.elementID: 4555526992.599>
+                                      StaticText, 0x102b77770, {{90.0, 1176.0}, {222.3, 40.7}}, label: 'Agree on the walk and yoga evenings with your partner.' <AX element pid: 29850, elementOrHash.elementID: 4555529344.572>
+                                      StaticText, 0x102b77890, {{90.0, 1218.7}, {289.0, 54.0}}, label: 'Plans made with someone else are harder to skip, and couples’ activity levels move together.' <AX element pid: 29850, elementOrHash.elementID: 4555529776.573>
+                                      Button, 0x102b779b0, {{22.0, 1305.0}, {56.0, 56.0}}, identifier: 'prep-5', label: 'Done: Do the Week 0 benchmarks (Check-in tab).', value: not done <AX element pid: 29850, elementOrHash.elementID: 4555530992.574>
+                                        Image, 0x102b77ad0, {{22.0, 1305.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 29850, elementOrHash.elementID: 4555530560.600>
+                                      StaticText, 0x102b77bf0, {{90.0, 1305.0}, {286.0, 40.7}}, label: 'Do the Week 0 benchmarks (Check-in tab).' <AX element pid: 29850, elementOrHash.elementID: 4555547616.575>
+                                      StaticText, 0x102b77d10, {{90.0, 1347.7}, {264.0, 54.0}}, label: 'Without a starting point you can’t see progress, and seeing progress is what keeps you going.' <AX element pid: 29850, elementOrHash.elementID: 4555548048.576>
+                                      StaticText, 0x102b77e30, {{22.0, 1447.7}, {86.7, 30.0}}, label: 'Your data' <AX element pid: 29850, elementOrHash.elementID: 4555585600.577>
+                                      StaticText, 0x102b77f50, {{22.0, 1487.7}, {345.7, 114.7}}, label: 'Saved on this device, in /Users/runner/Library/Developer/CoreSimulator/Devices/15ADD702-F910-4481-A923-7A030B0B44DB/data/Containers/Data/Application/AF7C35B6-B749-4F2E-9CBC-9884A8DCF7AB/tmp/etv-ui-D081284E-CDE2-4EE5-9C67-9517987B0C84.' <AX element pid: 29850, elementOrHash.elementID: 4555581776.578>
+                                      StaticText, 0x102b78070, {{22.0, 1620.3}, {226.3, 25.3}}, label: 'Import data from the web app' <AX element pid: 29850, elementOrHash.elementID: 4555591824.579>
+                                      StaticText, 0x102b78190, {{22.0, 1653.7}, {353.7, 107.7}}, label: 'In the web app, open it in Safari, choose Develop › Show Web Inspector (turn on the Develop menu in Safari Settings › Advanced first), open the Console and run: copy(localStorage['etv-v1']). Then paste it below, or save it to a text file and choose the file. Importing replaces everything in this app.' <AX element pid: 29850, elementOrHash.elementID: 4555592256.580>
+                                      StaticText, 0x102b78530, {{22.0, 1769.3}, {358.0, 133.7}}, label: 'If you used the web app inside a hosted page, your data lives in your account on that service, not in the browser; that page has no export button. The page also keeps a copy in the browser when it is allowed to, so the console command may work; if it prints undefined or an empty value, the data is only in your account on that service, and the page needs an export button added before it can be moved.' <AX element pid: 29850, elementOrHash.elementID: 4555595200.581>
+                                      TextView, 0x102b78800, {{26.0, 1915.0}, {350.0, 90.0}}, identifier: 'import-text' <AX element pid: 29850, elementOrHash.elementID: 4412939264.582>
+                                        Other, 0x102b78920, {{343.0, 1915.0}, {30.0, 90.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 29850, elementOrHash.elementID: 4534836480.601>
+                                          Other, 0x102b78a40, {{370.0, 1976.0}, {3.0, 26.0}} <AX element pid: 29850, elementOrHash.elementID: 4534836944.605>
+                                      Button, 0x102b78b60, {{22.0, 2017.0}, {158.0, 38.0}}, identifier: 'import-paste', label: 'Paste from clipboard' <AX element pid: 29850, elementOrHash.elementID: 4555607440.583>
+                                      Button, 0x102b76110, {{22.0, 2063.0}, {117.0, 38.0}}, identifier: 'import-file', label: 'Choose a file…' <AX element pid: 29850, elementOrHash.elementID: 4555610960.584>
+                                      Button, 0x102b78ff0, {{22.0, 2109.0}, {207.0, 38.0}}, identifier: 'import-go', label: 'Import (replaces everything)', Disabled <AX element pid: 29850, elementOrHash.elementID: 4555617632.585>
+                                      StaticText, 0x102b79110, {{22.0, 2169.0}, {88.7, 25.3}}, label: 'Export data' <AX element pid: 29850, elementOrHash.elementID: 4555573376.586>
+                                      StaticText, 0x102b79230, {{22.0, 2202.3}, {355.0, 33.7}}, label: 'The same JSON the web app uses, so it can be loaded back into either one.' <AX element pid: 29850, elementOrHash.elementID: 4555574160.587>
+                                      Button, 0x102b79350, {{22.0, 2244.0}, {135.0, 38.0}}, identifier: 'export-copy', label: 'Copy to clipboard' <AX element pid: 29850, elementOrHash.elementID: 4555574944.588>
+                                      Button, 0x102b79470, {{165.0, 2244.0}, {115.3, 38.0}}, identifier: 'export-file', label: 'Save to Files…' <AX element pid: 29850, elementOrHash.elementID: 4555571888.589>
+                                    Other, 0x102b79590, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4555508384.508>
+                                      Other, 0x102b796b0, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 29850, elementOrHash.elementID: 4555075440.512>
+                                      Other, 0x102b797d0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 29850, elementOrHash.elementID: 4880440400.513>
+                                    Other, 0x102b798f0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4555521952.509>
+                                      Other, 0x102b79a10, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 29850, elementOrHash.elementID: 4555654720.606>
+                                        Image, 0x102b79b30, {{-120.0, -166.0}, {642.0, 332.0}}, identifier: 'AdditionalDimmingOverlay' <AX element pid: 29850, elementOrHash.elementID: 4555722560.607>
+                                        Other, 0x102b79c50, {{0.0, 0.0}, {402.0, 106.0}} <AX element pid: 29850, elementOrHash.elementID: 4555723072.608>
+                                        Other, 0x102b79d70, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 29850, elementOrHash.elementID: 4555586272.609>
+                                          Other, 0x102b79e90, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 29850, elementOrHash.elementID: 4380946848.612>
+                                        Other, 0x102b79fb0, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 29850, elementOrHash.elementID: 4555559136.610>
+                                          Other, 0x102b7a0d0, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 29850, elementOrHash.elementID: 4880452000.613>
+                                        Other, 0x102b7a1f0, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 29850, elementOrHash.elementID: 4555561952.611>
+                                          Other, 0x102b7a310, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 29850, elementOrHash.elementID: 4555720496.614>
+                                          Other, 0x102b7a430, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 29850, elementOrHash.elementID: 4880452448.615>
+                                      Other, 0x102b7a550, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 29850, elementOrHash.elementID: 4880439840.514>
+                                        Image, 0x102b7a670, {{-120.0, 731.0}, {642.0, 286.0}}, identifier: 'AdditionalDimmingOverlay' <AX element pid: 29850, elementOrHash.elementID: 4880445408.591>
+                                        Other, 0x102b7a790, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 29850, elementOrHash.elementID: 4880440848.592>
+                                          Other, 0x102b7a8b0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 29850, elementOrHash.elementID: 4880441504.602>
+                                        Other, 0x102b7a9d0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 29850, elementOrHash.elementID: 4880442400.593>
+                                          Other, 0x102b7aaf0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 29850, elementOrHash.elementID: 4880443040.603>
+                                          Other, 0x102b7ac10, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 29850, elementOrHash.elementID: 4880458992.604>
+                                    Other, 0x102b7ad30, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 5 pages', value: 40% <AX element pid: 29850, elementOrHash.elementID: 4534841472.511>
+                                      Other, 0x102b7ae50, {{396.0, 319.7}, {3.0, 166.3}} <AX element pid: 29850, elementOrHash.elementID: 4534841936.590>
+                                    Other, 0x102b7af70, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 5 pages', value: 40% <AX element pid: 29850, elementOrHash.elementID: 4534841472.511>
+                                      Other, 0x102b7b090, {{396.0, 319.7}, {3.0, 166.3}} <AX element pid: 29850, elementOrHash.elementID: 4534841936.590>
+                          Other, 0x102b7b1b0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4382838480.433>
+                            Other, 0x102b7b2d0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4382918576.436>
+              Other, 0x102b7b3f0, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 29850, elementOrHash.elementID: 4382114624.10>
+                Other, 0x102b7b510, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4378957040.12>
+                  TabBar, 0x102b7b630, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar' <AX element pid: 29850, elementOrHash.elementID: 4382672304.15>
+                    Other, 0x102b7b750, {{21.0, 791.0}, {360.0, 62.0}} <AX element pid: 29850, elementOrHash.elementID: 4382327968.18>
+                      Other, 0x102b7b870, {{21.0, 791.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4379198352.21>
+                      Other, 0x102b7b990, {{21.0, 791.0}, {360.0, 62.0}} <AX element pid: 29850, elementOrHash.elementID: 4382035744.22>
+                        Button, 0x102b7bab0, {{25.0, 795.0}, {74.0, 54.0}}, identifier: 'sun.max', label: 'Today' <AX element pid: 29850, elementOrHash.elementID: 4420987392.27>
+                          Image, 0x102b7bbd0, {{48.0, 800.0}, {29.0, 29.3}}, identifier: 'sun.max.fill', label: 'brightness higher' <AX element pid: 29850, elementOrHash.elementID: 4379942688.38>
+                        Button, 0x102b7bcf0, {{93.1, 795.0}, {74.0, 54.0}}, identifier: 'calendar', label: 'Week' <AX element pid: 29850, elementOrHash.elementID: 4412825088.28>
+                          Image, 0x102b7be10, {{116.1, 802.3}, {29.0, 25.0}}, identifier: 'calendar', label: 'calendar' <AX element pid: 29850, elementOrHash.elementID: 4379051584.39>
+                        Button, 0x102b7bf30, {{161.2, 795.0}, {77.0, 54.0}}, identifier: 'map', label: '12 weeks' <AX element pid: 29850, elementOrHash.elementID: 4412880384.29>
+                          Image, 0x102b7c050, {{185.2, 801.7}, {29.7, 26.3}}, identifier: 'map.fill', label: 'show map' <AX element pid: 29850, elementOrHash.elementID: 4379079344.40>
+                        Button, 0x102b7c170, {{232.3, 795.0}, {76.7, 54.0}}, identifier: 'checklist', label: 'Check-in' <AX element pid: 29850, elementOrHash.elementID: 4412892160.30>
+                          Image, 0x102b7c290, {{254.3, 801.3}, {32.0, 27.3}}, identifier: 'checklist', label: 'checklist' <AX element pid: 29850, elementOrHash.elementID: 4379106960.41>
+                        Button, 0x102b7c3b0, {{303.0, 795.0}, {74.0, 54.0}}, identifier: 'ellipsis.circle', label: 'More', Selected <AX element pid: 29850, elementOrHash.elementID: 4412897280.31>
+                          Image, 0x102b7c4d0, {{326.0, 801.3}, {27.3, 27.3}}, identifier: 'ellipsis.circle.fill', label: 'More' <AX element pid: 29850, elementOrHash.elementID: 4379137344.42>
+                      Other, 0x102b7c5f0, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4382022000.23>
+                        Other, 0x102b7c710, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4382428992.32>
+                          Other, 0x102b7c830, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4382675152.43>
+                          Other, 0x102b7c950, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4382686784.44>
+                            Other, 0x102b7ca70, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4382674128.49>
+                              Other, 0x102b7cb90, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4382687792.53>
+                                Other, 0x102b7ccb0, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4382689232.57>
+                              Other, 0x102b7cdd0, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4382687248.54>
+                            Other, 0x102b7cef0, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 29850, elementOrHash.elementID: 4382669696.50>
+                Other, 0x102b7d010, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 29850, elementOrHash.elementID: 4382463296.13>
+                  Other, 0x102b7d130, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 29850, elementOrHash.elementID: 4379209264.16>
+                    Other, 0x102b7d250, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 29850, elementOrHash.elementID: 4379210944.19>
+                      Other, 0x102b7d370, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 29850, elementOrHash.elementID: 4379214032.24>
+                        Other, 0x102b7d490, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 29850, elementOrHash.elementID: 4380108416.33>
+                          Other, 0x102b7d5b0, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 29850, elementOrHash.elementID: 4380082016.45>
+                      Other, 0x102b7d6d0, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 29850, elementOrHash.elementID: 4379937984.25>
+                        Other, 0x102b7d7f0, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 29850, elementOrHash.elementID: 4380122736.34>
+  Window, 0x102b7d910, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4399601664.617>
+    Other, 0x102b7da30, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4534824800.618>
+      Other, 0x102b7db50, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 29850, elementOrHash.elementID: 4891629632.619>
