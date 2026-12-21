@@ -20,15 +20,13 @@ struct NowView: View {
     @ViewBuilder
     private func content(_ s: WatchToday) -> some View {
         if let next = s.nextUp {
-            ScrollView {
-                VStack(spacing: 6) {
-                    TimerChip()
-                    ItemCard(today: s, session: next.session, item: next.item)
-                        .id(next.item.id)
-                        .transition(dim ? .identity : .asymmetric(insertion: .move(edge: .trailing), removal: .move(edge: .leading)))
-                }
-                .padding(.horizontal, 4)
+            VStack(spacing: 4) {
+                TimerChip()
+                ItemCard(today: s, session: next.session, item: next.item)
+                    .id(next.item.id)
+                    .transition(dim ? .identity : .asymmetric(insertion: .move(edge: .trailing), removal: .move(edge: .leading)))
             }
+            .padding(.horizontal, 4)
             .animation(dim ? nil : .easeOut(duration: 0.2), value: next.item.id)
         } else {
             restState(s)
@@ -73,18 +71,8 @@ private struct ItemCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            HStack {
-                Text("\(today.done)/\(today.total)").font(Fonts.body(WatchSize.caption, .semibold))
-                if let l = item.label { Text(l).font(Fonts.body(WatchSize.caption, .semibold)) }
-            }
-            .foregroundStyle(WT.textSecondary)
-            Text(item.name).font(Fonts.display(WatchSize.itemName)).foregroundStyle(WT.textPrimary)
-                .lineLimit(2).minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
-            Text(item.dose).font(Fonts.display(WatchSize.dose)).foregroundStyle(dim ? WT.textPrimary : WT.accent)
-                .lineLimit(3).minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
-            if item.lift != nil { weightRow }
-            else if let cue = item.cue {
-                Text(cue).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).lineLimit(2)
+            ScrollView {
+                info
             }
             if let spec = item.timer, !dim {
                 Button { model.startTimer(spec) } label: {
@@ -93,10 +81,29 @@ private struct ItemCard: View {
                 }
                 .buttonStyle(.bordered)
             }
-            doneButton
+            doneButton        // pinned under the scrolling text so the one tap is always on screen
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .onAppear { weight = item.startingWeight }
+    }
+
+    private var info: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            HStack {
+                Text("\(today.done)/\(today.total)").font(Fonts.body(WatchSize.caption, .semibold))
+                if let l = item.label { Text(l).font(Fonts.body(WatchSize.caption, .semibold)) }
+            }
+            .foregroundStyle(WT.textSecondary)
+            Text(item.name).font(Fonts.display(WatchSize.itemName)).foregroundStyle(WT.textPrimary)
+                .lineLimit(3).minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
+            Text(item.dose).font(Fonts.display(WatchSize.dose)).foregroundStyle(dim ? WT.textPrimary : WT.accent)
+                .lineLimit(2).minimumScaleFactor(0.7).fixedSize(horizontal: false, vertical: true)
+            if item.lift != nil { weightRow }
+            else if let cue = item.cue {
+                Text(cue).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).lineLimit(2)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     // MARK: weight

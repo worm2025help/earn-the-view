@@ -32,7 +32,7 @@ struct TodayList: View {
                         WatchRing(fraction: s.total > 0 ? Double(s.done) / Double(s.total) : 0, size: 58, line: 8) {
                             Text("\(s.done)/\(s.total)").font(Fonts.display(17, .semibold))
                         }
-                        Text(s.weekLine).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).lineLimit(3)
+                        Text(s.weekLine.withoutDots).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).lineLimit(3)
                     }
                 }
                 .listRowBackground(Color.clear)

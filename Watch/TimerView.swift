@@ -74,6 +74,7 @@ struct TimerView: View {
                 .buttonStyle(.bordered)
             }
         }
+        .padding(.top, 16)           // clear of the sheet's close and stop buttons and the clock
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
         .focusable()
         .digitalCrownRotation($crown, from: -10_000, through: 10_000, by: 1, sensitivity: .low,
