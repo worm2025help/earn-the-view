@@ -1,0 +1,1147 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Watch" -destination "generic/platform=watchOS Simulator" -derivedDataPath /Users/runner/work/_temp/dd/watch -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  EarnTheViewCore: /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore @ local
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'EarnTheView Watch' in project 'EarnTheView'
+        ➜ Explicit dependency on target 'EarnTheViewCore' in project 'EarnTheViewCore'
+    Target 'EarnTheViewCore' in project 'EarnTheViewCore'
+        ➜ Explicit dependency on target 'EarnTheViewCore' in project 'EarnTheViewCore'
+    Target 'EarnTheViewCore' in project 'EarnTheViewCore' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/earn-the-view/earn-the-view/Watch/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 2bc29d4e6d523fe6b736f55a53c1fa4b
+Build description path: /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/XCBuildData/2bc29d4e6d523fe6b736f55a53c1fa4b.xcbuilddata
+ClangStatCache /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -o /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/watch/Build/Products
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/watch/Build/Products
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-watchsimulator/all-product-headers.yaml
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-watchsimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore_const_extract_protocols.json (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.SwiftFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.SwiftConstValuesFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.LinkFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-OutputFileMap.json (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftConstValuesFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.LinkFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.modulemap (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.modulemap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.DependencyStaticMetadataFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.DependencyMetadataFileList (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch_const_extract_protocols.json (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch_const_extract_protocols.json
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/GeneratedModuleMaps-watchsimulator/EarnTheViewCore.modulemap /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.modulemap (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.modulemap /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/GeneratedModuleMaps-watchsimulator
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch-OutputFileMap.json (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.SwiftFileList (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.SwiftConstValuesFileList (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.LinkFileList (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch_const_extract_protocols.json (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch-OutputFileMap.json (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.SwiftFileList (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.SwiftConstValuesFileList (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.LinkFileList (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View.hmap (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View.DependencyStaticMetadataFileList (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View.DependencyMetadataFileList (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-project-headers.hmap (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-own-target-headers.hmap (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-generated-files.hmap (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-target-headers.hmap (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-non-framework-target-headers.hmap (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibPath-normal-x86_64.txt (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibPath-normal-arm64.txt (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibInstallName-normal-x86_64.txt (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibInstallName-normal-arm64.txt (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    write-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /bin/mkdir -p /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app
+
+SwiftDriver EarnTheViewCore normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheViewCore -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target arm64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk/Developer/Library/Frameworks -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -package-name earntheviewcore -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver EarnTheViewCore normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheViewCore -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target x86_64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk/Developer/Library/Frameworks -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -package-name earntheviewcore -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore_const_extract_protocols.json -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ptrauth-7RBK3RO8Y94TT1VJF4CDVU9MX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_AvailabilityInternal-9HTGQCFCWGBSIQ7MWR0HKW5A6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_SwiftConcurrencyShims-QRT9NZ7OMB1K5N93T9BLJZZL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdarg-CNLIX1FKLDIB9FHMI02R91B8D.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SwiftShims-C5V5YOEHO56RA0PR12R19P070.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdbool-11B3HQS7T5TE54W7BM74LA4I1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ptrauth-2C270RZF0QSTYNW2V5UG77UX9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_SwiftConcurrencyShims-30TWJ3W3BGW53T3N1TGMQFKW3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ptrcheck-2GFKD7GJOP6UM3T5N9QWAWBDY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stddef-29CIPLVP1B74UYS4GOJY21KYT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_float-AN3NL9RG6CEZVADO5SS1LJSWD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stddef-8Y0Z77HOETP2KV4C4OP2RM2SV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_AvailabilityInternal-APORIEZT4OXAQHVRXAMG1M33S.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdarg-88Z8IN5HDRJ8CG706QIKHPYL0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SwiftShims-96IVQ56YK1ILZEAJUG29ISB2I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_float-J8CM9SAW3OLJ2BLI3JGWZ1HD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdbool-DK5X3I7AMC7E0CNSDK2RJ77U3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ptrcheck-Z0DE0PP8FJLBP9GKH54MW0WV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation1-5R48AZ8S7DAIFRY87IW7VYXAT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation1-7CLB9FBJF0J1QSD9L0D77C292.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation2-B1DN9Z635354QGWCU6QYJIHFK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_limits-DJKMZ880QMO559AGXCGZC13VJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_limits-5YFVD3SOCDXW6BA6A3RDFHKPT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation2-EXQ1J4TOPCZHNWIWA4MSGFACI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdint-5HDCD51AW6DOTXYOK6I7ZRDSI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/sys_types-QDPS9JVCECGINCP8PBKSTZ17.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/sys_types-7BDT0QSH95A8NJ3P937ZWFRQ0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdint-CJ3WCPMYEKN1LHAITRZYTBX2V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation3-7ONN5JFX0WVCY3D84M8WN826M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation3-ACC25GXQKDYDBCZYGYJR0B2MK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_inttypes-2ESQO5PP23BQROW6X2XMGJSCY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_inttypes-1WE7DTJC420Q4ZZZ0B2EJSZ7X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Darwin-8T6HRF5DVH5F72119VJWNHTO2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Darwin-W87MXIAC6N30TZ7Y9JIY88H5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ObjectiveC-BCS2JCTS51QSBT3I78TDMMOU1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ObjectiveC-1WK4VPV1YWZ68V15Q8R0W3IJI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os_object-CN4S7CXL9IIPIDI4XT8H1TBNU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os_object-5JS8TKW5Z9R2ZOXQZSV0DVF2O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os_workgroup-86G71HWEE7VYB98AIZQLSGMGE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os_workgroup-3WAMUDCXHRXI448W0ZD31FZFN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Dispatch-3AZQVNXFGZ4QUWI1TDQB755G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Dispatch-9EGQMM1VN9EGPZZDN46JC7QQ2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreFoundation-PREAMYOA5HFLK1SMIDCBTEWR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreFoundation-BQAZRS8BPATPXD30D6P5P7AXL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Security-C9WEKBSOA7LX1ZU26RAHAU6Q3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Security-5AHEW3EBJ521V087OIWH4O7I7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Foundation-167L3QCMGAX85T9980GWXMOU4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Foundation-8ZEW7HWHTW2ORWPPV0GBZ3CCC.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ EarnTheViewCore (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+EmitSwiftModule normal x86_64 (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 Compiling\ Day.swift,\ DemoData.swift,\ FileStore.swift,\ InlineMarkup.swift,\ JSONValue.swift,\ LiftCarry.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Day.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/DemoData.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/FileStore.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/InlineMarkup.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/JSONValue.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/LiftCarry.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Day.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/DemoData.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/FileStore.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/InlineMarkup.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/JSONValue.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/LiftCarry.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 Compiling\ SessionTimer.swift,\ Store.swift,\ Sync.swift,\ Trends.swift,\ WatchToday.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/SessionTimer.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Store.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Sync.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Trends.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/WatchToday.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/SessionTimer.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Store.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Sync.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Trends.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/WatchToday.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 Compiling\ ActionCoding.swift,\ Actions.swift,\ AppCore.swift,\ CheckIn.swift,\ Content.generated.swift,\ ContentTypes.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ActionCoding.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Actions.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/AppCore.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/CheckIn.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Content.generated.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ContentTypes.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ActionCoding.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Actions.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/AppCore.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/CheckIn.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Content.generated.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ContentTypes.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ EarnTheViewCore (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+EmitSwiftModule normal arm64 (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for EarnTheViewCore (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftDriver\ Compilation\ Requirements EarnTheViewCore normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheViewCore -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target x86_64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk/Developer/Library/Frameworks -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -package-name earntheviewcore -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore_const_extract_protocols.json -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for EarnTheViewCore (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftDriver\ Compilation\ Requirements EarnTheViewCore normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheViewCore -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target arm64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk/Developer/Library/Frameworks -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -package-name earntheviewcore -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ PlanEngine.swift,\ PlanLogic.swift,\ PlanModels.swift,\ Presentation.swift,\ ScreenText.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanEngine.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanLogic.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanModels.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Presentation.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ScreenText.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanEngine.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanLogic.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanModels.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Presentation.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ScreenText.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/GeneratedModuleMaps-watchsimulator/EarnTheViewCore-Swift.h /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-Swift.h (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h -arch x86_64 /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-Swift.h -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/GeneratedModuleMaps-watchsimulator/EarnTheViewCore-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Day.swift, DemoData.swift, FileStore.swift, InlineMarkup.swift, JSONValue.swift, LiftCarry.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftmodule (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftmodule /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftdoc (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftdoc /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/x86_64-apple-watchos-simulator.abi.json /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.abi.json (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.abi.json /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/x86_64-apple-watchos-simulator.abi.json
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/arm64-apple-watchos-simulator.swiftmodule /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/arm64-apple-watchos-simulator.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/arm64-apple-watchos-simulator.swiftdoc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftdoc (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftdoc /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/arm64-apple-watchos-simulator.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/arm64-apple-watchos-simulator.abi.json /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.abi.json (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.abi.json /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/arm64-apple-watchos-simulator.abi.json
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/Project/x86_64-apple-watchos-simulator.swiftsourceinfo /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftsourceinfo (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftsourceinfo /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/Project/x86_64-apple-watchos-simulator.swiftsourceinfo
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/Project/arm64-apple-watchos-simulator.swiftsourceinfo /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftsourceinfo (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftsourceinfo /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.swiftmodule/Project/arm64-apple-watchos-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ SessionTimer.swift,\ Store.swift,\ Sync.swift,\ Trends.swift,\ WatchToday.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/SessionTimer.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Store.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Sync.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Trends.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/WatchToday.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/SessionTimer.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Store.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Sync.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Trends.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/WatchToday.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SessionTimer.swift, Store.swift, Sync.swift, Trends.swift, WatchToday.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftCompile normal x86_64 Compiling\ PlanEngine.swift,\ PlanLogic.swift,\ PlanModels.swift,\ Presentation.swift,\ ScreenText.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanEngine.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanLogic.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanModels.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Presentation.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ScreenText.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanEngine.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanLogic.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/PlanModels.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Presentation.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ScreenText.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 Compiling\ Day.swift,\ DemoData.swift,\ FileStore.swift,\ InlineMarkup.swift,\ JSONValue.swift,\ LiftCarry.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Day.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/DemoData.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/FileStore.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/InlineMarkup.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/JSONValue.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/LiftCarry.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Day.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/DemoData.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/FileStore.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/InlineMarkup.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/JSONValue.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/LiftCarry.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ActionCoding.swift, Actions.swift, AppCore.swift, CheckIn.swift, Content.generated.swift, ContentTypes.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftCompile normal arm64 Compiling\ ActionCoding.swift,\ Actions.swift,\ AppCore.swift,\ CheckIn.swift,\ Content.generated.swift,\ ContentTypes.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ActionCoding.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Actions.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/AppCore.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/CheckIn.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Content.generated.swift /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ContentTypes.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ActionCoding.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Actions.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/AppCore.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/CheckIn.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/Content.generated.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Sources/EarnTheViewCore/ContentTypes.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling Day.swift, DemoData.swift, FileStore.swift, InlineMarkup.swift, JSONValue.swift, LiftCarry.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftDriverJobDiscovery normal arm64 Compiling SessionTimer.swift, Store.swift, Sync.swift, Trends.swift, WatchToday.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+MkDir /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_output/unthinned (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /bin/mkdir -p /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_output/thinned (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /bin/mkdir -p /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/earn-the-view/earn-the-view/Watch/Assets.xcassets (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/earn-the-view/earn-the-view/Watch/Assets.xcassets --compile /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device watch --minimum-deployment-target 9.0 --platform watchsimulator --bundle-identifier com.example.earntheview.watchkitapp --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView Watch.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView Watch.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView Watch.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app /Users/runner/work/earn-the-view/earn-the-view/Watch/Assets.xcassets (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/earn-the-view/earn-the-view/Watch/Assets.xcassets --compile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device watch --minimum-deployment-target 9.0 --platform watchsimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView Watch.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView Watch.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriverJobDiscovery normal arm64 Compiling PlanEngine.swift, PlanLogic.swift, PlanModels.swift, Presentation.swift, ScreenText.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftDriver EarnTheView\ Watch normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Earn_the_View -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target x86_64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-watchsimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver EarnTheView\ Watch normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Earn_the_View -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target arm64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-watchsimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PlanEngine.swift, PlanLogic.swift, PlanModels.swift, Presentation.swift, ScreenText.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftDriver\ Compilation EarnTheViewCore normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheViewCore -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target x86_64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk/Developer/Library/Frameworks -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -package-name earntheviewcore -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore_const_extract_protocols.json -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_float-5WPDDX6AZ5J3CAP9CEKVCCEFU.pcm
+
+Ld /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/Binary/EarnTheViewCore.o normal x86_64 (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-watchos9.0-simulator -r -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -O0 -w -L/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator -L/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -L/Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib -F/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/watchsimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftmodule @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-linker-args.resp -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/Binary/EarnTheViewCore.o
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdarg-A1HTMERGBY0LLBQMSF32MXI95.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_AvailabilityInternal-EK1YNFXV6SZ9VCEZ4CVFIDVIP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SwiftShims-EZKL6EP16KB1KUXQON8KLZ3UV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdbool-AS57MX0B0JKSCS6VQKZR2LCEQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/DeveloperToolsSupport-C7UVG7TIW14P3LV3IAHLJFKMX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ptrcheck-90JWNB33ZGP3Q831NN822C6QB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ptrauth-7OTEB0G5BPRVGY1GWKUR9PAOC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdbool-ASPJRAF7XMYO0MPBM99NWVKPA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stddef-9WJYXJ3PJZRSERIKFNZ5GARH2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stddef-22J7IB3IK200RPT19T8IWRB4F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/DeveloperToolsSupport-AT39X0FP9E62IS5H30GZS3X3U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_SwiftConcurrencyShims-3J9GQHU8QVF0018BHZ82O37UH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdarg-XMB9S1BD10DDDXAWD02BP4I0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SwiftShims-97FLNWK1GOGOQPO8E3S41TKYZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_float-7W6SQ4O69BQ06ZY46IZ2RQO9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ptrauth-AYJEYXNLFDW23BL1RWXUOH5PK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_AvailabilityInternal-2L90Y1LK881LFHLH1D208BEEE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_SwiftConcurrencyShims-2DOD85227NLWVC8QC39RVCE4L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ptrcheck-9UIBYJMTEEFSR4HPVLDK0DOPL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation1-CFFG2AIYTLYQ7UVS8VGF6BC9K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation1-42EVHDKBRXNVCU093SYGRO6KP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation2-EYYP55TAPOJWPNLILGONUOS98.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_limits-6PUANB8KNJB5F9BG0EKLRFQNO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation2-5YJ83MB0R0NM6I6T6RVPQO4MX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_limits-D71CZLGBR2E8IWCG2HUSOSRKN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdint-DY7DS4VBMBFHR2PETU8FRXCD1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/sys_types-3Z3A3WS6O6APDW4R8QKCKN5NP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_intrinsics-9B9N0ESSEUNN2H293XKG6N4WI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdint-44KP6HD6VPL8CW41FFSIY7CLQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/sys_types-EC5J8J9IEGDWPYP3J5J1KDXMD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdatomic-1UJGM8TYD31Z7F1U9KGN7P6M1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation3-DCK0U8EZQ42S3BD1BUOC5FVT8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_tgmath-ATA59NN4VQ6J5QYGLFAZ6D240.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_inttypes-B60ZHLNLTRYI985TFFTI0LISN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_stdatomic-A2ZT3VERL3TBIPJ4KPBRXZJ6Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_DarwinFoundation3-8TB872G6006578BAWK3RKZEEM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_tgmath-73TEK2CPB8498V3YAUEWKB40U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_inttypes-D9XP1YRMSZ6HVUUJP8AP8WXAU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Darwin-9WNMKYQAC25SLMV3UKW7A6WXG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_Builtin_intrinsics-79NNW1F4GA899WWO2SQI0UQM5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Darwin-CX26BW8F94V6F7WAZE3PK1R2P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/simd-99UDUCF19G71XH7IMHWTEV5J1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ObjectiveC-EV0CKFXA1OMSO8XPPDXYAWQ0K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/ObjectiveC-B8KGCATI28B9Q6MNM1X99LZKH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os_object-D3W8DNKDZOY0NKR4UB728K88J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os_object-86BCY3CL5KCVVI20PA7T9QB57.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os_workgroup-3H6R22N3KCLLYPI661AVQN7KT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/MachO-9YFVFIT16IPLEFOB7S6V9D9U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/simd-E8OEF4U5POSAOX0MIBPJ7PEW6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os_workgroup-AFMMFJJ6CDJMC7M7PNMBSGIAB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os-7PCZJHZXDFVIF2O8HT3XJ9K4I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Dispatch-136Y6HELJKT008W34B2SHB2MH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/MachO-6L1NXDMTIEYT7J5X2KC20PCJS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreFoundation-2X6S24V33ZIWD7UD8KTONOSJH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Dispatch-21OHJQGIK08RJLHWMTYRZNE07.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Security-831CRLOXWMX4J6MX5Y9KKOI8A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreFoundation-4VMUJ1HNUFBLSVVX9GJXW40HK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Foundation-906X374XU35FJJG0LPFGOPXS4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreGraphics-8XE0O7W2I16SMMXBXIYF2HYPH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreGraphics-B89MMU3QM5STVO8E6JGCL9IJR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreText-41N82EWE48XD3FD605YSIVP7W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Spatial-3R3YOGRHAR811FE55N3RB1TJX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreText-4B4X3FYR8DXB3XZ6EZ0FJEFMF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreVideo-9XW1MJNDS4LH4GYRSWFQ7L1CB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Security-23IML3AO5OE73AG3BXCSYPTU3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreVideo-KALZYIH9P9IAW5JVHHMDL4QK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreData-4FSDD65TL8H8YJ9AGFPUVBS4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/WatchConnectivity-C2B1JTM60R6GNSVPOIEUDUK5M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_LocationEssentials-6Y6KPELZNLEDSVT3G7BWOM558.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SceneKit-BBNQGNYXVEB8QWJCQS9X9LBW5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/UserNotifications-EOP0X32IUKOSU71LP8JMQUUP8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreTransferable-BH128BWA7HS7VMBON99YM77HL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/QuartzCore-12YFPDIDXXKSMCBYAIINZDJFN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/UniformTypeIdentifiers-9V4GWU3L9ZLAVXME40CM96AFF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Foundation-7DFE9SNOP1OIQNUV5VZVAVXHC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Symbols-1Y9TEV6PMC1UGL812N64M8M54.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Accessibility-4FKYL6POFQ9R0ZFVRT6N9QW6L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SwiftUICore-6UVPVUY0L4LLA4X7XJ3EJA8NG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/UIUtilities-6V2R56LIKEEM05AN231JAAC6B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/DataDetection-CF6WOPJV0G4UYZPGZAXN01JZM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Spatial-B2RFBTJGBTYFBIM7Y1F2OWOL1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreLocation-4I119GOX9CO7P6WJJ90VR5T2L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/UIKit-14818IE6YNEUA0O04L62J0YX3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/os-1GV5SMO08AKBQ0WCOW9H58LZ1.pcm
+
+LinkAssetCatalog /Users/runner/work/earn-the-view/earn-the-view/Watch/Assets.xcassets (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-linkAssetCatalog --thinned /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app --plist-output /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn the View.app/Assets.car (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/OSLog-94YEBXABDEXGHV2B3PL9CP4AP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/QuartzCore-7IH92UVG7XSWBD0D74KYI7A2V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreData-6OJ7ZXQ71RGEH26BCR7WWZSSV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Accessibility-D1LZJ6I9X10CWAC5KTLS0747D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/_LocationEssentials-4N11TZIK9Y7IEJM5XD8OTZMJP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/DataDetection-5XJDADVL4UF5H1X7F41292XFF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Symbols-7U9LGK4BIEE0R1JQAWTZVHAF3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SceneKit-BZ26X73J9U5XMB1HNNTEJ0FE2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreTransferable-3AJ5V7U1GODSJ9T5EQ2LIUZ8P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/UserNotifications-48J7ORU0R179N63A79DMEA8UB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SwiftUICore-AR7103SFK2O6YTW009T33F5DY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/WatchConnectivity-AHKE9HJ9XITZCYA2UGNH1T6YS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/UniformTypeIdentifiers-ZY9ENI1P0114DNF3F90MZJ3B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/CoreLocation-7GA8DN8IAQF6VDJPFD0Z1ZQF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/UIUtilities-37IDCJH0IVJ4F7LG5X2K9JY7D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/OSLog-H0824L7DCSXQ6NSRVP0EJP1H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/UIKit-7AXR1I2GZDHU5VU907CSYD9AF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/MapKit-7RBXCYIDJ1QAJCBIFNETOCKL4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/HomeKit-6L6SREYTIV4JY4L6SI9CLWZI8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/WatchKit-8S8SV2SS67ERXITNX83H5D9ZC.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling ActionCoding.swift, Actions.swift, AppCore.swift, CheckIn.swift, Content.generated.swift, ContentTypes.swift (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+
+SwiftDriver\ Compilation EarnTheViewCore normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheViewCore -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target arm64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -suppress-warnings -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -Isystem /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk/Developer/Library/Frameworks -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -package-name earntheviewcore -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_const_extract_protocols.json -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view/EarnTheView.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/Binary/EarnTheViewCore.o normal arm64 (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-watchos9.0-simulator -r -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -O0 -w -L/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator -L/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -L/Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib -F/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/watchsimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-linker-args.resp -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/Binary/EarnTheViewCore.o
+
+CreateUniversalBinary /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.o normal arm64\ x86_64 (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/Binary/EarnTheViewCore.o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/Binary/EarnTheViewCore.o -output /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.o
+
+ExtractAppIntentsMetadata (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --module-name EarnTheViewCore --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk --xcode-version 17C529 --platform-family watchOS --deployment-target 9.0 --bundle-identifier earntheviewcore.EarnTheViewCore --output /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.appintents --target-triple arm64-apple-watchos9.0-simulator --target-triple x86_64-apple-watchos9.0-simulator --binary-file /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.o --dependency-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore_dependency_info.dat --dependency-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftFileList --source-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.SwiftFileList --metadata-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/EarnTheViewCore.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.SwiftConstValuesFileList --force --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-21 12:09:54.959 appintentsmetadataprocessor[30052:77004] Starting appintentsmetadataprocessor export
+2026-12-21 12:09:55.498 appintentsmetadataprocessor[30052:77004] Extracted no relevant App Intents symbols, skipping writing output
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SwiftUI-GJHUVTI9R5XI4WKLSP2MS1B1.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Earn_the_View (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+EmitSwiftModule normal x86_64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 Compiling\ ItemRowWatch.swift,\ NowView.swift,\ SessionView.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/ItemRowWatch.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/NowView.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/SessionView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Watch/ItemRowWatch.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Watch/NowView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Watch/SessionView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 Compiling\ Fonts.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 Compiling\ TimerView.swift,\ TodayList.swift,\ WatchApp.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/TimerView.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/TodayList.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchApp.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Watch/TimerView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Watch/TodayList.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchApp.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Earn_the_View (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftDriver\ Compilation\ Requirements EarnTheView\ Watch normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Earn_the_View -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target x86_64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-watchsimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/HomeKit-4KMDBO6T6T5VFRE19A7X9Q8FW.pcm
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftmodule (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftmodule /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftdoc (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftdoc /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/x86_64-apple-watchos-simulator.abi.json /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.abi.json (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.abi.json /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/x86_64-apple-watchos-simulator.abi.json
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/Project/x86_64-apple-watchos-simulator.swiftsourceinfo /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftsourceinfo (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftsourceinfo /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/Project/x86_64-apple-watchos-simulator.swiftsourceinfo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/MapKit-1P0RSSVFVGMCZLTCNQKDUPJLE.pcm
+
+SwiftCompile normal x86_64 Compiling\ WatchHaptics.swift,\ WatchModel.swift,\ WatchTheme.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchHaptics.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchModel.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchTheme.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchHaptics.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchModel.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchTheme.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/WatchKit-B06PIX9RWIM4W1ZLTCVORQK1H.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Fonts.swift, GeneratedAssetSymbols.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling TimerView.swift, TodayList.swift, WatchApp.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.o (in target 'EarnTheViewCore' from project 'EarnTheViewCore')
+    cd /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/EarnTheViewCore.o
+
+ProcessInfoPlistFile /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Info.plist /Users/runner/work/earn-the-view/earn-the-view/Watch/Info.plist (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-infoPlistUtility /Users/runner/work/earn-the-view/earn-the-view/Watch/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/PkgInfo -expandbuildsettings -format binary -platform watchsimulator -additionalcontentfile /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/assetcatalog_generated_info.plist -o /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Info.plist
+
+Ld /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-watchos9.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -install_name @rpath/Earn\ the\ View.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View_dependency_info.dat -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+Ld /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-watchos9.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -install_name @rpath/Earn\ the\ View.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View_dependency_info.dat -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/__preview.dylib
+
+CpResource /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Fonts /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ItemRowWatch.swift, NowView.swift, SessionView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+CreateUniversalBinary /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/__preview.dylib normal arm64\ x86_64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/__preview.dylib /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/__preview.dylib -output /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/__preview.dylib
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/SwiftUI-BZ4FNQK4SD3A33UHZ37HJBWM.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Earn_the_View (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+EmitSwiftModule normal arm64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 Compiling\ ItemRowWatch.swift,\ NowView.swift,\ SessionView.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/ItemRowWatch.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/NowView.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/SessionView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Watch/ItemRowWatch.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Watch/NowView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Watch/SessionView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 Compiling\ WatchHaptics.swift,\ WatchModel.swift,\ WatchTheme.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchHaptics.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchModel.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchTheme.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchHaptics.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchModel.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchTheme.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 Compiling\ TimerView.swift,\ TodayList.swift,\ WatchApp.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/TimerView.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/TodayList.swift /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchApp.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Watch/TimerView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Watch/TodayList.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Watch/WatchApp.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftDriverJobDiscovery normal x86_64 Compiling WatchHaptics.swift, WatchModel.swift, WatchTheme.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Earn_the_View (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftDriver\ Compilation EarnTheView\ Watch normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Earn_the_View -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target x86_64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/EarnTheView\ Watch_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-watchsimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver\ Compilation\ Requirements EarnTheView\ Watch normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Earn_the_View -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target arm64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-watchsimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ Fonts.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/Earn_the_View-Swift.h /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View-Swift.h /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View-Swift.h (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View-Swift.h -arch x86_64 /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View-Swift.h -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/Earn_the_View-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling Fonts.swift, GeneratedAssetSymbols.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/arm64-apple-watchos-simulator.swiftmodule /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftmodule (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftmodule /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/arm64-apple-watchos-simulator.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/arm64-apple-watchos-simulator.swiftdoc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftdoc (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftdoc /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/arm64-apple-watchos-simulator.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/arm64-apple-watchos-simulator.abi.json /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.abi.json (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.abi.json /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/arm64-apple-watchos-simulator.abi.json
+
+Copy /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/Project/arm64-apple-watchos-simulator.swiftsourceinfo /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftsourceinfo (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftsourceinfo /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn_the_View.swiftmodule/Project/arm64-apple-watchos-simulator.swiftsourceinfo
+
+Ld /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/Earn\ the\ View.debug.dylib normal x86_64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-watchos9.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator -L/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -filelist /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.LinkFileList -install_name @rpath/Earn\ the\ View.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/watchsimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View.swiftmodule @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn_the_View-linker-args.resp -Wl,-no_warn_duplicate_libraries -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/Earn\ the\ View.debug.dylib -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftmodule @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-linker-args.resp
+
+SwiftDriverJobDiscovery normal arm64 Compiling ItemRowWatch.swift, NowView.swift, SessionView.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftDriverJobDiscovery normal arm64 Compiling TimerView.swift, TodayList.swift, WatchApp.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftDriverJobDiscovery normal arm64 Compiling WatchHaptics.swift, WatchModel.swift, WatchTheme.swift (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+SwiftDriver\ Compilation EarnTheView\ Watch normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Earn_the_View -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -target arm64-apple-watchos9.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/watch/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/watch/SDKStatCaches.noindex/watchsimulator26.2-23S303-dc75598d0054f22ec865fa860f139d726c092bb67837fa01a469e2681c8d7a6c.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/watch/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/watch/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/EarnTheView\ Watch_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-watchsimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/include -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/Earn\ the\ View.debug.dylib normal arm64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-watchos9.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator -L/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -filelist /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.LinkFileList -install_name @rpath/Earn\ the\ View.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/watchsimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View.swiftmodule @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn_the_View-linker-args.resp -Wl,-no_warn_duplicate_libraries -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/Earn\ the\ View.debug.dylib -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule @/Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-watchsimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-linker-args.resp
+
+ConstructStubExecutorLinkFileList /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-ExecutorLinkFileList-normal-x86_64.txt (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    construct-stub-executor-link-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/Earn\ the\ View.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+Ld /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/Earn\ the\ View normal x86_64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-watchos9.0-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-ExecutorLinkFileList-normal-x86_64.txt /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/Earn\ the\ View.debug.dylib -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/Earn\ the\ View
+
+ConstructStubExecutorLinkFileList /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-ExecutorLinkFileList-normal-arm64.txt (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    construct-stub-executor-link-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/Earn\ the\ View.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'EarnTheView Watch' from project 'EarnTheView')
+
+CreateUniversalBinary /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Earn\ the\ View.debug.dylib normal arm64\ x86_64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/Earn\ the\ View.debug.dylib /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/Earn\ the\ View.debug.dylib -output /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Earn\ the\ View.debug.dylib
+
+Ld /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/Earn\ the\ View normal arm64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-watchos9.0-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/Earn\ the\ View.debug.dylib -o /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/Earn\ the\ View
+
+CreateUniversalBinary /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Earn\ the\ View normal arm64\ x86_64 (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Binary/Earn\ the\ View /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Binary/Earn\ the\ View -output /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Earn\ the\ View
+
+CopySwiftLibs /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Earn\ the\ View.debug.dylib --scan-folder /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Frameworks --scan-folder /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/PlugIns --scan-folder /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/SystemExtensions --scan-folder /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Extensions --platform watchsimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --module-name Earn_the_View --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/WatchSimulator.platform/Developer/SDKs/WatchSimulator26.2.sdk --xcode-version 17C529 --platform-family watchOS --deployment-target 9.0 --bundle-identifier com.example.earntheview.watchkitapp --output /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app --target-triple arm64-apple-watchos9.0-simulator --target-triple x86_64-apple-watchos9.0-simulator --binary-file /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app/Earn\ the\ View --dependency-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View_dependency_info.dat --dependency-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.SwiftFileList --source-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.SwiftFileList --metadata-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Earn\ the\ View.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/arm64/Earn\ the\ View.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/_temp/dd/watch/Build/Intermediates.noindex/EarnTheView.build/Debug-watchsimulator/EarnTheView\ Watch.build/Objects-normal/x86_64/Earn\ the\ View.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-21 12:10:09.283 appintentsmetadataprocessor[30517:78104] Starting appintentsmetadataprocessor export
+2026-12-21 12:10:09.287 appintentsmetadataprocessor[30517:78104] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app
+
+Validate /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-validationUtility /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app (in target 'EarnTheView Watch' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /usr/bin/touch -c /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn\ the\ View.app
+
+** BUILD SUCCEEDED **
+
