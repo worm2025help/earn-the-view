@@ -5,6 +5,7 @@ import EarnTheViewCore
 struct NowView: View {
     @EnvironmentObject private var model: WatchModel
     @Environment(\.isLuminanceReduced) private var dim
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         Group {
@@ -25,11 +26,11 @@ struct NowView: View {
                     TimerChip()
                     ItemCard(today: s, session: next.session, item: next.item)
                         .id(next.item.id)
-                        .transition(dim ? .identity : .asymmetric(insertion: .move(edge: .trailing), removal: .move(edge: .leading)))
+                        .transition(dim ? AnyTransition.identity : reduceMotion ? AnyTransition.opacity : AnyTransition.asymmetric(insertion: .move(edge: .trailing), removal: .move(edge: .leading)))
                 }
                 .padding(.horizontal, 4)
             }
-            .animation(dim ? nil : .easeOut(duration: 0.2), value: next.item.id)
+            .animation(dim ? nil : (reduceMotion ? WatchMotion.fade : WatchMotion.slide), value: next.item.id)
         } else {
             restState(s)
         }

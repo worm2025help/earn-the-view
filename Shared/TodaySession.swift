@@ -277,7 +277,7 @@ struct RidgeProgress: View {
                 RidgeShape.near.fill(Color.etv.background).frame(height: 28)
                 Circle().fill(Color.etv.accentOnBand).frame(width: 24, height: 24)
                     .position(x: g.size.width * x, y: g.size.height * ridgeY(at: x) - 10)
-                    .animation(Motion.resolved(Motion.slide, reduceMotion: reduceMotion), value: f)
+                    .animation(Motion.resolved(f >= 1 ? Motion.settle : Motion.slide, reduceMotion: reduceMotion), value: f)
             }
         }
     }

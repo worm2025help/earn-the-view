@@ -45,6 +45,7 @@ struct TodayView: View {
                     NoteCard(day: day, label: screen.noteLabel).id(day.iso)
                     Hint(model.storageLine)
                 }
+                .daySlide(day.iso)
             }
         }
         .dismissKeyboardOnScroll()
