@@ -157,12 +157,19 @@ struct TrendCard: View {
                 RuleMark(y: .value("Rating", y)).foregroundStyle(Color.etv.separator).lineStyle(StrokeStyle(lineWidth: 1))
             }
             ForEach([8, 12].filter { $0 <= lastWeek }, id: \.self) { w in
-                RuleMark(x: .value("Week", w))
-                    .foregroundStyle(Color.etv.textTertiary)
-                    .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
-                    .annotation(position: .top, alignment: .center) {
-                        Text("retest").etv(.caption).foregroundColor(Color.etv.textSecondary)
-                    }
+                // the "retest" tags would overlap the change line above at accessibility sizes; the dashed line stays
+                if typeSize.isAccessibilitySize {
+                    RuleMark(x: .value("Week", w))
+                        .foregroundStyle(Color.etv.textTertiary)
+                        .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                } else {
+                    RuleMark(x: .value("Week", w))
+                        .foregroundStyle(Color.etv.textTertiary)
+                        .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                        .annotation(position: .top, alignment: .center) {
+                            Text("retest").etv(.caption).foregroundColor(Color.etv.textSecondary)
+                        }
+                }
             }
             ForEach(trend.points, id: \.week) { p in
                 PointMark(x: .value("Week", p.week), y: .value("Rating", p.value))
@@ -190,7 +197,7 @@ struct TrendCard: View {
         .chartYScale(domain: 1...5)
         .chartPlotStyle { $0.padding(.horizontal, 18) }       // room for the "W12" label and the last "retest" tag
         .chartXAxis {
-            AxisMarks(values: weekTicks.filter { $0 <= lastWeek }) { v in
+            AxisMarks(values: (typeSize.isAccessibilitySize ? [1, 8, 12] : weekTicks).filter { $0 <= lastWeek }) { v in
                 AxisValueLabel {
                     if let w = v.as(Int.self) { Text("W\(w)").etv(.caption).foregroundColor(Color.etv.textSecondary) }
                 }
