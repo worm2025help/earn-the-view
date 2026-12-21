@@ -35,7 +35,7 @@ Under protanopia and deuteranopia the trail red and the green become the same ol
 | Session kinds | Glyph and the session title | week |
 | Selected tab | Filled glyph and bold label | all |
 
-Weak spots, not changed: the Watch timer ring shows state by tint and number only (the phase word is shown in the label, "Last one"); under deuteranopia the dark-mode accent and success rings have almost the same luminance, so the glyph and label carry the meaning on iPhone and Mac.
+Weak spots, not changed: the Watch timer ring carries running/paused/hard/easy by tint only; the watch shows the countdown and the step name but does not name the phase. Under deuteranopia the dark-mode accent and success rings have almost the same luminance, so on the watch the phase is not readable from colour alone. On iPhone and Mac the glyph and "Rest" label carry it. Suggested follow-up: add the phase glyph beside the watch countdown.
 
 ## 3. Changes
 
