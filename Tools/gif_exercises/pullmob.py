@@ -48,17 +48,17 @@ def pulldown():
 def _hang_pose(hx, bar, th, shx, shy, band_knee=False):
     sh = (hx + shx, bar + shy)
     hip = sub = (sh[0] - math.sin(math.radians(th)) * TORSO, sh[1] + math.cos(math.radians(th)) * TORSO)
-    p = dict(hip=hip, torso=th, ankle=(hip[0] - 38, hip[1] + 36), kneeside=(1, .3), elbowside=(-.2, 1),
-             hand=(hx, bar), hand2=(hx + 3, bar), hd=40, fa=115)
+    p = dict(hip=hip, torso=th, ankle=(hip[0] - 24, hip[1] + 42), kneeside=(1, .3), elbowside=(-.2, 1),
+             hand=(hx, bar), hand2=(hx + 3, bar), hd=60, fa=115)
     return p
 
 
 def pullup():
     hx, bar = 170, 16
-    hang = _hang_pose(hx, bar, -3, -4, 66)
-    top = _hang_pose(hx, bar, -18, -16, 32)
-    top["elbowside"] = (-1, 1)
-    top["hd"] = 38
+    hang = _hang_pose(hx, bar, 0, 0, 68)
+    top = _hang_pose(hx, bar, -8, -4, 14)
+    top["elbowside"] = (-.5, 1)
+    top["hd"] = 90
     frames = []
     for p in timeline([(0, hang), (.14, hang), (.5, top), (.62, top), (.94, hang), (1, hang)], 44):
         c = Canvas(); c.floor()
@@ -71,12 +71,12 @@ def pullup():
 
 def bandpullup():
     hx, bar = 170, 16
-    hang = _hang_pose(hx, bar, -3, -4, 66)
-    top = _hang_pose(hx, bar, -18, -16, 32)
-    top["elbowside"] = (-1, 1)
-    top["hd"] = 38
+    hang = _hang_pose(hx, bar, 0, 0, 68)
+    top = _hang_pose(hx, bar, -8, -4, 14)
+    top["elbowside"] = (-.5, 1)
+    top["hd"] = 90
     for q in (hang, top):
-        q["ankle"] = (q["hip"][0] - 30, q["hip"][1] + 44)
+        q["ankle"] = (q["hip"][0] - 26, q["hip"][1] + 42)
         q["kneeside"] = (1, 0)
     frames = []
     for p in timeline([(0, hang), (.14, hang), (.5, top), (.62, top), (.94, hang), (1, hang)], 44):
@@ -85,9 +85,10 @@ def bandpullup():
         knee = ik(p["hip"], p["ankle"], THIGH, SHIN, p["kneeside"])
         p["knee"] = knee
         # the band: looped over the bar, the knee rests in the bottom of the loop
-        c.line([(hx + 24, bar), (hx + 24, bar + 4), (knee[0] + 9, knee[1] + 14)], 5, PEACH)
-        c.line([(hx + 12, bar), (knee[0] - 9, knee[1] + 14)], 5, PEACH)
-        c.line([(knee[0] - 9, knee[1] + 14), (knee[0], knee[1] + 19), (knee[0] + 9, knee[1] + 14)], 5, PEACH)
+        bw = max(2.5, 7 - (knee[1] - bar - 60) / 18)                       # thins as it stretches
+        c.line([(hx + 24, bar), (hx + 24, bar + 4), (knee[0] + 9, knee[1] + 14)], bw, PEACH)
+        c.line([(hx + 12, bar), (knee[0] - 9, knee[1] + 14)], bw, PEACH)
+        c.line([(knee[0] - 9, knee[1] + 14), (knee[0], knee[1] + 19), (knee[0] + 9, knee[1] + 14)], bw, PEACH)
         person(c, p, hot=("arm",))
         c.circle((hx, bar), 3.5, LGREY)
         frames.append(c)
@@ -250,8 +251,8 @@ def hipflexor():
         torso = -2 - 6 * t["up"]
         sh = add(hip, vec(torso, TORSO))
         leg2(c, hip, fa, (1, -.1), NAVY, 0)                       # front leg, shin vertical
-        p = dict(hip=hip, torso=torso, ankle=ank, knee=knee, fa=0, hd=-4,
-                 hand=(sh[0] + 4 + 6 * t["up"], sh[1] - 68), elbowside=(.3, -.5),
+        p = dict(hip=hip, torso=torso, ankle=ank, knee=knee, fa=0, hd=55,
+                 hand=(sh[0] - 8, sh[1] - 68), elbowside=(.3, -.5),
                  hand2=(hip[0] + 22, hip[1] - 4))
         person(c, p, hot=("leg", "arm"))
         frames.append(c)
