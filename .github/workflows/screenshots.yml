@@ -2,7 +2,7 @@ name: screenshots
 
 on:
   push:
-    branches: [main, iteration-1]
+    branches: ['**']
   workflow_dispatch:
 
 concurrency:
@@ -40,9 +40,10 @@ jobs:
           cp shots/*.png shots/index.md shots/log.txt "$RUNNER_TEMP/out/" 2>/dev/null
           for f in shots/build-*.log; do tail -n 400 "$f" > "$RUNNER_TEMP/out/$(basename "$f")"; done
           cd "$RUNNER_TEMP/out"
-          git init -q -b ci-shots
+          REF="${GITHUB_REF_NAME//\//-}"
+          git init -q -b "ci-shots-$REF"
           git config user.name "github-actions"
           git config user.email "noreply@example.com"
           git add -A
           git commit -q -m "Screenshots for ${{ github.sha }}"
-          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" ci-shots:ci-shots
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" "ci-shots-$REF:ci-shots-$REF"
