@@ -38,6 +38,9 @@ final class WatchModel: NSObject, ObservableObject {
     private struct TimerSignature: Equatable { var seconds: Int, phase: Int, running: Bool, finished: Bool }
     private var shown = TimerSignature(seconds: -1, phase: -1, running: false, finished: false)
     private var runtime: WKExtendedRuntimeSession?
+    private var retryPlayed = false
+    /// The finished-timer screen goes back to Now after 2 s unless the user touched it.
+    private var finishedHold = false
     private let clock: () -> TimeInterval = { Date().timeIntervalSince1970 }
 
     override init() {
@@ -93,17 +96,61 @@ final class WatchModel: NSObject, ObservableObject {
 
     // MARK: user actions
 
+    /// The Today list's tick circle: ticking on goes through `markDone`, un-ticking through `toggleTick`.
     func toggle(_ item: WatchItem) {
+        if item.isDone { untick(item) } else { markDone(item) }
+    }
+
+    /// Tick on. Idempotent (`.markDone`), so a double tap or a tick on both devices cannot cancel out (06, section 9).
+    /// A lift with an empty weight box records last time's weight first (same rule as the phone); the second lift of a pair
+    /// (A2, B2) starts the 90 s rest at once.
+    func markDone(_ item: WatchItem) {
+        guard !item.isDone else { return }
+        let engine = PlanEngine(data: replica.data, today: today)
+        let day = viewing
+        let startsRest = engine.startsRest(afterTicking: item.id, on: day)
+        for c in engine.carriedWeights(for: .toggleTick(key: item.id, day: day)) {
+            perform(.setLiftWeight(lift: c.lift, weight: c.weight, day: c.day))
+        }
+        let dayDone = perform(.markDone(key: item.id, day: day))
+        if dayDone { WatchHaptics.play(.dayComplete) } else { WatchHaptics.tickOn() }
+        if startsRest { startTimer(TimerSpec.rest(day: day)) }
+    }
+
+    func untick(_ item: WatchItem) {
+        guard item.isDone else { return }
         perform(.toggleTick(key: item.id, day: viewing))
-        WKInterfaceDevice.current().play(.click)
+        WatchHaptics.tickOff()
+    }
+
+    /// Save the Crown's weight for a lift on the day on screen.
+    func setWeight(_ weight: Double, lift: String) {
+        perform(.setLiftWeight(lift: lift, weight: weight, day: viewing))
     }
 
     /// Apply now (so the screen answers at once), save, and queue for the phone.
-    private func perform(_ action: UserAction) {
+    /// Returns true when this action ticked the last open item of the day.
+    @discardableResult
+    private func perform(_ action: UserAction) -> Bool {
+        let wasComplete = screen?.isDayComplete ?? false
         let r = replica.applyLocal(action, today: today)
         save()
         send(r)
         refresh()
+        watchForUnsynced(r.id)
+        return !wasComplete && (screen?.isDayComplete ?? false)
+    }
+
+    /// One `.retry` haptic if an action is still waiting for the phone after 10 s, once per session (06, section 9).
+    private func watchForUnsynced(_ id: String) {
+        guard !retryPlayed else { return }
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: 10_000_000_000)
+            if !retryPlayed, replica.pending.contains(where: { $0.id == id }) {
+                retryPlayed = true
+                WatchHaptics.syncRetry()
+            }
+        }
     }
 
     private func save() { try? store.save(replica) }
@@ -153,7 +200,8 @@ final class WatchModel: NSObject, ObservableObject {
         timer = t
         shown = Self.signature(t)
         timerShown = true
-        play(t.startEvents)
+        finishedHold = false
+        WatchHaptics.play(t.startEvents, spec: spec)
         startRuntime()
         ticker?.invalidate()
         ticker = Timer.scheduledTimer(withTimeInterval: 0.25, repeats: true) { [weak self] _ in
@@ -172,6 +220,14 @@ final class WatchModel: NSObject, ObservableObject {
         publish(t, ev)
     }
     func togglePauseTimer() { guard var t = machine, !t.isFinished else { return }; t.togglePause(); publish(t, []) }
+    /// The Crown: +15 s / −15 s on the running phase (ignored while paused, so a bump cannot change a held timer).
+    func nudgeTimer(by seconds: Int) {
+        guard var t = machine, !t.isFinished, t.isRunning else { return }
+        t.addSeconds(seconds)
+        publish(t, [])
+    }
+    /// The user touched the "Done" screen: keep it.
+    func holdFinishedTimer() { finishedHold = true }
 
     /// Stop and clear (the sheet was dismissed, or Close was tapped). Ticks nothing.
     func stopTimer() {
@@ -189,11 +245,11 @@ final class WatchModel: NSObject, ObservableObject {
     /// the published `timer` is only replaced when something visible changed, so SwiftUI redraws about once a second.
     private func publish(_ t: SessionTimer, _ events: [TimerEvent]) {
         machine = t
-        play(events)
+        WatchHaptics.play(events, spec: t.spec)
         for e in events {
             if case .finished(let key?, let day) = e { perform(.markDone(key: key, day: day ?? viewing)) }
         }
-        if t.isFinished { endTimerMachinery() }
+        if t.isFinished { endTimerMachinery(); returnToNowSoon() }
         let sig = Self.signature(t)
         if sig != shown { shown = sig; timer = t }
     }
@@ -203,10 +259,10 @@ final class WatchModel: NSObject, ObservableObject {
         endRuntime()
     }
 
-    private func play(_ events: [TimerEvent]) {
-        for e in events {
-            guard let cue = HapticCue(event: e) else { continue }
-            WatchHaptics.play(cue)
+    private func returnToNowSoon() {
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: 2_000_000_000)
+            if let t = timer, t.isFinished, !finishedHold { stopTimer() }
         }
     }
 
@@ -255,11 +311,11 @@ extension WatchModel: WKExtendedRuntimeSessionDelegate {
     }
 }
 
-/// Launch arguments for screenshots: -ETVDemo YES -ETVDate 2026-12-21 -ETVTab <today|session> -ETVTimer YES
+/// Launch arguments for screenshots: -ETVDemo YES -ETVDate 2026-12-21 -ETVTab <now|today|session> -ETVTimer YES
 enum WatchDemo {
     static var isOn: Bool { UserDefaults.standard.bool(forKey: "ETVDemo") }
     static var date: Day { UserDefaults.standard.string(forKey: "ETVDate").flatMap(Day.init(iso:)) ?? Day(iso: "2026-12-21")! }
-    static var tab: String { UserDefaults.standard.string(forKey: "ETVTab") ?? "today" }
+    static var tab: String { UserDefaults.standard.string(forKey: "ETVTab") ?? "now" }
     static var timer: Bool { UserDefaults.standard.bool(forKey: "ETVTimer") }
     /// The first timer in today's plan, else the rest timer.
     static func timerSpec(_ s: WatchToday?) -> TimerSpec? {

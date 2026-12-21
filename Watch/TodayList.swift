@@ -1,7 +1,7 @@
 import SwiftUI
 import EarnTheViewCore
 
-/// Root screen: today's sessions, a way to change day, and the full-screen timer.
+/// The Today page: the day's sessions, a way to change day. (The timer sheet lives in `WatchRoot`.)
 struct TodayList: View {
     @EnvironmentObject private var model: WatchModel
     @State private var path: [String] = WatchDemo.isOn && WatchDemo.tab == "session" ? ["gym"] : []
@@ -21,13 +21,11 @@ struct TodayList: View {
                 SessionView(sessionId: sessionId)
             }
         }
-        .sheet(isPresented: $model.timerShown, onDismiss: { model.stopTimer() }) {
-            TimerView().environmentObject(model)
-        }
     }
 
     private func list(_ s: WatchToday) -> some View {
         List {
+            Section { TimerChip().listRowBackground(Color.clear) }
             Section {
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(spacing: 10) {
@@ -35,10 +33,6 @@ struct TodayList: View {
                             Text("\(s.done)/\(s.total)").font(Fonts.display(17, .semibold))
                         }
                         Text(s.weekLine).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).lineLimit(3)
-                    }
-                    if !s.headline.isEmpty {
-                        Text(s.headline).font(Fonts.body(12)).foregroundStyle(.secondary).lineLimit(3)
-                            .fixedSize(horizontal: false, vertical: true)
                     }
                 }
                 .listRowBackground(Color.clear)
@@ -57,14 +51,14 @@ struct TodayList: View {
             Section {
                 DayNav()
                 if model.pendingCount > 0 {
-                    Text("\(model.pendingCount) waiting for iPhone").font(Fonts.body(12)).foregroundStyle(.secondary)
+                    Label("\(model.pendingCount) waiting for iPhone", systemImage: "iphone.slash").font(Fonts.body(13)).foregroundStyle(.secondary)
                 }
             }
         }
     }
 
     private func sectionHeader(_ t: String) -> some View {
-        Text(t.uppercased()).font(Fonts.display(14, .semibold)).tracking(1.2).foregroundStyle(WT.accent)
+        Text(t).font(Fonts.display(16, .semibold)).foregroundStyle(WT.accent)
     }
 }
 
@@ -110,7 +104,7 @@ private struct DayNav: View {
 }
 
 /// Shown until the phone has sent data once.
-private struct NotSyncedView: View {
+struct NotSyncedView: View {
     @EnvironmentObject private var model: WatchModel
     var body: some View {
         ScrollView {

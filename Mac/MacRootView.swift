@@ -33,11 +33,21 @@ struct MacRootView: View {
             .listStyle(.sidebar)
             .navigationSplitViewColumnWidth(min: 190, ideal: 210, max: 250)
         } detail: {
-            SectionView(section: model.section)
+            GeometryReader { g in
+                HStack(spacing: 0) {
+                    SectionView(section: model.section).frame(maxWidth: .infinity)
+                    // the Now panel needs a wide window (1000 pt: sidebar 210 plus 790 here)
+                    if model.section == .today && g.size.width >= 780 {
+                        Divider()
+                        NowPanel().frame(width: 340)
+                    }
+                }
+            }
                 .safeAreaInset(edge: .bottom, spacing: 0) { TimerBar(bar: model.timerBar) }
                 .toolbarBackground(Theme.spruce, for: .windowToolbar)
                 .toolbarBackground(.visible, for: .windowToolbar)
                 .toolbarColorScheme(.dark, for: .windowToolbar)
+                .toolbar { MacToolbar() }
         }
         .background(HideWindowTitle())
         .onAppear { placeDemoWindow() }
@@ -63,6 +73,7 @@ private struct SidebarRow: View {
     let section: NavSection
     let selected: Bool
     let action: () -> Void
+    @State private var hovering = false
 
     var body: some View {
         Button(action: action) {
@@ -70,10 +81,12 @@ private struct SidebarRow: View {
                 .foregroundColor(selected ? Theme.onInk : Theme.ink)
                 .padding(.vertical, 5).padding(.horizontal, 8)
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .background(RoundedRectangle(cornerRadius: 8, style: .continuous).fill(selected ? Theme.accent : Color.clear))
+                .background(RoundedRectangle(cornerRadius: 8, style: .continuous).fill(selected ? Theme.accent : (hovering ? Color.etv.elevatedSurface.opacity(0.6) : Color.clear)))
                 .contentShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
         }
         .buttonStyle(.plain)
+        .onHover { hovering = $0 }
+        .help(section.title)
         .accessibilityIdentifier("nav-" + section.rawValue)
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
@@ -92,5 +105,35 @@ private struct HideWindowTitle: NSViewRepresentable {
     private static func apply(_ w: NSWindow?) {
         guard let w = w else { return }
         w.titleVisibility = .hidden
+    }
+}
+
+/// Toolbar: the date control in the middle (previous day, Today, next day) and the Session window button.
+private struct MacToolbar: ToolbarContent {
+    var body: some ToolbarContent {
+        ToolbarItemGroup(placement: .principal) { DateControl() }
+        ToolbarItemGroup(placement: .primaryAction) { SessionWindowButton() }
+    }
+}
+
+private struct DateControl: View {
+    @EnvironmentObject var model: AppModel
+    var body: some View {
+        HStack(spacing: 4) {
+            Button { model.moveDay(by: -1) } label: { Image(systemName: "chevron.left") }
+                .help("Previous day (⌘[)").accessibilityLabel("Previous day").accessibilityIdentifier("toolbar-day-prev")
+            Button { model.goToday() } label: { Text(model.viewing == model.core.today ? "Today" : "Back to today") }
+                .help("Go to today (⌘T)").accessibilityIdentifier("toolbar-day-today")
+            Button { model.moveDay(by: 1) } label: { Image(systemName: "chevron.right") }
+                .help("Next day (⌘])").accessibilityLabel("Next day").accessibilityIdentifier("toolbar-day-next")
+        }
+    }
+}
+
+private struct SessionWindowButton: View {
+    @Environment(\.openWindow) private var openWindow
+    var body: some View {
+        Button { openWindow(id: "session") } label: { Image(systemName: "rectangle.expand.vertical") }
+            .help("Session window (⌥⌘S)").accessibilityLabel("Session window").accessibilityIdentifier("toolbar-session")
     }
 }

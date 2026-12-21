@@ -166,64 +166,49 @@ struct RidgeShape: Shape {
     static let near = RidgeShape(points: [(0, 0.8), (0.14, 0.5), (0.26, 0.72), (0.38, 0.35), (0.52, 0.78), (0.66, 0.45), (0.8, 0.8), (0.92, 0.55), (1, 0.7)].map { CGPoint(x: $0.0, y: $0.1) })
 }
 
-/// The spruce band at the top of every screen, with the ridge silhouette along its bottom edge.
+/// The short spruce band at the top of every screen except Today (Today has `TodayHeader`): one line of context, the title,
+/// the screen's sentence clamped to two lines (tap to read it all), and the ridge along the bottom edge. No sun: on Today the
+/// sun is the progress readout, here it would only decorate. `trailing` holds a 44 pt stepper (Week, Check-in).
 struct Band<Trailing: View>: View {
     @Environment(\.screenID) private var screenID
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     let header: ScreenHeader
-    var progress: Double? = nil
-    var progressLine: String? = nil
     @ViewBuilder var trailing: () -> Trailing
+    @State private var lineOpen = false
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            // the day / week buttons: an own opaque pill in the band (in the nav bar iOS 26 puts pale glass behind them)
-            if Trailing.self != EmptyView.self {
-                HStack(alignment: .top) {
-                    Spacer()
-                    trailing()
-                }
+        VStack(alignment: .leading, spacing: Space.xs) {
+            HStack(alignment: .center, spacing: Space.s) {
+                Text(header.kicker.withoutDots).etv(.subhead)
+                    .foregroundColor(Color.etv.bandSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .accessibilityIdentifier("band-kicker")
+                if Trailing.self != EmptyView.self { trailing() }
             }
-            Text(header.kicker.withoutDots).etv(.subhead)
-                .foregroundColor(Color.etv.bandSecondary)
-                .fixedSize(horizontal: false, vertical: true)
-                .accessibilityIdentifier("band-kicker")
-            Text(header.title).font(displayFont(48)).foregroundColor(.white)
-                .lineSpacing(-4)
+            .frame(minHeight: Trailing.self != EmptyView.self ? Tap.minimum : nil)
+            Text(header.title).etv(.largeTitle).foregroundColor(.white)
                 .fixedSize(horizontal: false, vertical: true)
                 .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("screen-" + screenID)
-            InlineText(header.lineHTML, size: Metrics.isPhone ? 17 : 18, color: Theme.bandText, boldColor: Theme.bandBold)
-                .frame(maxWidth: 560, alignment: .leading)
-            if let p = progress {
-                HStack(spacing: 10) {
-                    GeometryReader { g in
-                        ZStack(alignment: .leading) {
-                            Capsule().fill(Theme.progressTrack)
-                            Capsule().fill(Theme.progressFill).frame(width: max(12, g.size.width * CGFloat(max(0, min(1, p)))))
-                        }
-                    }
-                    .frame(height: 12)
-                    Text("\(Int((max(0, min(1, p)) * 100).rounded()))%").font(Fonts.display(20)).foregroundColor(.white)
-                        .frame(minWidth: 44, alignment: .trailing)
-                }
-                .padding(.top, 10)
-                .accessibilityElement(children: .ignore)
-                .accessibilityLabel("Progress \(Int((p * 100).rounded())) percent")
+            if !header.lineHTML.isEmpty {
+                Text(attributed(header.lineHTML.withoutDots, boldColor: Theme.bandBold))
+                    .etv(.callout)
+                    .foregroundColor(Theme.bandText)
+                    .lineLimit(lineOpen ? nil : 2)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: 560, alignment: .leading)
+                    .contentShape(Rectangle())
+                    .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
             }
-            if let l = progressLine { Text(l).font(Fonts.body(15)).foregroundColor(Theme.bandKicker) }
         }
-        .padding(.horizontal, Metrics.bandPadding).padding(.top, Metrics.isPhone ? 8 : 14).padding(.bottom, 58)
+        .padding(.horizontal, Space.margin).padding(.top, Space.s).padding(.bottom, 40)
         .frame(maxWidth: Theme.contentWidth + 40, alignment: .leading)
         .frame(maxWidth: .infinity)
         .background(alignment: .bottom) {
             ZStack(alignment: .bottom) {
-                // The sun sits in the valley of the far ridge, below the text (the band has 58 pt of room under it).
-                GeometryReader { g in
-                    Circle().fill(Theme.progressFill.opacity(0.95)).frame(width: 26, height: 26)
-                        .position(x: g.size.width * 0.63, y: g.size.height - 30)
-                }
-                RidgeShape.far.fill(Color(hex: 0x2b5547)).frame(height: 58)
-                RidgeShape.near.fill(Theme.bg).frame(height: 30)
+                RidgeShape.far.fill(Color(hex: 0x2b5547)).frame(height: 36)
+                RidgeShape.near.fill(Theme.bg).frame(height: 18)
             }
             .accessibilityHidden(true)
         }
@@ -232,6 +217,39 @@ struct Band<Trailing: View>: View {
 }
 extension Band where Trailing == EmptyView {
     init(header: ScreenHeader) { self.init(header: header, trailing: { EmptyView() }) }
+}
+
+/// Previous week, This week, next week in a short band: each at least 44 pt (the old pill had 24 pt arrows).
+struct WeekStepper: View {
+    let previous: () -> Void
+    let current: () -> Void
+    let next: () -> Void
+
+    var body: some View {
+        HStack(spacing: 0) {
+            arrow("chevron.left", TodayText.previousWeek, id: "day-prev", previous)
+            Button(action: current) {
+                Text(TodayText.thisWeekButton).etv(.subhead).foregroundColor(.white)
+                    .padding(.horizontal, Space.s).frame(minHeight: Tap.minimum).contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .help("Go to this week")
+            .accessibilityIdentifier("day-today")
+            arrow("chevron.right", TodayText.nextWeek, id: "day-next", next)
+        }
+        .fixedSize()
+    }
+
+    private func arrow(_ symbol: String, _ label: String, id: String, _ action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol).font(.system(size: 16, weight: .bold)).foregroundColor(.white)
+                .frame(width: Tap.minimum, height: Tap.minimum).contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .help(label)
+        .accessibilityLabel(label)
+        .accessibilityIdentifier(id)
+    }
 }
 
 /// Wraps a screen's body in the centred, padded content column.

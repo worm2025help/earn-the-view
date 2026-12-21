@@ -32,37 +32,60 @@ struct PlanView: View {
 
     // MARK: map + bars
 
+    /// Three block rows of four squares (56 pt, whole square is a button to that week), then the run chart.
     private func mapCard(_ s: PlanEngine.PlanScreen) -> some View {
-        Card {
-            Text(ScreenText.mapTitle).font(displayFont(26))
-            HStack(spacing: Metrics.isPhone ? 3 : 4) {
-                ForEach(s.map, id: \.week) { c in
-                    ZStack {
-                        RoundedRectangle(cornerRadius: 8).fill(Theme.block[c.block - 1])
-                        if c.isEasy { Stripes().clipShape(RoundedRectangle(cornerRadius: 8)) }
-                        Text("\(c.week)").font(Fonts.body(Metrics.isPhone ? 13 : 16, .bold)).minimumScaleFactor(0.7).lineLimit(1).foregroundColor(.white)
+        let engine = model.engine
+        let cw = engine.week(of: model.viewing)
+        return Card {
+            Text(ScreenText.mapTitle).etv(.title2).foregroundColor(Color.etv.textPrimary).accessibilityAddTraits(.isHeader)
+            ForEach(1...3, id: \.self) { b in
+                let cells = s.map.filter { $0.block == b }
+                VStack(alignment: .leading, spacing: Space.s) {
+                    Text("Block \(b), \(Content.blocks[b - 1].name)").etv(.title3).foregroundColor(Color.etv.textPrimary)
+                        .accessibilityAddTraits(.isHeader)
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 56, maximum: 72), spacing: Space.s, alignment: .top)], alignment: .leading, spacing: Space.s) {
+                        ForEach(cells, id: \.week) { c in
+                            weekSquare(c, engine: engine, currentWeek: cw, block: Content.blocks[b - 1].name)
+                        }
                     }
-                    .frame(height: Metrics.isPhone ? 40 : 46)
-                    .overlay(RoundedRectangle(cornerRadius: 8).stroke(c.isCurrent ? Theme.accent : Color.clear, lineWidth: 3))
-                    .accessibilityLabel("Week \(c.week)\(c.isEasy ? ", easy week" : "")\(c.isCurrent ? ", this week" : "")")
                 }
+                .padding(.top, b == 1 ? Space.xs : Space.s)
             }
-            .padding(.top, 8)
-            Hint(ScreenText.mapHint)
-            Text(ScreenText.longestTitle).font(displayFont(21)).padding(.top, 8)
-            ForEach(s.bars, id: \.week) { b in
-                HStack(spacing: 8) {
-                    Text("W\(b.week)").font(Fonts.body(15)).foregroundColor(Theme.mute).frame(width: Metrics.isPhone ? 34 : 40, alignment: .leading)
-                    GeometryReader { g in
-                        RoundedRectangle(cornerRadius: 5).fill(b.isCurrent ? Theme.accent : Theme.sage)
-                            .frame(width: g.size.width * CGFloat(b.fraction), height: 16)
-                    }.frame(height: 16)
-                    Text(b.label).font(Fonts.body(15, .semibold)).frame(width: Metrics.isPhone ? 76 : 90, alignment: .trailing)
-                        .lineLimit(1).minimumScaleFactor(0.8)
-                }
-            }
+            Hint("Striped squares are easy weeks. The red outline is this week. A tick means 80% or more done. Tap a week to open it.")
+            Text(ScreenText.longestTitle).etv(.title2).foregroundColor(Color.etv.textPrimary).padding(.top, Space.s)
+                .accessibilityAddTraits(.isHeader)
+            RunChart(bars: s.bars, easyWeeks: Set(s.map.filter(\.isEasy).map(\.week)))
             Hint(ScreenText.longestHint)
         }
+    }
+
+    private func weekSquare(_ c: PlanEngine.MapCell, engine: PlanEngine, currentWeek cw: Int, block: String) -> some View {
+        let done = c.week < cw && engine.weekDoneFraction(week: c.week) >= 0.8
+        let caption = c.isCurrent ? "now" : (c.isEasy ? "easy" : "")
+        return Button { model.show(day: engine.mondayOfWeek(c.week)) } label: {
+            VStack(spacing: Space.xxs) {
+                ZStack {
+                    RoundedRectangle(cornerRadius: Radius.field, style: .continuous).fill(Color.etv.groupedBackground)
+                    if c.isEasy { Stripes(color: Color.etv.tickRing.opacity(0.35)).clipShape(RoundedRectangle(cornerRadius: Radius.field, style: .continuous)) }
+                    RoundedRectangle(cornerRadius: Radius.field, style: .continuous)
+                        .strokeBorder(c.isCurrent ? Color.etv.accent : Color.etv.separator, lineWidth: c.isCurrent ? 3 : 1)
+                    HStack(spacing: Space.xxs) {
+                        Text("\(c.week)").etv(.numeralM).foregroundColor(Color.etv.textPrimary)
+                        if done { Image(systemName: "checkmark").font(.system(size: 12, weight: .bold)).foregroundColor(Color.etv.success) }
+                    }
+                }
+                .frame(height: 56)
+                Text(caption.isEmpty ? " " : caption).etv(.caption)
+                    .foregroundColor(c.isCurrent ? Color.etv.textPrimary : Color.etv.textSecondary)
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .help("Open week \(c.week)")
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Week \(c.week)" + (c.isCurrent ? ", current" : (c.week > cw ? ", not started" : (done ? ", done" : ""))) + (c.isEasy ? ", easy week" : "") + ", block \(c.block), \(block)")
+        .accessibilityAddTraits(.isButton)
+        .accessibilityIdentifier("plan-week-\(c.week)")
     }
 
     private func tableCard(_ s: PlanEngine.PlanScreen) -> some View {
@@ -176,6 +199,7 @@ struct PlanView: View {
 /// Diagonal stripes marking easy weeks.
 @MainActor
 struct Stripes: View {
+    var color: Color = Color.white.opacity(0.22)
     var body: some View {
         GeometryReader { g in
             Path { p in
@@ -186,7 +210,7 @@ struct Stripes: View {
                     x += 9
                 }
             }
-            .stroke(Color.white.opacity(0.22), lineWidth: 3)
+            .stroke(color, lineWidth: 3)
         }
     }
 }

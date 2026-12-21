@@ -70,3 +70,49 @@ Per-set logging and set types; session duration and tick timestamps; Apple Healt
 - 2.3 `TimerNotifications`: one local notification per phase end, rescheduled on start/pause/skip/+15/stop; permission asked on first timer.
 - 2.10 Setup (iPhone): haptics switch (`etv.haptics`), auto-rest switch (existing), notification explainer with "Allow notifications", Watch "Return to App" tip.
 - Status: build green; UI tests green (Mac 6/6, iPhone 4/4, Stop via the sheet verified); screenshots checked (dock and Today/Setup fine in light and dark). The Watch switch over `HapticCue` now goes through `WatchHaptics`.
+
+## Iteration 2, Watch side (branch `iteration-2-watch`)
+
+- 2.4 done: `NowView` (next item, 60 pt Done button, Crown weight with minus/plus fallback), paged root (`WatchRoot`: Now, Today), Today rows without cues, no caps in headers, timer chip to reopen a swiped-away timer.
+- 2.5 done: timer page with ring, tap digits to pause, 52 pt Pause/Skip, Crown ±15 s (only while running), sentence-case phase names, Always-On variant (thin ring, digits once a second), Stop in the toolbar, "Done" screen returns to Now after 2 s unless touched.
+- 2.6 done: `WatchHaptics` map including `hardPhase`, `restDone`, `dayComplete`, one `.retry` after 10 s unsynced; auto-rest after A2/B2 (uses `startsRest`).
+- 2.7 done: `WatchItem` lift fields, weight saved on Done or after 1.5 s; Done sends `markDone` (on), un-tick sends `toggleTick`; last time's weight carried when the box is empty.
+- Not done: tomorrow's session name on the all-done state, double-tap gesture, "Last synced" line, Watch screenshots (the screenshots workflow has no Watch step). Built green on CI; never run on a device or simulator.
+
+## Iteration 3, iPhone and shared screens (branch `iteration-3`, not merged)
+
+**Status:** written without a Swift toolchain in the container; see the CI notes in the branch's last commit message for what has been compiled.
+
+- 3.1 Check-in trends: `Shared/TrendCharts.swift` (`TrendCard`, `LiftTrendCard`, `RunChart`), one small chart per rating on a fixed 1-5 axis, pale raw dots under a 3-week trend line, missed weeks stay gaps, direction in words plus an arrow glyph, audio-graph descriptors. `chartTrend` token in `Colors.swift`.
+- 3.2 Core: `liftHistory(_:)`, `liftTrends`, `ratingTrends`, `weekDoneFraction`, `dayCompleteSummary` in `Trends.swift`, tests in `TrendsTests.swift`.
+- 3.3 Rating control: 48 pt discs, selected disc filled with `textPrimary`, "poor" and "great" under the ends.
+- 3.4 `DaySummaryCard` first on Today when every morning item is ticked.
+- 3.5 Week rows: glyph plus short name per session, done count, today bar and tag, short band with 44 pt week stepper.
+- 3.6 12 weeks: three block rows of four 56 pt squares ("now", "easy", done check), directly labelled bar chart.
+- 3.7 `Band` is the short variant; no tracked caps, no sun (Today keeps its own header).
+- Demo: `-ETVStart yyyy-mm-dd` loads sample check-ins and lift logs for screenshots.
+
+## Iteration 4, Setup items (4.4, 4.5, 4.6): branch `iteration-4-setup`
+
+- **4.4 Onboarding:** `Shared/OnboardingView.swift`. A four-step sheet (start date, units, hike day, prep) shown once, only when the plan is still pre-start and `etv.onboarded` is unset. "Skip" is always visible; each choice saves at once through the same actions as Setup. Never shown in demo or `-ETVFreshStore` launches, so UI tests are unaffected; `-ETVOnboarding YES` forces it (screenshots).
+- **4.5 Appearance:** `Shared/Appearance.swift`. System / Dark / Light chips in Setup (`etv.appearance`), applied with `preferredColorScheme` at the app root. Increase Contrast: `Color(light:dark:lightHC:darkHC:)` in `Colors.swift`, used for textPrimary, textSecondary, textTertiary, separator, accent and tickRing. The HC values are chosen, not yet measured.
+- **4.6 Expiry banner:** reads `ExpirationDate` from the embedded provisioning profile (iPhone builds installed from Xcode only). Banner at the top of the app when 2 days or less remain, dismissible per day, plus a "This install" card in Setup. Hidden on the simulator, Mac and any build without a profile. `-ETVExpiryDays N` fakes it.
+- **Not verified on a Mac yet** unless CI results are listed in the hand-off.
+
+## Iteration 4: Back care, Videos, Why (branch `iteration-4-safety`)
+
+**Done:** 4.3 and 4.7 (presentation and ordering only; plan text, safety copy and links untouched).
+- `Shared/SafetyViews.swift`: `TrafficLightButton` (glyph + word + range, 56 pt, ids `back-g/y/r`, `shin-g/y/r` unchanged), `SafetyChip` ("Back: green", "Back: not checked", "Back: red, stop"; shins likewise) shown in the gym and run card header, `RedFlagCard` (2 pt destructive outline, `xmark.octagon.fill`, never collapsed, pinned first), `BackCareView`.
+- Traffic-light rows on the Back care page get a glyph per tone next to the core's own words.
+- Why: rules are disclosure rows (`why-rule-N`, 44 pt, "Why rule N, collapsed"). Videos: search field (`videos-search`), "No demos match" + Clear search, rows with 96 pt thumbnail, "Watch on YouTube" and "Show animation".
+- UI test: `testSafetyPages`, plus a chip check in the Today flow.
+
+**Not done:** the chip does not scroll to the check on tap (it needs the Today scroll proxy, owned elsewhere); the Back care page does not repeat the hinge-stage buttons (they stay in the Today back check). Videos uses an inline search field, not `.searchable`, so it works without a navigation container.
+
+**Not verified:** nothing SwiftUI has been compiled yet.
+
+## Iteration 3, Mac status (branch `iteration-3-mac`)
+
+- **3.8 partial.** Today on a window of 1000 pt or more gets a Now panel (340 pt, right of the content) showing the next unticked item: big demo, cue, steps, demo links and the running timer; it is hidden on narrower windows and on other screens. It is an `HStack` inside the detail column, not a third `NavigationSplitView` column (a hidden third column is fragile on macOS 13, and the sidebar keeps its plain button rows). No row selection model yet: the panel follows "next item". `MacTodayView` density is not done (Today is still the shared view).
+- **3.9 done except row hover/focus.** `Mac/MacCommands.swift`: File (Export, Import: open Setup), View (⌘1 to ⌘8, Session Window ⌥⌘S), Plan (⌘T, ⌘[ ⌘], ⌥⌘[ ⌥⌘], Easy Week ⌥⌘E), Session (Tick Next ⌘Return, weight ⌃⌘↑/↓, Felt Easy ⌘E, Rest ⌘R, Pause ⇧⌘P, Skip ⇧⌘→, Stop ⌘.), Help. Deviations from 07: no global Space (it would fight the note field; Space works in the Session window), weight uses ⌃⌘↑/↓ because ⌥↑/↓ move the caret in text. Toolbar date control (previous, Today, next) and a Session window button; sidebar rows have a hover state and tooltip.
+- **3.10 partial.** Session window (`Window("Session")`, Space ticks, ↑/↓ weight, E, R) and a menu bar timer (`MenuBarExtra`) are in. `Table` for Week and the 12-week plan is not: those views belong to the iPhone check-in work.

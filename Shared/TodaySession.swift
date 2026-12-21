@@ -92,6 +92,8 @@ struct SessionSection: View {
                 if !session.mins.isEmpty {
                     Text(session.mins).etv(.subhead).foregroundColor(Color.etv.textSecondary)
                 }
+                if session.hasBackCheck { SafetyChip(kind: .back, day: day) }
+                if session.hasShinCheck { SafetyChip(kind: .shin, day: day) }
             }
             Spacer(minLength: Space.s)
             if !session.items.isEmpty && !swapActive {
@@ -130,6 +132,7 @@ struct SessionSection: View {
         }
         .menuStyle(.borderlessButton)
         .fixedSize()
+        .accessibilityLabel(title)
         .accessibilityIdentifier("swap-menu-" + session.id)
     }
 

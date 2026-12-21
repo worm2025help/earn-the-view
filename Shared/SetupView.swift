@@ -21,6 +21,8 @@ struct SetupView: View {
                     whereCard(engine)
                     prepCard(engine)
                     DataCard()
+                    AppearanceCard()
+                    ExpiryNoteCard()
                 }
             }
         }
@@ -305,4 +307,20 @@ struct DataCard: View {
     }
 
     private func report(_ s: String, error: Bool) { status = s; statusIsError = error }
+}
+
+// MARK: - Sideload expiry note (Setup)
+
+/// Shows how long this install lasts, when the app can tell (iPhone build installed from Xcode). Hidden otherwise.
+@MainActor
+struct ExpiryNoteCard: View {
+    var body: some View {
+        if let n = SideloadExpiry.daysLeft {
+            Card {
+                Text("This install").font(displayFont(26))
+                Text(SideloadExpiry.message(daysLeft: n)).font(Fonts.body(17)).accessibilityIdentifier("setup-expiry")
+                Hint("Apps signed with a free Apple ID stop opening after 7 days. Reinstalling over the old copy keeps your data. Deleting the app deletes it.")
+            }
+        }
+    }
 }

@@ -1,6 +1,7 @@
 import SwiftUI
 import EarnTheViewCore
 
+/// Week: seven whole-row buttons (date, the sessions as glyph + short name, a done count), then the week's cards and the easy-week switch.
 @MainActor
 struct WeekView: View {
     @EnvironmentObject var model: AppModel
@@ -12,25 +13,34 @@ struct WeekView: View {
         ScrollView {
             VStack(spacing: 0) {
                 Band(header: screen.header) {
-                    DayNav(previousLabel: TodayText.previousWeek, middleTitle: TodayText.thisWeekButton, nextLabel: TodayText.nextWeek,
-                           previous: { model.moveWeek(by: -1) }, middle: { model.goToday() }, next: { model.moveWeek(by: 1) })
+                    WeekStepper(previous: { model.moveWeek(by: -1) }, current: { model.goToday() }, next: { model.moveWeek(by: 1) })
                 }
                 Column {
-                    Card {
-                        if Metrics.isPhone { phoneRows(screen) } else { tableRows(screen) }
+                    VStack(spacing: 0) {
+                        ForEach(Array(screen.rows.enumerated()), id: \.element.day) { i, row in
+                            if i > 0 { Rectangle().fill(Color.etv.separator).frame(height: 1) }
+                            WeekDayRow(row: row, plan: engine.plan(for: row.day), morning: engine.dayProgress(row.day),
+                                       evening: engine.dayProgress(row.day, evening: true), isPast: row.day < engine.today) {
+                                model.show(day: row.day)
+                            }
+                        }
                     }
+                    .background(Color.etv.surface)
+                    .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: Radius.card, style: .continuous).strokeBorder(Color.etv.separator, lineWidth: 1))
+
                     if screen.hasWeekCards {
-                        LazyVGrid(columns: [GridItem(.adaptive(minimum: 240), spacing: 12, alignment: .top)], alignment: .leading, spacing: 12) {
+                        LazyVGrid(columns: [GridItem(.adaptive(minimum: 240), spacing: Space.m, alignment: .top)], alignment: .leading, spacing: Space.m) {
                             ForEach(screen.cards, id: \.title) { c in
-                                VStack(alignment: .leading, spacing: 4) {
-                                    Text(c.title).font(displayFont(21))
-                                    Text(c.body.withoutDots).font(Fonts.body(16))
-                                    if let b = c.bodyHTML { InlineText(b) }
+                                VStack(alignment: .leading, spacing: Space.xs) {
+                                    Text(c.title).etv(.title3).foregroundColor(Color.etv.textPrimary)
+                                    Text(c.body.withoutDots).etv(.body).foregroundColor(Color.etv.textPrimary)
+                                    if let b = c.bodyHTML { RichText(b, style: .callout) }
                                     Hint(c.hintHTML)
                                 }
-                                .padding(12)
+                                .padding(Space.m)
                                 .frame(maxWidth: .infinity, alignment: .topLeading)
-                                .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.line, lineWidth: 1))
+                                .overlay(RoundedRectangle(cornerRadius: Radius.field, style: .continuous).strokeBorder(Color.etv.separator, lineWidth: 1))
                             }
                         }
                         HStack {
@@ -46,59 +56,102 @@ struct WeekView: View {
         .background(Theme.bg)
         .screenTitle(NavSection.week.title)
     }
+}
 
-    /// Mac: one table.
-    private func tableRows(_ screen: PlanEngine.WeekScreen) -> some View {
-        Grid(alignment: .leading, horizontalSpacing: 12, verticalSpacing: 0) {
-            GridRow {
-                ForEach(ScreenText.weekColumns, id: \.self) { Text($0).font(Fonts.body(14, .semibold)).foregroundColor(Theme.mute) }
-            }
-            .padding(.vertical, 8)
-            ForEach(screen.rows, id: \.day) { row in
-                Divider().gridCellUnsizedAxes(.horizontal)
-                GridRow {
-                    dayButton(row)
-                    Text(row.morning).font(Fonts.body(16))
-                    eveningText(row)
-                    Text(row.doneText.withoutDots).font(Fonts.body(16))
-                }
-                .padding(.vertical, 8)
-                .background(row.isToday ? Theme.todayRow : Color.clear)
-            }
-        }
-    }
+/// One day of the week as a single button: "Mon 21", the morning sessions as kind glyph + short name, the evening on its own line,
+/// and the done count on the right ("12 of 17", or a check when everything was done). Today has an accent bar and a "Today" tag.
+@MainActor
+struct WeekDayRow: View {
+    let row: PlanEngine.WeekRow
+    let plan: DayPlan
+    let morning: EarnTheViewCore.Progress
+    let evening: EarnTheViewCore.Progress
+    let isPast: Bool
+    let action: () -> Void
+    @State private var hovering = false
 
-    /// Phone: each day is a small block (the four columns would not fit).
-    private func phoneRows(_ screen: PlanEngine.WeekScreen) -> some View {
-        VStack(spacing: 0) {
-            ForEach(Array(screen.rows.enumerated()), id: \.element.day) { i, row in
-                if i > 0 { Divider() }
-                VStack(alignment: .leading, spacing: 3) {
-                    HStack {
-                        dayButton(row)
-                        Spacer()
-                        Text(row.doneText.withoutDots).font(Fonts.body(14)).foregroundColor(Theme.mute)
+    private var names: [String] { row.morning.components(separatedBy: " + ") }
+
+    var body: some View {
+        Button(action: action) {
+            HStack(alignment: .top, spacing: Space.m) {
+                VStack(alignment: .leading, spacing: Space.xxs) {
+                    Text("\(row.day.shortText.prefix(3)) \(row.day.day)").etv(.title3)
+                        .fontWeight(row.isToday ? .bold : .semibold)
+                        .foregroundColor(Color.etv.textPrimary)
+                    if row.isToday {
+                        Text("Today").etv(.caption).foregroundColor(Color.etv.textPrimary)
+                            .padding(.horizontal, Space.s).padding(.vertical, Space.xxs)
+                            .background(RoundedRectangle(cornerRadius: Radius.tag, style: .continuous).fill(Color.etv.separator))
                     }
-                    Text(row.morning).font(Fonts.body(16))
-                    eveningText(row)
                 }
-                .padding(.vertical, 8).padding(.horizontal, 4)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .background(row.isToday ? Theme.todayRow : Color.clear)
-            }
-        }
-    }
+                .frame(width: 64, alignment: .leading)
 
-    private func dayButton(_ row: PlanEngine.WeekRow) -> some View {
-        Button { model.show(day: row.day) } label: {
-            Text(row.label).font(Fonts.body(16, .semibold)).underline().contentShape(Rectangle())
-        }.buttonStyle(.plain)
+                VStack(alignment: .leading, spacing: Space.xs) {
+                    FlowLayout(spacing: Space.m) {
+                        ForEach(Array(plan.morning.enumerated()), id: \.offset) { i, s in
+                            sessionTag(SessionKind(sessionID: s.id), i < names.count ? names[i] : s.title)
+                        }
+                    }
+                    if let e = row.evening {
+                        sessionTag(.evening, e)
+                    } else {
+                        Text("Free evening").etv(.subhead).foregroundColor(Color.etv.textSecondary)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+
+                count
+            }
+            .padding(.vertical, Space.m).padding(.leading, Space.l).padding(.trailing, Space.m)
+            .frame(maxWidth: .infinity, minHeight: 64, alignment: .leading)
+            .background(hovering ? Color.etv.elevatedSurface.opacity(0.6) : Color.clear)
+            .overlay(alignment: .leading) {
+                if row.isToday { Rectangle().fill(Color.etv.accent).frame(width: 3) }
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .onHover { hovering = $0 }
+        .help("Open \(row.day.longText) in Today")
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(spoken)
+        .accessibilityAddTraits(.isButton)
         .accessibilityIdentifier("week-day-" + row.day.iso)
     }
 
-    @ViewBuilder
-    private func eveningText(_ row: PlanEngine.WeekRow) -> some View {
-        if let e = row.evening { Text(e).font(Fonts.body(16)) }
-        else { Text(ScreenText.freeEvening).font(Fonts.body(16)).foregroundColor(Theme.mute) }
+    private func sessionTag(_ kind: SessionKind, _ name: String) -> some View {
+        HStack(spacing: Space.xs) {
+            Image(systemName: kind.symbol).font(.system(size: 13, weight: .semibold)).foregroundColor(kind.color)
+            Text(name).etv(.subhead).foregroundColor(Color.etv.textPrimary)
+        }
+    }
+
+    @ViewBuilder private var count: some View {
+        let allDone = morning.total > 0 && morning.done >= morning.total && evening.done >= evening.total
+        VStack(alignment: .trailing, spacing: Space.xxs) {
+            if allDone && (isPast || row.isToday) {
+                Image(systemName: "checkmark.circle.fill").font(.system(size: 24)).foregroundColor(Color.etv.success)
+                Text("done").etv(.caption).foregroundColor(Color.etv.textSecondary)
+            } else if morning.total > 0 {
+                HStack(alignment: .firstTextBaseline, spacing: Space.xs) {
+                    Text("\(morning.done)").etv(.numeralM)
+                        .foregroundColor(isPast && morning.done == 0 ? Color.etv.textSecondary : Color.etv.textPrimary)
+                    Text("of \(morning.total)").etv(.caption).foregroundColor(Color.etv.textSecondary)
+                }
+                if evening.total > 0 {
+                    Text("Evening \(evening.done) of \(evening.total)").etv(.caption).foregroundColor(Color.etv.textSecondary)
+                }
+            }
+        }
+        .fixedSize()
+    }
+
+    private var spoken: String {
+        var parts = [row.day.longText + (row.isToday ? ", today" : "")]
+        parts.append(names.joined(separator: " and "))
+        parts.append(row.evening.map { "Evening, \($0)" } ?? "Free evening")
+        if morning.total > 0 { parts.append("\(morning.done) of \(morning.total) done" + (evening.total > 0 ? ", evening \(evening.done) of \(evening.total)" : "")) }
+        return parts.joined(separator: ". ") + "."
     }
 }

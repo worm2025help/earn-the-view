@@ -41,10 +41,24 @@ if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
   ios_shot plan-light light -ETVTab plan
   ios_shot checkin-light light -ETVTab checkin
   ios_shot more-light light -ETVTab more
+  ios_shot week-dark dark -ETVTab week
+  ios_shot checkin-hist-light light -ETVTab checkin -ETVStart 2026-10-05
+  ios_shot checkin-hist-dark dark -ETVTab checkin -ETVStart 2026-10-05
+  ios_shot trends-light light -ETVTab checkin -ETVStart 2026-10-05 -ETVScrollTo trends
+  ios_shot trends-dark dark -ETVTab checkin -ETVStart 2026-10-05 -ETVScrollTo trends
+  ios_shot plan-hist-light light -ETVTab plan -ETVStart 2026-10-05
+  ios_shot plan-hist-dark dark -ETVTab plan -ETVStart 2026-10-05
+  ios_shot week-hist-light light -ETVTab week -ETVStart 2026-10-05
   ios_shot why-light light -ETVTab why
   ios_shot setup-light light -ETVTab setup
+  ios_shot setup-dark dark -ETVTab setup
+  ios_shot onboarding-light light -ETVTab today -ETVOnboarding YES
+  ios_shot onboarding-dark dark -ETVTab today -ETVOnboarding YES
+  ios_shot expiry-light light -ETVTab today -ETVExpiryDays 1
   ios_shot back-light light -ETVTab back
   ios_shot guide-light light -ETVTab guide
+  ios_shot back-dark dark -ETVTab back
+  ios_shot guide-dark dark -ETVTab guide
   ios_shot gifsheet-light light -ETVTab today -ETVScrollTo gym -ETVSheet gif
   ios_shot today-large light -ETVTab today -UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityL
   xcrun simctl shutdown "$P" >/dev/null 2>&1

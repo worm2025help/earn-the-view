@@ -49,7 +49,8 @@ final class AppModel: ObservableObject {
     init() {
         if DemoMode.isOn {
             let day = DemoMode.date
-            core = AppCore(data: DemoData.make(today: day), today: day)
+            let data = DemoMode.start.map { DemoData.withHistory(today: day, start: $0) } ?? DemoData.make(today: day)
+            core = AppCore(data: data, today: day)
             section = DemoMode.section ?? .today
         } else if DemoMode.freshStore {
             let dir = FileManager.default.temporaryDirectory.appendingPathComponent("etv-ui-" + UUID().uuidString, isDirectory: true)

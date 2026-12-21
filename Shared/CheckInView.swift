@@ -9,17 +9,25 @@ struct CheckInView: View {
         let engine = model.engine
         let screen = engine.checkInScreen(viewing: model.viewing)
 
+        let week = engine.week(of: screen.monday.adding(days: 6))
+        let retest = [0, 8, 12].contains(min(week, 13))
+
+        ScrollViewReader { proxy in
         ScrollView {
             VStack(spacing: 0) {
                 Band(header: screen.header) {
-                    DayNav(previousLabel: TodayText.previousWeek, middleTitle: TodayText.thisWeekButton, nextLabel: TodayText.nextWeek,
-                           previous: { model.moveWeek(by: -1) }, middle: { model.goToday() }, next: { model.moveWeek(by: 1) })
+                    WeekStepper(previous: { model.moveWeek(by: -1) }, current: { model.goToday() }, next: { model.moveWeek(by: 1) })
                 }
                 Column {
+                    if retest {
+                        Note { Text(week == 0 ? "Week 0: take the benchmarks before you start." : "Retest week: fill in the Week \(min(week, 12)) column, done fresh.")
+                            .etv(.callout).foregroundColor(Color.etv.textPrimary) }
+                        BenchmarksCard(notes: screen.symmetryNotes)
+                    }
                     ratingsCard(screen)
                     suggestionsCard(screen)
-                    trendCard(screen)
-                    BenchmarksCard(notes: screen.symmetryNotes)
+                    TrendsSection(viewing: screen.monday.adding(days: 6), currentWeek: week).id("trends")
+                    if !retest { BenchmarksCard(notes: screen.symmetryNotes) }
                     tripCard(engine)
                 }
             }
@@ -27,26 +35,22 @@ struct CheckInView: View {
         .dismissKeyboardOnScroll()
         .background(Theme.bg)
         .screenTitle(NavSection.checkin.title)
+        .onAppear {
+            if DemoMode.isOn, DemoMode.scrollTo == "trends" {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { proxy.scrollTo("trends", anchor: .top) }
+            }
+        }
+        }
     }
 
     // MARK: ratings
 
     private func ratingsCard(_ s: PlanEngine.CheckInScreen) -> some View {
         Card {
-            Text(ScreenText.ratingsTitle).font(displayFont(26))
+            Text(ScreenText.ratingsTitle).etv(.title2).foregroundColor(Color.etv.textPrimary).accessibilityAddTraits(.isHeader)
             ForEach(Array(s.ratings.enumerated()), id: \.offset) { i, r in
                 if i > 0 { Divider() }
-                VStack(alignment: .leading, spacing: 6) {
-                    Text(r.question.name).font(Fonts.body(17, .semibold))
-                    HStack(spacing: 6) {
-                        ForEach(1...5, id: \.self) { v in
-                            Chip(title: "\(v)", on: r.value == v, id: "rate-\(r.question.key)-\(v)") {
-                                model.act(.rate(question: r.question.key, value: v, viewing: s.monday))
-                            }
-                        }
-                    }
-                }
-                .padding(.vertical, 4)
+                RatingRow(question: r.question, value: r.value, monday: s.monday)
             }
         }
     }
@@ -55,13 +59,16 @@ struct CheckInView: View {
 
     private func suggestionsCard(_ s: PlanEngine.CheckInScreen) -> some View {
         Card {
-            Text(ScreenText.changesTitle).font(displayFont(26))
+            Text(ScreenText.changesTitle).etv(.title2).foregroundColor(Color.etv.textPrimary).accessibilityAddTraits(.isHeader)
             if s.suggestions.isEmpty {
                 InlineText(ScreenText.changesNothing)
             } else {
                 ForEach(Array(s.suggestions.enumerated()), id: \.offset) { _, sug in
                     VStack(alignment: .leading, spacing: 6) {
-                        InlineText("<b>\(sug.title)</b> \(sug.detail)")
+                        HStack(alignment: .firstTextBaseline, spacing: Space.s) {
+                            Image(systemName: "exclamationmark.triangle").foregroundColor(Color.etv.warning).accessibilityHidden(true)
+                            InlineText("<b>\(sug.title)</b> \(sug.detail)")
+                        }
                         ButtonRow {
                             ForEach(Array(sug.buttons.enumerated()), id: \.offset) { _, b in
                                 ActionButton(title: b.label, primary: b.primary, small: true, id: "suggest-" + b.action) { perform(b) }
@@ -90,53 +97,11 @@ struct CheckInView: View {
         }
     }
 
-    // MARK: trend
-
-    private func trendCard(_ s: PlanEngine.CheckInScreen) -> some View {
-        Card {
-            Text(ScreenText.trendTitle).font(displayFont(26))
-            ScrollView(.horizontal) {
-                Grid(alignment: .center, horizontalSpacing: 3, verticalSpacing: 3) {
-                    GridRow {
-                        Text("").frame(width: 150)
-                        ForEach(Array(s.trendWeeks.enumerated()), id: \.offset) { _, w in
-                            Text(w).font(Fonts.body(13)).foregroundColor(Theme.mute).frame(width: 44)
-                        }
-                    }
-                    ForEach(s.trend, id: \.key) { row in
-                        GridRow {
-                            Text(row.name).font(Fonts.body(14)).frame(width: 150, alignment: .leading)
-                            ForEach(Array(row.values.enumerated()), id: \.offset) { _, v in trendCell(v) }
-                        }
-                    }
-                }
-            }
-            Hint(ScreenText.trendHint)
-        }
-    }
-
-    private func trendCell(_ v: Int?) -> some View {
-        let fill: Color = {
-            switch v {
-            case 1?, 2?: return Theme.accent
-            case 3?: return Color(light: 0xd9d2a4, dark: 0x5a5430)
-            case 4?: return Theme.sage
-            case 5?: return Color(hex: 0x2f5247)
-            default: return Theme.line
-            }
-        }()
-        let text: Color = (v == 4) ? Color(hex: 0x0c1311) : (v == nil ? Theme.ink : (v == 3 ? Theme.ink : .white))
-        return Text(v.map { "\($0)" } ?? "")
-            .font(Fonts.body(14, .semibold)).foregroundColor(text)
-            .frame(width: 44, height: 28)
-            .background(RoundedRectangle(cornerRadius: 5).fill(fill))
-    }
-
     // MARK: Trip
 
     private func tripCard(_ engine: PlanEngine) -> some View {
         Card {
-            Text(ScreenText.tripTitle).font(displayFont(26))
+            Text(ScreenText.tripTitle).etv(.title2).foregroundColor(Color.etv.textPrimary).accessibilityAddTraits(.isHeader)
             Text("Week 12, \(engine.tripDoneCount) of \(Content.tripMarkers.count)").font(Fonts.body(15)).foregroundColor(Theme.mute)
             ForEach(Array(Content.tripMarkers.enumerated()), id: \.offset) { i, m in
                 HStack(spacing: 12) {
@@ -147,6 +112,45 @@ struct CheckInView: View {
             }
             Hint(ScreenText.tripHint)
         }
+    }
+}
+
+// MARK: - Trends
+
+/// Small multiples: one card per rating (fixed 1-5 axis), then the working weight of this block's lifts as step lines.
+@MainActor
+struct TrendsSection: View {
+    @EnvironmentObject var model: AppModel
+    let viewing: Day
+    let currentWeek: Int
+
+    var body: some View {
+        let engine = model.engine
+        let trends = engine.ratingTrends(through: viewing)
+        let block = currentWeek >= 1 ? engine.params(week: currentWeek).block : 1
+        let lifts = engine.liftTrends(through: viewing).filter { $0.key.hasPrefix("b\(block)") || $0.key == "h\(min(max(engine.config.hingeStage, 1), 3))" }
+        let last = max(12, min(currentWeek, 13))
+        let columns = [GridItem(.adaptive(minimum: Metrics.isPhone ? 280 : 300), spacing: Space.m, alignment: .top)]
+        VStack(alignment: .leading, spacing: Space.m) {
+            Text("Trends").etv(.title2).foregroundColor(Color.etv.textPrimary).accessibilityAddTraits(.isHeader)
+                .accessibilityIdentifier("trends-title")
+            if currentWeek < 1 {
+                Text("Trends start after 3 check-ins, from Week 1.").etv(.callout).foregroundColor(Color.etv.textSecondary)
+            } else {
+                LazyVGrid(columns: columns, alignment: .leading, spacing: Space.m) {
+                    ForEach(trends, id: \.key) { TrendCard(trend: $0, lastWeek: last) }
+                }
+                Hint(ScreenText.trendHint)
+                if !lifts.isEmpty {
+                    Text("Working weight").etv(.title3).foregroundColor(Color.etv.textPrimary).accessibilityAddTraits(.isHeader)
+                        .padding(.top, Space.s)
+                    LazyVGrid(columns: columns, alignment: .leading, spacing: Space.m) {
+                        ForEach(lifts, id: \.key) { LiftTrendCard(trend: $0, lastWeek: last) }
+                    }
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
@@ -161,7 +165,7 @@ struct BenchmarksCard: View {
     var body: some View {
         let engine = model.engine
         Card {
-            Text(ScreenText.benchmarksTitle).font(displayFont(26))
+            Text(ScreenText.benchmarksTitle).etv(.title2).foregroundColor(Color.etv.textPrimary).accessibilityAddTraits(.isHeader)
             InlineText(ScreenText.benchmarksLead)
             if Metrics.isPhone { phoneList(engine) } else { table(engine) }
             if !notes.isEmpty {
