@@ -207,6 +207,7 @@ struct RuleRow: View {
 struct GuideView: View {
     @EnvironmentObject var model: AppModel
     @State private var query = ""
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         let page = Content.guide
@@ -266,8 +267,8 @@ struct GuideView: View {
 
     private func demoRow(_ id: String) -> some View {
         let name = PlanEngine.demoName(id)
-        return HStack(alignment: .top, spacing: Space.m) {
-            if GIFLibrary.has(id) { GIFThumb(id: id, width: 96) } else { Color.clear.frame(width: 96, height: 1) }
+        return (typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.s)) : AnyLayout(HStackLayout(alignment: .top, spacing: Space.m))) {
+            if GIFLibrary.has(id) { GIFThumb(id: id, width: 96) } else if !typeSize.isAccessibilitySize { Color.clear.frame(width: 96, height: 1) }
             VStack(alignment: .leading, spacing: Space.xs) {
                 Text(name).etv(.itemName).foregroundColor(Color.etv.textPrimary).fixedSize(horizontal: false, vertical: true)
                 if let ref = PlanEngine.demoVideo(id), let url = URL(string: ref.url) {
@@ -302,7 +303,7 @@ struct GuideView: View {
             let groups = filteredGroups
             if groups.isEmpty {
                 VStack(alignment: .leading, spacing: Space.s) {
-                    Text("No demos match").etv(.itemName).foregroundColor(Color.etv.textPrimary)
+                    Text("No demo matches “\(trimmed)”.").etv(.itemName).foregroundColor(Color.etv.textPrimary)
                     Button("Clear search") { query = "" }
                         .buttonStyle(.bordered).frame(minHeight: Tap.minimum)
                         .accessibilityIdentifier("videos-no-match-clear")

@@ -79,12 +79,12 @@ private struct ItemCard: View {
             }
             .foregroundStyle(WT.textSecondary)
             Text(item.name).font(Fonts.display(WatchSize.itemName)).foregroundStyle(WT.textPrimary)
-                .lineLimit(2).minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
+                .minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
             Text(item.dose).font(Fonts.display(WatchSize.dose)).foregroundStyle(dim ? WT.textPrimary : WT.accent)
-                .lineLimit(3).minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
+                .minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
             if item.lift != nil { weightRow }
             else if let cue = item.cue {
-                Text(cue).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).lineLimit(2)
+                Text(cue).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).fixedSize(horizontal: false, vertical: true)
             }
             if let spec = item.timer, !dim {
                 Button { model.startTimer(spec) } label: {

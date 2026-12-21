@@ -69,12 +69,14 @@ struct WeekDayRow: View {
     let isPast: Bool
     let action: () -> Void
     @State private var hovering = false
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     private var names: [String] { row.morning.components(separatedBy: " + ") }
 
     var body: some View {
         Button(action: action) {
-            HStack(alignment: .top, spacing: Space.m) {
+            // at accessibility sizes the date, the sessions and the count stack instead of sharing one line
+            (typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.s)) : AnyLayout(HStackLayout(alignment: .top, spacing: Space.m))) {
                 VStack(alignment: .leading, spacing: Space.xxs) {
                     Text("\(row.day.shortText.prefix(3)) \(row.day.day)").etv(.title3)
                         .fontWeight(row.isToday ? .bold : .semibold)
@@ -85,7 +87,7 @@ struct WeekDayRow: View {
                             .background(RoundedRectangle(cornerRadius: Radius.tag, style: .continuous).fill(Color.etv.separator))
                     }
                 }
-                .frame(width: 64, alignment: .leading)
+                .frame(width: typeSize.isAccessibilitySize ? nil : 64, alignment: .leading)
 
                 VStack(alignment: .leading, spacing: Space.xs) {
                     FlowLayout(spacing: Space.m) {
@@ -144,7 +146,7 @@ struct WeekDayRow: View {
                 }
             }
         }
-        .fixedSize()
+        .fixedSize(horizontal: !typeSize.isAccessibilitySize, vertical: true)
     }
 
     private var spoken: String {
