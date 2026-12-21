@@ -16,7 +16,7 @@ jobs:
   build:
     # A [shots] commit is built by the screenshots workflow, a [ui] commit by the uitests workflow (saves macOS minutes).
     if: github.event_name == 'workflow_dispatch' || !(contains(github.event.head_commit.message, '[shots]') || contains(github.event.head_commit.message, '[ui]'))
-    runs-on: ${{ vars.MAC_RUNNER || 'macos-15' }}
+    runs-on: ${{ vars.MAC_RUNNER || 'macos-15-intel' }}
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4

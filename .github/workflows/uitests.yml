@@ -19,7 +19,7 @@ permissions:
 jobs:
   ui:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[ui]')
-    runs-on: ${{ vars.MAC_RUNNER || 'macos-15' }}
+    runs-on: ${{ vars.MAC_RUNNER || 'macos-15-intel' }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
