@@ -24,12 +24,13 @@ def bbrow():
     ank = (cx, FLOOR - 8)
     base = dict(hip=(cx - 42, FLOOR - 92), torso=58, ankle=ank, hd=-25, elbowside=(-1, -.5))
     sh = add(base["hip"], vec(58, TORSO))
-    dn = dict(base, hand=(sh[0], sh[1] + 66))                                   # arms hang, bar over mid-foot
-    up = dict(base, hand=add(add(base["hip"], vec(58, 38)), vec(148, 10)))      # bar to the lower ribs
+    dn = dict(base, elbow=(sh[0], sh[1] + 35), hand=(sh[0], sh[1] + 67))        # arms hang, bar over mid-foot
+    up = dict(base, elbow=(sh[0] - 29, sh[1] - 14), hand=(sh[0] - 16, sh[1] + 19))   # elbow back past the torso, bar at the belly
     frames = []
     for p in timeline([(0, dn), (.1, dn), (.45, up), (.58, up), (.95, dn), (1, dn)], 44):
         c = Canvas(); c.floor(cx)
         person(c, p, hot=("arm",))
+        c.circle(add(p["hip"], vec(p["torso"], TORSO)), 6, ORANGE)
         _plate(c, p["hand"], 16)
         frames.append(c)
     return frames
@@ -42,8 +43,8 @@ def csrow():
     sh = add(hip, vec(ang, TORSO))
     base = dict(hip=hip, torso=ang, ankle=(ax, ay), fa=100, hd=12, elbowside=(-1, -.6),
                 knee=((hip[0] + ax) / 2, (hip[1] + ay) / 2))
-    dn = dict(base, hand=(sh[0] + 4, sh[1] + 67))
-    up = dict(base, hand=add(add(hip, vec(ang, 40)), vec(ang + 90, 2)))
+    dn = dict(base, elbow=(sh[0] + 2, sh[1] + 35), hand=(sh[0] + 4, sh[1] + 67))
+    up = dict(base, elbow=(sh[0] - 24, sh[1] + 2), hand=(sh[0] - 24, sh[1] + 36))   # elbow up behind the shoulder, forearm vertical
     n = vec(ang + 90, 19)                         # pad sits under the chest, on the chest side of the body
     p0 = add(add(hip, vec(ang, 6)), n)
     p1 = add(add(sh, vec(ang, 8)), n)
@@ -55,6 +56,7 @@ def csrow():
             c.line([(q[0] + 2, q[1]), (q[0] + 2, FLOOR)], 6, LGREY)
         c.line([(p0[0] - 10, FLOOR - 3), (p1[0] + 14, FLOOR - 3)], 6, PALE)
         person(c, p, hot=("arm",))
+        c.circle(sh, 6, ORANGE)
         dumbbell(c, p["hand"])
         frames.append(c)
     return frames
@@ -66,19 +68,21 @@ def tablerow():
 
     def sh_at(th):
         return add((ax, ay), (L * math.cos(math.radians(th)), -L * math.sin(math.radians(th))))
-    th_up = 28
-    hx, hy = add(sh_at(th_up), (0, -30))          # hands grip the table edge, fixed in space
+    th_up = 30
+    hx, hy = add(sh_at(th_up), (-14, -12))          # hands grip the table edge, fixed in space
     lo, hi = 5.0, th_up                           # bottom: arms straight
     for _ in range(40):
         th_dn = (lo + hi) / 2
         if math.dist(sh_at(th_dn), (hx, hy)) > 66: lo = th_dn
         else: hi = th_dn
 
-    def pose(th):
+    def pose(th, top=False):
         hip = add((ax, ay), ((THIGH + SHIN) * math.cos(math.radians(th)), -(THIGH + SHIN) * math.sin(math.radians(th))))
-        return dict(hip=hip, torso=90 - th, ankle=(ax, ay), fa=-82, hand=(hx, hy), elbowside=(-1, .5), hd=0,
+        s = sh_at(th)
+        elbow = (s[0] - 14, s[1] + 22) if top else ik(s, (hx, hy), UARM, FARM, (-1, .5))   # top: elbows down and back
+        return dict(hip=hip, torso=90 - th, ankle=(ax, ay), fa=-82, hand=(hx, hy), elbow=elbow, hd=0,
                     knee=((hip[0] + ax) / 2, (hip[1] + ay) / 2))
-    dn, up = pose(th_dn), pose(th_up)
+    dn, up = pose(th_dn), pose(th_up, True)
     frames = []
     for p in timeline([(0, dn), (.1, dn), (.45, up), (.58, up), (.95, dn), (1, dn)], 44):
         c = Canvas(); c.floor()
@@ -86,6 +90,7 @@ def tablerow():
         c.line([(34, hy + 2), (34, FLOOR)], 6, PALE)                 # far legs
         c.line([(hx + 4, hy + 2), (hx + 4, FLOOR)], 6, PALE)
         person(c, p, hot=("arm",))
+        c.circle(add(p["hip"], vec(p["torso"], TORSO)), 6, ORANGE)
         frames.append(c)
     return frames
 
