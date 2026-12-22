@@ -29,7 +29,14 @@ if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
     xcrun simctl terminate "$P" $BID >/dev/null 2>&1
     xcrun simctl launch "$P" $BID "${ARGS[@]}" "$@" >> "$LOG" 2>&1
     sleep 10   # Intel runners can still show a blank launch screen after several seconds
-    xcrun simctl io "$P" screenshot "shots/iphone-$name.png" >> "$LOG" 2>&1 && say "shot iphone-$name"
+    xcrun simctl io "$P" screenshot "shots/iphone-$name.png" >> "$LOG" 2>&1
+    # a blank screen (app not drawn yet) makes a tiny PNG: wait and take it again
+    for _ in 1 2 3; do
+      [ "$(stat -f%z "shots/iphone-$name.png" 2>/dev/null || echo 0)" -ge 100000 ] && break
+      say "iphone-$name looks blank, retrying"; sleep 10
+      xcrun simctl io "$P" screenshot "shots/iphone-$name.png" >> "$LOG" 2>&1
+    done
+    [ -f "shots/iphone-$name.png" ] && say "shot iphone-$name"
   }
   xcrun simctl launch "$P" $BID "${ARGS[@]}" >> "$LOG" 2>&1; sleep 30   # warm-up: the first launch is by far the slowest
   ios_shot today-light light -ETVTab today
