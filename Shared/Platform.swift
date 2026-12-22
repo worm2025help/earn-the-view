@@ -64,12 +64,16 @@ enum Platform {
         #endif
     }
 
-    /// A VoiceOver announcement (iPhone; nothing when VoiceOver is off, nothing on the Mac).
+    /// A VoiceOver announcement (iPhone and Mac; nothing when VoiceOver is off).
     @MainActor
     static func announce(_ text: String) {
         #if os(iOS)
         guard UIAccessibility.isVoiceOverRunning else { return }
         UIAccessibility.post(notification: .announcement, argument: text)
+        #elseif os(macOS)
+        guard NSWorkspace.shared.isVoiceOverEnabled else { return }
+        NSAccessibility.post(element: NSApp as Any, notification: .announcementRequested,
+                             userInfo: [.announcement: text, .priority: NSAccessibilityPriorityLevel.high.rawValue])
         #endif
     }
 
