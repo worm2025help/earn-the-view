@@ -85,10 +85,25 @@ final class AppModel: ObservableObject {
     // MARK: changing (every change publishes first, then mutates; the views re-read after)
 
     func act(_ action: UserAction) {
+        let completing = Self.dayToCheck(action)
+        let wasComplete = completing.map { core.engine.dayCompleteSummary(for: $0) != nil } ?? false
+        let oldError = errorText
         objectWillChange.send()
         core.apply(action)
         errorText = core.message
+        if errorText != nil, errorText != oldError { Haptics.error() }
+        else if let d = completing, !wasComplete, core.engine.dayCompleteSummary(for: d) != nil { Haptics.dayComplete() }
+        else if case .setBackLight("r", _) = action { Haptics.warning() }
+        else if case .setShinLight("r", _) = action { Haptics.warning() }
         pushToWatch()
+    }
+
+    /// The day an action can finish (a tick), so a "day complete" haptic fires once when the last item goes on.
+    private static func dayToCheck(_ a: UserAction) -> Day? {
+        switch a {
+        case .toggleTick(_, let d), .toggleAll(_, let d), .toggleSwap(_, _, let d), .markDone(_, let d): return d
+        default: return nil
+        }
     }
 
     func moveDay(by n: Int) { objectWillChange.send(); core.moveDay(by: n) }
@@ -100,6 +115,7 @@ final class AppModel: ObservableObject {
         objectWillChange.send()
         try core.importData(text)
         errorText = core.message
+        if errorText != nil { Haptics.error() }
         pushToWatch()
     }
     func exportText() -> String { core.exportText() }
@@ -117,7 +133,7 @@ final class AppModel: ObservableObject {
         guard let spec = spec else { return }
         doneTask?.cancel(); doneTask = nil
         let events = core.startTimer(spec)
-        Platform.play(events)
+        Platform.play(events, spec: spec)
         if !DemoMode.isOn && !DemoMode.freshStore { TimerNotifications.requestPermissionIfNeeded() }
         refreshTimerBar()
         syncNotifications()
@@ -162,7 +178,7 @@ final class AppModel: ObservableObject {
     }
 
     private func finishTimerStep(_ events: [TimerEvent], spec: TimerSpec?) {
-        Platform.play(events)
+        Platform.play(events, spec: spec)
         let finished = events.contains { if case .finished = $0 { return true }; return false }
         if finished {
             objectWillChange.send(); pushToWatch()     // an auto-tick changed the saved data

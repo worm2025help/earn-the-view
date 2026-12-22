@@ -116,7 +116,6 @@ struct ItemRow: View {
         if let title = engine.timerButtonTitle(for: item) {
             let phases = item.phases != nil
             Button {
-                Haptics.timerStart()
                 model.startTimer(engine.timerSpec(for: item, in: session, day: day))
             } label: {
                 Label(title, systemImage: "timer")

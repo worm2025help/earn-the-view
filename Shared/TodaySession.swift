@@ -59,7 +59,6 @@ struct SessionSection: View {
             }
             if session.hasRestTimer && !replaced {
                 Button {
-                    Haptics.timerStart()
                     model.startTimer(TimerSpec.rest(day: day))
                 } label: {
                     Label("Rest 1:30", systemImage: "timer").etv(.subhead).foregroundColor(Color.etv.accent)
