@@ -19,9 +19,9 @@ permissions:
 jobs:
   ui:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[ui]')
-    # The Mac UI suite only runs on Apple-silicon runners (set the repo variable MAC_UI_RUNNER=macos-15); the Intel image
-    # cannot grant UI automation. On Intel the Mac suite is skipped and only the iPhone suite runs.
-    runs-on: ${{ vars.MAC_UI_RUNNER || 'macos-15-intel' }}
+    # Apple silicon by default, so both suites run. The repo variable MAC_UI_RUNNER overrides the runner; an Intel image
+    # cannot grant UI automation, so there the Mac suite is skipped and only the iPhone suite runs.
+    runs-on: ${{ vars.MAC_UI_RUNNER || 'macos-15' }}
     timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
