@@ -20,6 +20,7 @@ struct TodayView: View {
                             next: { model.moveDay(by: 1) })
                 Column {
                     prompts(screen)
+                    DaySummaryCard(day: day)
 
                     ForEach(plan.morning, id: \.id) { SessionSection(session: $0, day: day).id("session-" + $0.id) }
 
@@ -105,10 +106,10 @@ struct BackBox: View {
         let hinge = engine.hingeStatus(at: day)
         VStack(alignment: .leading, spacing: 8) {
             Divider()
-            Text(TodayText.backCheckTitle).font(Fonts.body(17, .semibold))
+            Text(TodayText.backCheckTitle).etv(.itemName).accessibilityAddTraits(.isHeader)
             ButtonRow {
                 ForEach(Content.backLights, id: \.key) { l in
-                    LightButton(key: l.key, title: l.name, on: current == l.key, id: "back-" + l.key) { model.act(.setBackLight(l.key, day: day)) }
+                    TrafficLightButton(key: l.key, title: l.name, range: TrafficTone(key: l.key).range, on: current == l.key, id: "back-" + l.key) { model.act(.setBackLight(l.key, day: day)) }
                 }
             }
             if let c = chosen { InlineText(c.text, size: 15) } else { Hint(TodayText.backCheckHint) }
@@ -135,11 +136,11 @@ struct ShinBox: View {
         let run = engine.runStatus(at: day)
         VStack(alignment: .leading, spacing: 8) {
             Divider()
-            Text(TodayText.shinBoxTitle).font(Fonts.body(17, .semibold))
+            Text(TodayText.shinBoxTitle).etv(.itemName).accessibilityAddTraits(.isHeader)
             Hint(TodayText.shinBoxHint)
             ButtonRow {
                 ForEach(Content.shinLights, id: \.key) { l in
-                    LightButton(key: l.key, title: l.name, on: current == l.key, id: "shin-" + l.key) { model.act(.setShinLight(l.key, day: day)) }
+                    TrafficLightButton(key: l.key, title: l.name, on: current == l.key, id: "shin-" + l.key) { model.act(.setShinLight(l.key, day: day)) }
                 }
             }
             if let c = chosen { InlineText(c.text, size: 15) }

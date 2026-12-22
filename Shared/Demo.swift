@@ -8,7 +8,11 @@ enum DemoMode {
     private static var d: UserDefaults { .standard }
     static var isOn: Bool { d.bool(forKey: "ETVDemo") }
     static var date: Day { d.string(forKey: "ETVDate").flatMap(Day.init(iso:)) ?? Day(iso: "2026-12-21")! }
+    /// `-ETVStart 2026-10-05`: the plan started that day and has weeks of check-ins and lift logs (for the charts).
+    static var start: Day? { d.string(forKey: "ETVStart").flatMap(Day.init(iso:)) }
     static var tab: String { d.string(forKey: "ETVTab") ?? "today" }
+    /// `-ETVDayDone YES`: every morning item of today is ticked (the day-complete card).
+    static var dayDone: Bool { d.bool(forKey: "ETVDayDone") }
     static var timer: Bool { d.bool(forKey: "ETVTimer") }
     /// `-ETVSheet gif` opens the enlarged-GIF sheet on a sample demo.
     static var sheet: String? { d.string(forKey: "ETVSheet") }

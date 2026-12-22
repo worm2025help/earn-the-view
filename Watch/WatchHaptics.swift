@@ -10,6 +10,9 @@ enum WatchHaptics {
     /// Un-ticking feels different from ticking.
     static func tickOff() { buzz(.directionDown) }
 
+    /// Changes were not delivered to the phone after 10 s (queued): once per session, never a sound.
+    static func syncRetry() { buzz(.retry) }
+
     static func play(_ cue: HapticCue) {
         switch cue {
         case .start: buzz(.start)

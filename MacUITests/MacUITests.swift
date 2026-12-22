@@ -10,13 +10,16 @@ final class MacUITests: XCTestCase {
         app = XCUIApplication()
         // Monday 2026-12-21, except the Setup test, which needs a day where "Next Monday" is not today (Wednesday the 23rd)
         let date = name.contains("testSetupEverySetting") ? "2026-12-23" : "2026-12-21"
-        app.launchArguments = ["-ETVFreshStore", "YES", "-ETVDate", date]
+        // no window-state restoration: a relaunched app must open a fresh window, not restore the last run's
+        app.launchArguments = ["-ETVFreshStore", "YES", "-ETVDate", date, "-ApplePersistenceIgnoreState", "YES", "-NSQuitAlwaysKeepsWindows", "NO"]
         app.launch()
         app.activate()
-        XCTAssertTrue(app.windows.firstMatch.waitForExistence(timeout: 30), "the app opened no window")
+        XCTAssertTrue(app.windows.firstMatch.waitForExistence(timeout: 30), "the app opened no window (app state \(app.state.rawValue): 1 = not running, 4 = foreground)\n\(app.debugDescription)")
         // the first screen is Today
         XCTAssertTrue(el("screen-today").waitForExistence(timeout: 20), "Today did not appear\n\(app.debugDescription)")
     }
+
+    override func tearDownWithError() throws { app.terminate() }
 
     // MARK: helpers
 
@@ -50,7 +53,8 @@ final class MacUITests: XCTestCase {
     func detailScrollView() -> XCUIElement {
         let win = app.windows.firstMatch.frame
         let all = app.scrollViews.allElementsBoundByIndex.filter { $0.frame.minX > win.minX + 150 && $0.frame.height > 300 }
-        return all.max(by: { $0.frame.height < $1.frame.height }) ?? app.scrollViews.firstMatch
+        // the Now panel's scroll view sits beside it (340 pt wide): the content column is the widest
+        return all.max(by: { $0.frame.width < $1.frame.width }) ?? app.scrollViews.firstMatch
     }
 
     /// Scrolls the detail pane until the element can be clicked.
@@ -84,6 +88,9 @@ final class MacUITests: XCTestCase {
         reveal(id)
         let e = el(id)
         guard e.exists else { dump("no element \(id)"); XCTFail("no element \(id)"); return }
+        // the timer dock slides in: give it a moment to settle before the click
+        let settled = Date().addingTimeInterval(4)
+        while !e.isHittable && Date() < settled { RunLoop.current.run(until: Date().addingTimeInterval(0.2)) }
         if e.isHittable {
             e.click()
         } else {
@@ -168,7 +175,9 @@ final class MacUITests: XCTestCase {
     /// On the Mac the swap menu is a pop-up button whose current text is its `title`; label/value stay empty.
     func swapMenuText(_ session: String) -> String {
         let e = el("swap-menu-" + session)
-        return [e.title, e.label, (e.value as? String) ?? ""].filter { !$0.isEmpty }.joined(separator: " ")
+        var parts: [String] = []
+        for p in [e.title, e.label, (e.value as? String) ?? ""] where !p.isEmpty && !parts.contains(p) { parts.append(p) }
+        return parts.joined(separator: " ")
     }
 
     func startToday() {
@@ -454,5 +463,49 @@ final class MacUITests: XCTestCase {
         go("guide")
         let link = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] 'Watch'")).firstMatch
         wait("a demo link is on the Videos page") { link.exists }
+    }
+
+    // MARK: 6. Menus, shortcuts, toolbar, Now panel, Session window
+
+    func tickedCount() -> Int {
+        app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'tick-' AND value == 'done'")).count
+    }
+
+    func testMenusShortcutsAndToolbar() {
+        startToday()
+        XCTContext.runActivity(named: "View shortcuts") { _ in
+            app.typeKey("2", modifierFlags: .command)
+            expectThere("screen-week")
+            app.typeKey("1", modifierFlags: .command)
+            expectThere("screen-today")
+        }
+        XCTContext.runActivity(named: "Plan menu and toolbar date control") { _ in
+            app.typeKey("]", modifierFlags: .command)
+            expectLabel("screen-today", contains: "Tuesday, December 22")
+            app.typeKey("t", modifierFlags: .command)
+            expectLabel("screen-today", contains: "Today, Monday, December 21")
+            click("toolbar-day-next")
+            expectLabel("screen-today", contains: "Tuesday, December 22")
+            click("toolbar-day-prev")
+            expectLabel("screen-today", contains: "Today, Monday, December 21")
+        }
+        XCTContext.runActivity(named: "Session menu ticks the next item") { _ in
+            let before = tickedCount()
+            let item = app.menuBars.menuBarItems["Session"]
+            XCTAssertTrue(item.waitForExistence(timeout: 8), "no Session menu\n\(app.debugDescription)")
+            item.click()
+            app.menuBars.menuItems["Tick Next Item"].click()
+            wait("one more item is ticked (was \(before), is \(tickedCount()))") { self.tickedCount() == before + 1 }
+        }
+    }
+
+    func testNowPanelAndSessionWindow() {
+        startToday()
+        expectThere("now-panel")
+        let before = tickedCount()
+        app.typeKey(.return, modifierFlags: .command)
+        wait("the panel's item was ticked") { self.tickedCount() == before + 1 }
+        app.typeKey("s", modifierFlags: [.command, .option])
+        expectThere("session-window")
     }
 }

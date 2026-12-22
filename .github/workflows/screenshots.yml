@@ -2,7 +2,7 @@ name: screenshots
 
 on:
   push:
-    branches: [main, iteration-1]
+    branches: ['**']
   workflow_dispatch:
 
 concurrency:

@@ -6,8 +6,13 @@ name: uitests
 
 on:
   push:
-    branches: [main, iteration-1]
+    branches: ['**']
   workflow_dispatch:
+    inputs:
+      mac_only:
+        description: "Skip the iPhone suite (Mac only)"
+        type: boolean
+        default: false
 
 concurrency:
   group: uitests-${{ github.ref }}
@@ -53,8 +58,8 @@ jobs:
 
       - name: iPhone UI tests (simulator)
         id: ios
-        # a commit message containing [mac-only] skips this (it takes ~9 minutes); a manual run always does both
-        if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[mac-only]')
+        # skipped by a manual run with mac_only, or by a pushed commit message containing [mac-only] (it takes ~9 minutes)
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.mac_only) && !(github.event_name == 'push' && contains(github.event.head_commit.message, '[mac-only]')) }}
         continue-on-error: true
         run: |
           set -o pipefail
@@ -101,12 +106,13 @@ jobs:
           find ui-out -type f -size +8M -delete
           rm -rf "$RUNNER_TEMP/uiout" && mkdir -p "$RUNNER_TEMP/uiout" && cp -R ui-out/. "$RUNNER_TEMP/uiout/"
           cd "$RUNNER_TEMP/uiout"
-          git init -q -b ci-ui
+          REF="${GITHUB_REF_NAME//\//-}"
+          git init -q -b "ci-ui-$REF"
           git config user.name "github-actions"
           git config user.email "noreply@example.com"
           git add -A
           git commit -q -m "UI test results for run ${{ github.run_number }} (${{ github.sha }})"
-          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" ci-ui:ci-ui
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" "ci-ui-$REF:ci-ui-$REF"
 
       - name: Fail if any UI test failed
         if: always()

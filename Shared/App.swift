@@ -5,7 +5,12 @@ import EarnTheViewCore
 struct EarnTheViewApp: App {
     @StateObject private var model = AppModel()
 
-    init() { _ = Fonts.registered }      // register Barlow before the first view is drawn
+    init() {
+        _ = Fonts.registered
+        #if os(macOS)
+        UserDefaults.standard.register(defaults: ["NSQuitAlwaysKeepsWindows": false])   // never reopen with a stale or empty window set
+        #endif
+    }      // register Barlow before the first view is drawn
 
     var body: some Scene {
         WindowGroup {
@@ -13,13 +18,27 @@ struct EarnTheViewApp: App {
                 .environmentObject(model)
                 .tint(Color.etv.accent)
                 .dynamicTypeSize(...DynamicTypeSize.accessibility3)
+                .appliesAppearance()
                 #if os(macOS)
                 .frame(minWidth: 900, minHeight: 620)
                 #endif
         }
         #if os(macOS)
         .defaultSize(width: DemoMode.isOn ? (DemoMode.windowSize?.w ?? 1100) : 1100, height: DemoMode.isOn ? (DemoMode.windowSize?.h ?? 780) : 780)
-        .commands { SidebarCommands() }
+        .commands { MacCommands(model: model) }
+        #endif
+
+        #if os(macOS)
+        Window("Session", id: "session") {
+            BigSessionView().environmentObject(model).tint(Color.etv.accent)
+        }
+        .defaultSize(width: 1000, height: 640)
+
+        MenuBarExtra {
+            MenuBarTimerContent(bar: model.timerBar).environmentObject(model)
+        } label: {
+            MenuBarTimerLabel(bar: model.timerBar)
+        }
         #endif
     }
 }
@@ -30,9 +49,15 @@ struct EarnTheViewApp: App {
 struct RootView: View {
     @EnvironmentObject var model: AppModel
     @Environment(\.scenePhase) private var scenePhase
+    @State private var showOnboarding = false
 
     var body: some View {
         platformRoot
+            #if os(iOS)
+            .safeAreaInset(edge: .top, spacing: 0) { ExpiryBanner() }
+            #endif
+            .onAppear { if Onboarding.shouldShow(model) { showOnboarding = true } }
+            .sheet(isPresented: $showOnboarding) { OnboardingView().environmentObject(model).appliesAppearance() }
             .sheet(item: $model.enlarged) { ref in GIFSheet(id: ref.id) }
             .alert("Heads up", isPresented: Binding(get: { model.errorText != nil }, set: { if !$0 { model.dismissError() } })) {
                 Button("OK", role: .cancel) {}
@@ -63,7 +88,7 @@ struct SectionView: View {
             case .week: WeekView()
             case .plan: PlanView()
             case .checkin: CheckInView()
-            case .back: InfoPageView(page: Content.backCare)
+            case .back: BackCareView()
             case .why: WhyView()
             case .guide: GuideView()
             case .setup: SetupView()

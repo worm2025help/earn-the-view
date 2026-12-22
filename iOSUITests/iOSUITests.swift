@@ -182,10 +182,37 @@ final class iOSUITests: XCTestCase {
         tap("timer-stop")
         expectGone("timer-stop")
 
+        tap("back-g")
+        expectValue("back-g", "on")
+        expectLabel("safety-chip-back", contains: "green")
+
         tap("day-prev")
         expectLabel("screen-today", contains: "Sunday, December 20")
         tap("back-to-today")
         expectLabel("screen-today", contains: "Today, Monday, December 21")
+    }
+
+    func testSafetyPages() {
+        // Back care: the red-flag card is on the page and the traffic lights carry glyph + word
+        openMore("Back care", screen: "back")
+        expectThere("red-flag-card")
+        expectThere("traffic-light-g"); expectThere("traffic-light-y"); expectThere("traffic-light-r")
+
+        // Why: rules are disclosure rows, collapsed by default
+        openMore("Why", screen: "why")
+        expectValue("why-rule-1", "collapsed")
+        tap("why-rule-1")
+        expectValue("why-rule-1", "expanded")
+        tap("why-rule-1")
+        expectValue("why-rule-1", "collapsed")
+
+        // Videos: search narrows the list; a miss shows the empty state with a way out
+        openMore("Videos + Outdoors", screen: "guide")
+        tap("videos-search")
+        app.typeText("zzzzqq")
+        expectThere("videos-no-match")
+        tap("videos-no-match-clear")
+        expectGone("videos-no-match")
     }
 
     func testSetupSettings() {
@@ -208,6 +235,10 @@ final class iOSUITests: XCTestCase {
         expectValue("setup-pyr-on", "on")
         tap("setup-pyr-off")
         expectValue("setup-pyr-off", "on")
+        tap("setup-appearance-dark")
+        expectValue("setup-appearance-dark", "on")
+        tap("setup-appearance-system")
+        expectValue("setup-appearance-system", "on")
         expectLabel("setup-where", contains: "Hinge stage 1")
         tap("hinge-up")
         expectLabel("setup-where", contains: "Hinge stage 2")

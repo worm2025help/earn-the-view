@@ -31,7 +31,11 @@ struct PageCardView: View {
     var skipHintPrefix: String? = nil
 
     var body: some View {
-        Card(hot: card.isRedFlag) {
+        if card.isRedFlag { RedFlagCard(card: card) } else { plainCard }
+    }
+
+    private var plainCard: some View {
+        Card {
             Text(card.title).font(displayFont(26)).fixedSize(horizontal: false, vertical: true)
             ForEach(Array(card.blocks.enumerated()), id: \.offset) { _, b in
                 if !(b.kind == "hint" && skipHintPrefix != nil && (b.text ?? "").hasPrefix(skipHintPrefix!)) {
@@ -83,13 +87,18 @@ struct PageBlockView: View {
         .padding(.top, 4)
     }
 
+    /// Glyph + the core's own words ("Green, 0–2/10: ...") + colour. Never the hue alone.
     private func lights(_ ls: [PageLight]) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 12) {
             ForEach(Array(ls.enumerated()), id: \.offset) { _, l in
+                let tone = TrafficTone(key: l.tone)
                 HStack(alignment: .top, spacing: 10) {
-                    Circle().fill(l.tone == "g" ? Theme.green : l.tone == "y" ? Theme.yellow : Theme.red).frame(width: 14, height: 14).padding(.top, 4)
+                    Image(systemName: tone.glyph).font(.system(size: 20, weight: .semibold)).foregroundColor(tone.fill)
+                        .frame(width: 26).accessibilityHidden(true)
                     InlineText(l.html)
                 }
+                .accessibilityElement(children: .combine)
+                .accessibilityIdentifier("traffic-light-" + l.tone)
             }
         }
         .padding(.top, 4)
@@ -105,20 +114,15 @@ struct WhyView: View {
             VStack(spacing: 0) {
                 Band(header: PlanEngine.whyHeader)
                 Column {
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 250), spacing: 12, alignment: .top)], alignment: .leading, spacing: 12) {
+                    VStack(spacing: 0) {
                         ForEach(Array(Content.rules.enumerated()), id: \.offset) { i, r in
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text("\(i + 1). \(r.title)").font(displayFont(21))
-                                InlineText(r.text, size: 14)
-                                Text("Chapter \(r.chapter)").font(Fonts.body(14)).foregroundColor(Theme.mute)
-                            }
-                            .padding(12)
-                            .frame(maxWidth: .infinity, alignment: .topLeading)
-                            .background(Theme.card)
-                            .overlay(RoundedRectangle(cornerRadius: 12).stroke(Theme.line, lineWidth: 1))
-                            .clipShape(RoundedRectangle(cornerRadius: 12))
+                            if i > 0 { Rectangle().fill(Color.etv.separator).frame(height: 1) }
+                            RuleRow(number: i + 1, rule: r)
                         }
                     }
+                    .background(Color.etv.surface)
+                    .overlay(RoundedRectangle(cornerRadius: Radius.card, style: .continuous).strokeBorder(Color.etv.separator, lineWidth: 1))
+                    .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
                     Card {
                         Text(ScreenText.excuseTitle).font(displayFont(26))
                         InlineText(ScreenText.excuseLead)
@@ -159,10 +163,51 @@ struct WhyView: View {
     }
 }
 
+/// One rule of the Why page: the whole row is the button, collapsed by default.
+@MainActor
+struct RuleRow: View {
+    let number: Int
+    let rule: Rule
+    @State private var open = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Space.s) {
+            Button {
+                withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { open.toggle() }
+            } label: {
+                HStack(alignment: .center, spacing: Space.m) {
+                    Text("\(number). \(rule.title)").etv(.title3).foregroundColor(Color.etv.textPrimary)
+                        .multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
+                    Spacer(minLength: Space.s)
+                    Image(systemName: open ? "chevron.down" : "chevron.right").font(.system(size: 13, weight: .bold))
+                        .foregroundColor(Color.etv.textSecondary).accessibilityHidden(true)
+                }
+                .frame(minHeight: Tap.minimum)
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Why rule \(number), \(rule.title)")
+            .accessibilityValue(open ? "expanded" : "collapsed")
+            .accessibilityIdentifier("why-rule-\(number)")
+            if open {
+                InlineText(rule.text, size: 16)
+                Text("Chapter \(rule.chapter)").etv(.footnote).foregroundColor(Color.etv.textSecondary)
+                    .padding(.bottom, Space.xs)
+            }
+        }
+        .padding(.horizontal, Space.l).padding(.vertical, Space.xs)
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
 // MARK: - Videos + Outdoors
 
 @MainActor
 struct GuideView: View {
+    @EnvironmentObject var model: AppModel
+    @State private var query = ""
+
     var body: some View {
         let page = Content.guide
         ScrollView {
@@ -182,24 +227,96 @@ struct GuideView: View {
         .screenTitle(page.title)
     }
 
+    private var trimmed: String { query.trimmingCharacters(in: .whitespacesAndNewlines) }
+
+    /// Groups reduced to the demos whose name (or group title) contains the search text.
+    private var filteredGroups: [(title: String, ids: [String])] {
+        guard !trimmed.isEmpty else { return Content.demoGroups.map { (title: $0.title, ids: $0.ids) } }
+        return Content.demoGroups.compactMap { g in
+            let groupHit = g.title.localizedCaseInsensitiveContains(trimmed)
+            let ids = g.ids.filter { groupHit || PlanEngine.demoName($0).localizedCaseInsensitiveContains(trimmed) }
+            return ids.isEmpty ? nil : (title: g.title, ids: ids)
+        }
+    }
+
+    private var searchField: some View {
+        HStack(spacing: Space.s) {
+            Image(systemName: "magnifyingglass").foregroundColor(Color.etv.textSecondary).accessibilityHidden(true)
+            TextField("Search demos", text: $query)
+                .etv(.body)
+                .disableAutocorrection(true)
+                #if os(iOS)
+                .textInputAutocapitalization(.never)
+                #endif
+                .accessibilityIdentifier("videos-search")
+            if !query.isEmpty {
+                Button { query = "" } label: {
+                    Image(systemName: "xmark.circle.fill").foregroundColor(Color.etv.textSecondary)
+                        .frame(width: Tap.minimum, height: Tap.minimum).contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Clear search")
+                .accessibilityIdentifier("videos-search-clear")
+            }
+        }
+        .padding(.horizontal, Space.m)
+        .frame(minHeight: Tap.minimum)
+        .background(RoundedRectangle(cornerRadius: Radius.field, style: .continuous).fill(Color.etv.groupedBackground))
+    }
+
+    private func demoRow(_ id: String) -> some View {
+        let name = PlanEngine.demoName(id)
+        return HStack(alignment: .top, spacing: Space.m) {
+            if GIFLibrary.has(id) { GIFThumb(id: id, width: 96) } else { Color.clear.frame(width: 96, height: 1) }
+            VStack(alignment: .leading, spacing: Space.xs) {
+                Text(name).etv(.itemName).foregroundColor(Color.etv.textPrimary).fixedSize(horizontal: false, vertical: true)
+                if let ref = PlanEngine.demoVideo(id), let url = URL(string: ref.url) {
+                    Link(destination: url) {
+                        Label("Watch on YouTube", systemImage: "play.rectangle.fill").etv(.subhead)
+                            .foregroundColor(Color.etv.accent).frame(minHeight: Tap.minimum, alignment: .leading)
+                            .contentShape(Rectangle())
+                    }
+                    .accessibilityLabel("Watch \(name) on YouTube")
+                }
+                if GIFLibrary.has(id) {
+                    Button { model.enlarged = GIFRef(id: id) } label: {
+                        Label("Show animation", systemImage: "camera.fill").etv(.subhead)
+                            .foregroundColor(Color.etv.accent).frame(minHeight: Tap.minimum, alignment: .leading)
+                            .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Show \(name) animation")
+                    .accessibilityIdentifier("demo-animation-" + id)
+                }
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(.vertical, Space.s)
+    }
+
     private var demosCard: some View {
         Card {
-            Text(ScreenText.demosTitle).font(displayFont(26))
+            Text(ScreenText.demosTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
             InlineText(ScreenText.demosLead)
-            ForEach(Array(Content.demoGroups.enumerated()), id: \.offset) { _, g in
-                Text(g.title).font(displayFont(21)).padding(.top, 10)
+            searchField
+            let groups = filteredGroups
+            if groups.isEmpty {
+                VStack(alignment: .leading, spacing: Space.s) {
+                    Text("No demos match").etv(.itemName).foregroundColor(Color.etv.textPrimary)
+                    Button("Clear search") { query = "" }
+                        .buttonStyle(.bordered).frame(minHeight: Tap.minimum)
+                        .accessibilityIdentifier("videos-no-match-clear")
+                }
+                .padding(.vertical, Space.s)
+                .accessibilityElement(children: .contain)
+                .accessibilityIdentifier("videos-no-match")
+            }
+            ForEach(Array(groups.enumerated()), id: \.offset) { _, g in
+                Text(g.title).font(displayFont(21)).padding(.top, 10).accessibilityAddTraits(.isHeader)
                 VStack(spacing: 0) {
                     ForEach(Array(g.ids.enumerated()), id: \.offset) { i, id in
-                        if i > 0 { Divider() }
-                        HStack(alignment: .top, spacing: 12) {
-                            if GIFLibrary.has(id) { GIFThumb(id: id, width: 110) } else { Color.clear.frame(width: 110, height: 1) }
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text(PlanEngine.demoName(id)).font(Fonts.body(17, .semibold))
-                                DemoLinks(ids: [id])
-                            }
-                            Spacer(minLength: 0)
-                        }
-                        .padding(.vertical, 8)
+                        if i > 0 { Rectangle().fill(Color.etv.separator).frame(height: 1) }
+                        demoRow(id)
                     }
                 }
             }

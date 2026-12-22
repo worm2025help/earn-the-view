@@ -92,6 +92,8 @@ struct SessionSection: View {
                 if !session.mins.isEmpty {
                     Text(session.mins).etv(.subhead).foregroundColor(Color.etv.textSecondary)
                 }
+                if session.hasBackCheck { SafetyChip(kind: .back, day: day) }
+                if session.hasShinCheck { SafetyChip(kind: .shin, day: day) }
             }
             Spacer(minLength: Space.s)
             if !session.items.isEmpty && !swapActive {
@@ -130,6 +132,7 @@ struct SessionSection: View {
         }
         .menuStyle(.borderlessButton)
         .fixedSize()
+        .accessibilityLabel(title)
         .accessibilityIdentifier("swap-menu-" + session.id)
     }
 
@@ -186,6 +189,7 @@ struct SessionSection: View {
 struct TodayHeader: View {
     @Environment(\.screenID) private var screenID        // the UI tests find the title as `screen-today` and the kicker as `band-kicker`
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var typeSize
     let screen: TodayScreen
     let previous: () -> Void
     let today: () -> Void
@@ -206,7 +210,7 @@ struct TodayHeader: View {
                 .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("screen-" + screenID)
             RichText(screen.header.lineHTML, style: .body, color: Color.etv.bandText, boldColor: Color(hex: 0xFFD9CC))
-                .lineLimit(lineOpen ? nil : 2)
+                .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
                 .frame(maxWidth: 560, alignment: .leading)
                 .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
             if screen.total > 0 {
