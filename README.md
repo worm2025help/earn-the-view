@@ -71,6 +71,13 @@ The Mac tests run against a Release build (what `update.sh` installs). Why they 
 
 The icon is drawn by `python3 Tools/make_icons.py` (Pillow, 4x supersampled): iOS and watch 1024 px, Mac 16-512 px @1x/@2x in `Mac/Assets.xcassets`. `Shared/SummitMark.swift` draws the same mark as vectors for the Mac sidebar header.
 
+## Credits
+
+- **Exercise photos** (the photo GIFs in `Shared/gifs/`) come from the images of the [free-exercise-db](https://github.com/yuhonas/free-exercise-db) project. They are not public domain: their copyright belongs to the original owners.
+- **Illustrations** were drawn for this app.
+- **Fonts**: Barlow and Barlow Condensed, under the SIL Open Font License (`Shared/Fonts/OFL.txt`).
+- **Demo videos** are links to their creators' videos on the web. They are not copied into the app.
+
 ## Roadmap
 
 1. **Mac app**: done (feature-complete Today, simpler other screens).

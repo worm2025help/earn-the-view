@@ -24,7 +24,9 @@ permissions:
 jobs:
   ui:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[ui]')
-    runs-on: macos-15
+    # The Mac UI suite only runs on Apple-silicon runners (set the repo variable MAC_UI_RUNNER=macos-15); the Intel image
+    # cannot grant UI automation. On Intel the Mac suite is skipped and only the iPhone suite runs.
+    runs-on: ${{ vars.MAC_UI_RUNNER || 'macos-15-intel' }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -43,6 +45,7 @@ jobs:
 
       - name: Mac UI tests (Release build, like update.sh)
         id: mac
+        if: runner.arch == 'ARM64'
         continue-on-error: true
         run: |
           set -o pipefail
@@ -88,7 +91,7 @@ jobs:
           done
           {
             echo "# UI tests, run ${{ github.run_number }}, ${{ github.sha }}"
-            echo "- Mac: $R_MAC"
+            if [ "$R_MAC" = skipped ]; then echo "- Mac: skipped (Intel runner cannot grant UI automation)"; else echo "- Mac: $R_MAC"; fi
             echo "- iPhone: $R_IOS"
             xcodebuild -version
             for p in mac ios; do
@@ -114,4 +117,6 @@ jobs:
       - name: Fail if any UI test failed
         if: always()
         run: |
-          [ "${{ steps.mac.outcome }}" = success ] && { [ "${{ steps.ios.outcome }}" = success ] || [ "${{ steps.ios.outcome }}" = skipped ]; }
+          mac="${{ steps.mac.outcome }}"; ios="${{ steps.ios.outcome }}"
+          [ "$mac" = skipped ] && [ "$ios" = skipped ] && exit 1
+          { [ "$mac" = success ] || [ "$mac" = skipped ]; } && { [ "$ios" = success ] || [ "$ios" = skipped ]; }

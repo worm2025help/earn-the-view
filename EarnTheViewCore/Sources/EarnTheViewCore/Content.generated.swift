@@ -48,7 +48,7 @@ public enum Content {
       name: "Build",
       theme: "Frozen and bright",
       month: "February",
-      machine: "Outdoor stairs or stair climber",
+      machine: "stairs (outdoors or a stair climber)",
       machineDemos: [
         "stairclimber"
       ],
