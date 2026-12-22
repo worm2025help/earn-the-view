@@ -32,9 +32,11 @@ struct TodayList: View {
                         WatchRing(fraction: s.total > 0 ? Double(s.done) / Double(s.total) : 0, size: 58, line: 8) {
                             Text("\(s.done)/\(s.total)").font(Fonts.display(17, .semibold))
                         }
-                        Text(s.weekLine.withoutDots).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).lineLimit(3)
+                        Text(s.weekLine.onLines).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).lineLimit(3)
                     }
                 }
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("\(s.done) of \(s.total) done. \(s.weekLine.withoutDots)")
                 .listRowBackground(Color.clear)
                 .listRowInsets(EdgeInsets(top: 2, leading: 8, bottom: 2, trailing: 0))
             }
@@ -58,7 +60,7 @@ struct TodayList: View {
     }
 
     private func sectionHeader(_ t: String) -> some View {
-        Text(t).font(Fonts.display(16, .semibold)).foregroundStyle(WT.accent)
+        Text(t).font(Fonts.display(16, .semibold)).foregroundStyle(WT.accent).accessibilityAddTraits(.isHeader)
     }
 }
 
@@ -109,8 +111,8 @@ struct NotSyncedView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 8) {
-                Image(systemName: "iphone.and.arrow.forward").font(.title2).foregroundStyle(.secondary)
-                Text("Not synced yet").font(.headline)
+                Image(systemName: "iphone.and.arrow.forward").font(.title2).foregroundStyle(.secondary).accessibilityHidden(true)
+                Text("Not synced yet").font(.headline).accessibilityAddTraits(.isHeader)
                 Text("Open Earn the View on your iPhone. Your plan appears here after the first sync.")
                     .font(.footnote).multilineTextAlignment(.center).foregroundStyle(.secondary)
                 if !model.connectionNote.isEmpty {

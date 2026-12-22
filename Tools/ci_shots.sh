@@ -23,16 +23,30 @@ if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
   xcrun simctl status_bar "$P" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularMode active --cellularBars 4 --wifiBars 3 >/dev/null 2>&1
   xcrun simctl install "$P" "$IOS_APP" && say "iOS installed"
   BID=com.example.earntheview
+  # On a slow (Intel) runner the first launch can take over half a minute: warm up so that shot 1 is not the home screen.
+  xcrun simctl launch "$P" $BID "${ARGS[@]}" >> "$LOG" 2>&1
+  sleep 45
   ios_shot() { # name appearance args...
     local name=$1 look=$2; shift 2
+    local png="shots/iphone-$name.png" size=0 try
     xcrun simctl ui "$P" appearance "$look" >/dev/null 2>&1
     xcrun simctl terminate "$P" $BID >/dev/null 2>&1
     xcrun simctl launch "$P" $BID "${ARGS[@]}" "$@" >> "$LOG" 2>&1
-    sleep 4
-    xcrun simctl io "$P" screenshot "shots/iphone-$name.png" >> "$LOG" 2>&1 && say "shot iphone-$name"
+    sleep 8
+    # An empty frame compresses to under 100 KB: wait (up to about a minute more) until something is drawn.
+    for try in 1 2 3 4 5 6 7 8 9 10 11 12; do
+      xcrun simctl io "$P" screenshot "$png" >> "$LOG" 2>&1
+      size=$(stat -f%z "$png" 2>/dev/null || echo 0)
+      [ "$size" -ge 100000 ] && break
+      sleep 5
+    done
+    sleep 3   # let fades and late images finish, then take the shot that is kept
+    xcrun simctl io "$P" screenshot "$png" >> "$LOG" 2>&1 && say "shot iphone-$name (try $try, $(stat -f%z "$png" 2>/dev/null) bytes)"
   }
   ios_shot today-light light -ETVTab today
   ios_shot today-dark dark -ETVTab today
+  ios_shot done-light light -ETVTab today -ETVDayDone YES
+  ios_shot done-dark dark -ETVTab today -ETVDayDone YES
   ios_shot gym-light light -ETVTab today -ETVScrollTo gym
   ios_shot gym-dark dark -ETVTab today -ETVScrollTo gym
   ios_shot timer-light light -ETVTab today -ETVTimer YES
@@ -94,6 +108,10 @@ else
 fi
 
 # ---------------------------------------------------------------- Mac
+# On the Intel runners SwiftUI's renderer aborts while loading Metal shaders, so every shot would be a crash dialog.
+if [ "$(uname -m)" != arm64 ]; then
+  say "Mac shots skipped (Intel runner GPU cannot render SwiftUI)"
+else
 say "build mac"
 xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Mac" -destination 'platform=macOS' \
   -derivedDataPath "$DD/mac" "${FLAGS[@]}" build > shots/build-mac.log 2>&1 && say "mac built" || { say "mac BUILD FAILED"; grep -E 'error:' shots/build-mac.log | head -20 | tee -a "$LOG"; }
@@ -121,12 +139,18 @@ if [ -d "$MAC_APP" ]; then
     screencapture -x "shots/mac-$name-fullscreen.png" 2>>"$LOG" && say "shot mac-$name-fullscreen"
   }
   mac_shot today -ETVTab today
+  mac_shot done -ETVTab today -ETVDayDone YES
   mac_shot gym -ETVTab today -ETVScrollTo gym
   mac_shot week -ETVTab week
   mac_shot timer -ETVTab today -ETVTimer YES
   pkill -x EarnTheView >/dev/null 2>&1
+  sleep 10   # a crash report is written a little after the crash
+  for f in "$HOME"/Library/Logs/DiagnosticReports/EarnTheView*.ips; do
+    [ -f "$f" ] && [ "$f" -nt "shots/build-mac.log" ] && cp "$f" "shots/crash-$(basename "$f" | tr ' ' '-')" && say "mac crash report: $(basename "$f")"
+  done
 else
   say "mac shots skipped"
+fi
 fi
 
 # ---------------------------------------------------------------- index

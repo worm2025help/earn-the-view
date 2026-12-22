@@ -28,6 +28,9 @@ struct MacRootView: View {
                         }
                     }
                     .padding(.bottom, 10)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel("Earn the View")
+                    .accessibilityAddTraits(.isHeader)
                 }
             }
             .listStyle(.sidebar)

@@ -32,6 +32,7 @@ The App Sandbox is off, so that path is real and easy to find. Turn the sandbox 
 5. **Developer Mode** (iOS 16 and later): on the iPhone, Settings › Privacy & Security › **Developer Mode** › on, then restart and confirm. The switch only appears after Xcode has tried to install an app on the phone once.
 6. Choose the iPhone as the run destination and press **Run** (⌘R). The first build takes a while.
 7. The first launch says "Untrusted Developer". On the iPhone: Settings › General › **VPN & Device Management** › your Apple ID under *Developer App* › **Trust**. Then open the app.
+   The app now ships two small extensions (a Live Activity for the Lock Screen / Dynamic Island while a timer runs, and a Watch complication), so a full install registers **5 App IDs** on your free account (Mac, iPhone, Watch, Live Activity, Complication). The limit is 10 new App IDs per 7 days, and re-running `update.sh` reuses them. If the Live Activity does not show, check Settings › Earn the View › Live Activities, and that the iPhone runs iOS 16.2 or later.
 8. **The 7-day expiry**: apps signed with a free Apple ID stop opening after 7 days (and you can have at most 3 such apps on a phone). Plug in and press Run again from Xcode to renew for another 7 days. Your data is kept when you reinstall over the old copy; deleting the app deletes its data, so use Setup › Export data first. A paid Developer Program account ($99/year) lifts the limit to a year and allows TestFlight.
 
 No Mac nearby? The iPhone simulator (any iPhone, iOS 16+) needs no signing: choose it as the destination.
@@ -69,6 +70,13 @@ They run in `.github/workflows/uitests.yml` when a commit message contains `[ui]
 The Mac tests run against a Release build (what `update.sh` installs). Why they exist: the first Mac build had a sidebar that did nothing when clicked (`List(selection:)` rows never matched their tags), which no screenshot could show.
 
 The icon is drawn by `python3 Tools/make_icons.py` (Pillow, 4x supersampled): iOS and watch 1024 px, Mac 16-512 px @1x/@2x in `Mac/Assets.xcassets`. `Shared/SummitMark.swift` draws the same mark as vectors for the Mac sidebar header.
+
+## Credits
+
+- **Exercise photos** (the photo GIFs in `Shared/gifs/`) come from the images of the [free-exercise-db](https://github.com/yuhonas/free-exercise-db) project. They are not public domain: their copyright belongs to the original owners.
+- **Illustrations** were drawn for this app.
+- **Fonts**: Barlow and Barlow Condensed, under the SIL Open Font License (`Shared/Fonts/OFL.txt`).
+- **Demo videos** are links to their creators' videos on the web. They are not copied into the app.
 
 ## Roadmap
 

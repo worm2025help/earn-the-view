@@ -37,6 +37,22 @@ Order of work: 1.1 → 1.2 → 1.5 → 1.3 + 1.4 + 1.8 → 1.6 → 1.7 → 1.9-1
 | 2.9 | Watch | Complications (WidgetKit): circular gauge, rectangular next item; fallback: static complication | A9 | M | M |
 | 2.10 | Setup | Haptics and auto-rest switches; notification explainer; Watch "Return to App" tip | Pr3 | S | M |
 
+#### 2.8 / 2.9 feasibility on a free Apple ID (decision)
+
+| Feature | Verdict | Built as |
+|---|---|---|
+| 2.8 Live Activity | **(a) works with a free team, display-only** (not yet confirmed on a real device) | ActivityKit started, updated and ended locally by the app (`Shared/TimerLiveActivity.swift`); `NSSupportsLiveActivities` is an Info.plist key only. No push, no App Group, no entitlement. Needs iOS 16.2 for the activity calls (16.1 shows nothing). No iOS 17 buttons: those need App Intents that act on the app's state, so they are left open |
+| 2.9 Complications | **(b) reduced design** | A static WidgetKit complication (circular, rectangular, inline, corner) that shows the app glyph and today's weekday, computed from the date, and opens the app. No done/total gauge and no next item, because that needs plan data in the extension |
+
+Reasons and sources:
+- A free team ("Personal Team") can run on-device builds with Xcode automatic signing, with at most 10 App IDs per 7 days, 3 devices, 3 apps per device, and profiles that expire after 7 days (Apple, "Choosing a Membership", developer.apple.com/support/compare-memberships). Widget extensions are ordinary extension targets signed with the same profile type; they add App IDs but no paid service.
+- ActivityKit has no capability or entitlement: an Apple engineer answered a forum thread (developer.apple.com/forums/thread/808712) that `com.apple.developer.activitykit.allow-third-party-activity` is not a real entitlement and should be removed, and Apple's ActivityKit documentation names only the `NSSupportsLiveActivities` Info.plist key plus a widget extension. Only push-driven updates need Push Notifications, which a free team does not have; we use none.
+- App Groups: Apple's supported-capabilities table (developer.apple.com/help/account/reference/supported-capabilities-ios) lists them, and forum answers describe them working inside one personal team, but group ids are registered per team, the capability must be on every target in the group, and I could not confirm it end to end for a free team. A signing failure there would break `update.sh` for everything, so the design avoids App Groups. That is why the complication is static and the Live Activity carries all its state inside ActivityKit.
+- WidgetKit complications on watchOS 9 are widget extensions embedded in the watch app (developer.apple.com/documentation/widgetkit/creating-accessory-widgets-and-watch-complications).
+- Upgrade path if App Groups are verified on a real free team: add the capability to the app and extension targets, write done/total and the next item to the group's `UserDefaults` after each save, and call `WidgetCenter.reloadAllTimelines()`. Build that only after the install is tested.
+
+Only a real device can confirm: signing of both extensions, the Live Activity appearing on the Lock Screen, and the complication in the face gallery.
+
 ### Iteration 3: check-in charts, Week, 12 weeks, Mac
 
 | # | Screen | Change | Why | Effort | Impact |

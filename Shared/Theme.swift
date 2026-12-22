@@ -172,6 +172,7 @@ struct RidgeShape: Shape {
 struct Band<Trailing: View>: View {
     @Environment(\.screenID) private var screenID
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var typeSize
     let header: ScreenHeader
     @ViewBuilder var trailing: () -> Trailing
     @State private var lineOpen = false
@@ -195,11 +196,14 @@ struct Band<Trailing: View>: View {
                 Text(attributed(header.lineHTML.withoutDots, boldColor: Theme.bandBold))
                     .etv(.callout)
                     .foregroundColor(Theme.bandText)
-                    .lineLimit(lineOpen ? nil : 2)
+                    .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: 560, alignment: .leading)
                     .contentShape(Rectangle())
                     .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
+                    .accessibilityAddTraits(.isButton)
+                    .accessibilityValue(lineOpen ? "expanded" : "collapsed")
+                    .accessibilityHint("Shows the whole sentence")
             }
         }
         .padding(.horizontal, Space.margin).padding(.top, Space.s).padding(.bottom, 40)
@@ -217,6 +221,17 @@ struct Band<Trailing: View>: View {
 }
 extension Band where Trailing == EmptyView {
     init(header: ScreenHeader) { self.init(header: header, trailing: { EmptyView() }) }
+}
+
+extension View {
+    /// The system's rounded field border is nearly invisible on the cards (worst in dark): draw the 3:1 control outline.
+    func fieldOutline() -> some View {
+        #if os(iOS)
+        return overlay(RoundedRectangle(cornerRadius: 6, style: .continuous).strokeBorder(Color.etv.tickRing, lineWidth: 1).allowsHitTesting(false))
+        #else
+        return self
+        #endif
+    }
 }
 
 /// Previous week, This week, next week in a short band: each at least 44 pt (the old pill had 24 pt arrows).

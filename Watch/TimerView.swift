@@ -36,46 +36,55 @@ struct TimerView: View {
 
     private func running(_ t: SessionTimer) -> some View {
         let tint = color(t)
-        return VStack(spacing: 4) {
-            Text(phaseTitle(t)).font(Fonts.display(15, .semibold)).foregroundStyle(dim ? WT.textPrimary : tint)
-                .lineLimit(2).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-                .padding(.horizontal, 6)
-            Button { model.togglePauseTimer() } label: {
-                WatchRing(fraction: t.phaseFraction, size: WatchSize.ring, line: dim ? 3 : 9, color: dim ? WT.textSecondary : tint) {
-                    VStack(spacing: 0) {
-                        digits(t)
-                        if !dim {
-                            Text(t.nextLabel).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(1).minimumScaleFactor(0.7)
+        // The sheet's close and stop buttons hang below the top safe area: start under them, and size the ring
+        // to what is left so the Pause and Skip buttons stay on screen.
+        return GeometryReader { geo in
+            let ring = max(76, min(WatchSize.ring, geo.size.height - (16 + 36 + 12 + WatchSize.timerButton)))
+            VStack(spacing: 6) {
+                Text(phaseTitle(t)).font(Fonts.display(15, .semibold)).foregroundStyle(dim ? WT.textPrimary : tint)
+                    .lineLimit(2).minimumScaleFactor(0.8).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 6)
+                Button { model.togglePauseTimer() } label: {
+                    WatchRing(fraction: t.phaseFraction, size: ring, line: dim ? 3 : 9, color: dim ? WT.textSecondary : tint) {
+                        VStack(spacing: 0) {
+                            digits(t)
+                            if !dim {
+                                Text(t.nextLabel).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(1).minimumScaleFactor(0.7)
+                            }
+                        }
+                        .padding(.horizontal, 10)
+                        .overlay(alignment: .top) {
+                            if let toast = toast { Text(toast).font(Fonts.display(16, .semibold)).foregroundStyle(tint).offset(y: -22) }
                         }
                     }
-                    .padding(.horizontal, 10)
-                    .overlay(alignment: .top) {
-                        if let toast = toast { Text(toast).font(Fonts.display(16, .semibold)).foregroundStyle(tint).offset(y: -22) }
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(t.isRunning ? "Pause timer" : "Resume timer")
+                .accessibilityValue("\(t.remainingText) left")
+                .accessibilityAddTraits(.updatesFrequently)
+                // The Crown's ±15 s has no touch equivalent but the rotor.
+                .accessibilityAction(named: "Add 15 seconds") { model.nudgeTimer(by: 15) }
+                .accessibilityAction(named: "Remove 15 seconds") { model.nudgeTimer(by: -15) }
+                if !dim {
+                    HStack(spacing: 8) {
+                        Button { model.togglePauseTimer() } label: {
+                            Image(systemName: t.isRunning ? "pause.fill" : "play.fill").font(.system(size: 18, weight: .bold))
+                                .frame(maxWidth: .infinity, minHeight: WatchSize.timerButton)
+                        }
+                        .tint(tint)
+                        .accessibilityLabel(t.pauseButtonTitle)
+                        Button { model.skipTimer() } label: {
+                            Image(systemName: "forward.end.fill").font(.system(size: 18, weight: .bold))
+                                .frame(maxWidth: .infinity, minHeight: WatchSize.timerButton)
+                        }
+                        .accessibilityLabel("Skip")
                     }
+                    .buttonStyle(.bordered)
                 }
             }
-            .buttonStyle(.plain)
-            .accessibilityLabel(t.isRunning ? "Pause timer" : "Resume timer")
-            .accessibilityValue("\(t.remainingText) left")
-            if !dim {
-                HStack(spacing: 8) {
-                    Button { model.togglePauseTimer() } label: {
-                        Image(systemName: t.isRunning ? "pause.fill" : "play.fill").font(.system(size: 18, weight: .bold))
-                            .frame(maxWidth: .infinity, minHeight: WatchSize.timerButton)
-                    }
-                    .tint(tint)
-                    .accessibilityLabel(t.pauseButtonTitle)
-                    Button { model.skipTimer() } label: {
-                        Image(systemName: "forward.end.fill").font(.system(size: 18, weight: .bold))
-                            .frame(maxWidth: .infinity, minHeight: WatchSize.timerButton)
-                    }
-                    .accessibilityLabel("Skip")
-                }
-                .buttonStyle(.bordered)
-            }
+            .padding(.top, 16)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
         }
-        .padding(.top, 16)           // clear of the sheet's close and stop buttons and the clock
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
         .focusable()
         .digitalCrownRotation($crown, from: -10_000, through: 10_000, by: 1, sensitivity: .low,
                               isContinuous: true, isHapticFeedbackEnabled: true)
@@ -117,7 +126,8 @@ struct TimerView: View {
     private func finished(_ t: SessionTimer) -> some View {
         VStack(spacing: 8) {
             Image(systemName: "checkmark.circle.fill").font(.system(size: 40)).foregroundStyle(dim ? WT.textSecondary : WT.green)
-            Text("Done").font(Fonts.display(28)).foregroundStyle(WT.textPrimary)
+                .accessibilityHidden(true)
+            Text("Done").font(Fonts.display(28)).foregroundStyle(WT.textPrimary).accessibilityAddTraits(.isHeader)
             Text(t.spec.label).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(2)
             if !dim { Button("Close") { model.stopTimer() }.frame(minHeight: 44) }
         }

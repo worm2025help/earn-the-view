@@ -51,7 +51,7 @@ fi
 TEAM="$(head -n1 .team | tr -d '[:space:]')"
 PREFIX="com.example"
 [ -s .bundle-prefix ] && PREFIX="$(head -n1 .bundle-prefix | tr -d '[:space:]')"
-# EARN_ID_PREFIX feeds the iPhone id ($PREFIX.earntheview), Mac id (.mac), Watch id (.watchkitapp)
+# EARN_ID_PREFIX feeds the iPhone id ($PREFIX.earntheview), Mac id (.mac), Watch id (.watchkitapp), the extension ids (.liveactivity, .watchkitapp.complication)
 # and the watch Info.plist companion id (WK_COMPANION_BUNDLE_ID), all derived inside the project.
 say "Team $TEAM, bundle prefix $PREFIX"
 

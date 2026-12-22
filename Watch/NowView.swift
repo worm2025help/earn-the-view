@@ -39,14 +39,16 @@ struct NowView: View {
             TimerChip()
             if s.isDayComplete {
                 Image(systemName: "checkmark.circle.fill").font(.system(size: 34)).foregroundStyle(dim ? WT.textSecondary : WT.green)
+                    .accessibilityHidden(true)
                 Text("Done. \(s.done) of \(s.total)").font(Fonts.display(26)).foregroundStyle(WT.textPrimary)
+                    .accessibilityAddTraits(.isHeader)
                 if let free = s.eveningFreeLine {
                     Text(free).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).multilineTextAlignment(.center).lineLimit(3)
                 }
             } else if s.isPreStart {
-                Text(s.weekLine.withoutDots).font(Fonts.display(22)).foregroundStyle(WT.textPrimary).multilineTextAlignment(.center).lineLimit(4)
+                Text(s.weekLine.onLines).font(Fonts.display(22)).foregroundStyle(WT.textPrimary).multilineTextAlignment(.center).lineLimit(4)
             } else {
-                Text("Nothing today").font(Fonts.display(26)).foregroundStyle(WT.textPrimary)
+                Text("Nothing today").font(Fonts.display(26)).foregroundStyle(WT.textPrimary).accessibilityAddTraits(.isHeader)
                 if let free = s.eveningFreeLine {
                     Text(free).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).multilineTextAlignment(.center).lineLimit(4)
                 }
@@ -94,8 +96,11 @@ private struct ItemCard: View {
                 if let l = item.label { Text(l).font(Fonts.body(WatchSize.caption, .semibold)) }
             }
             .foregroundStyle(WT.textSecondary)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel("\(today.done) of \(today.total) done" + (item.label.map { ", \($0)" } ?? ""))
             Text(item.name).font(Fonts.display(WatchSize.itemName)).foregroundStyle(WT.textPrimary)
                 .lineLimit(3).minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
+                .accessibilityAddTraits(.isHeader)
             Text(item.dose).font(Fonts.display(WatchSize.dose)).foregroundStyle(dim ? WT.textPrimary : WT.accent)
                 .lineLimit(2).minimumScaleFactor(0.7).fixedSize(horizontal: false, vertical: true)
             if item.lift != nil { weightRow }
@@ -119,6 +124,13 @@ private struct ItemCard: View {
                     .accessibilityElement(children: .ignore)
                     .accessibilityLabel("Weight")
                     .accessibilityValue("\(WatchItem.format(weight: weight)) \(item.unit == "kg" ? "kilograms" : "pounds")")
+                    .accessibilityAdjustableAction { direction in
+                        switch direction {
+                        case .increment: nudge(item.weightStep)
+                        case .decrement: nudge(-item.weightStep)
+                        @unknown default: break
+                        }
+                    }
                 Spacer(minLength: 0)
                 Button { nudge(item.weightStep) } label: { Image(systemName: "plus").frame(width: 44, height: 44) }
                     .buttonStyle(.plain).foregroundStyle(WT.sage).accessibilityLabel("Heavier")

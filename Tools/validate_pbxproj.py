@@ -34,10 +34,12 @@ if proj.rootObject not in ids: errors.append("rootObject missing")
 
 # 2. targets
 want = {
-  "EarnTheView Mac": dict(bundle="$(EARN_ID_PREFIX).earntheview.mac", sdk="macosx", resources={"gifs", "Fonts", "Assets.xcassets"}, extra_src={"MacRootView.swift", "GIFViewMac.swift"}, no_src={"PhoneRootView.swift", "GIFViewiOS.swift"}),
-  "EarnTheView iOS": dict(bundle="$(EARN_ID_PREFIX).earntheview", sdk="iphoneos", resources={"gifs", "Fonts", "Assets.xcassets"}, extra_src={"PhoneRootView.swift", "GIFViewiOS.swift", "PhoneSync.swift"}, no_src={"MacRootView.swift", "GIFViewMac.swift"}),
+  "EarnTheView Mac": dict(bundle="$(EARN_ID_PREFIX).earntheview.mac", sdk="macosx", resources={"gifs", "Fonts", "Assets.xcassets"}, extra_src=set(f for f in os.listdir(os.path.join(ROOT, "Mac")) if f.endswith(".swift")), no_src={"PhoneRootView.swift", "GIFViewiOS.swift"}),
+  "EarnTheView iOS": dict(bundle="$(EARN_ID_PREFIX).earntheview", sdk="iphoneos", resources={"gifs", "Fonts", "Assets.xcassets"}, extra_src={"PhoneRootView.swift", "GIFViewiOS.swift", "PhoneSync.swift", "TimerActivityAttributes.swift"}, no_src={"MacRootView.swift", "GIFViewMac.swift"}),
   "EarnTheView Watch": dict(bundle="$(EARN_ID_PREFIX).earntheview.watchkitapp", sdk="watchos", resources={"Assets.xcassets", "Fonts"}, own_src=True, no_src={"PhoneRootView.swift", "PhoneSync.swift", "MacRootView.swift"}),
 }
+EXT = {"EarnTheView Live Activity": ("LiveActivity", "$(EARN_ID_PREFIX).earntheview.liveactivity", "iphoneos", "EarnTheView iOS"),
+       "EarnTheView Complication": ("Complication", "$(EARN_ID_PREFIX).earntheview.watchkitapp.complication", "watchos", "EarnTheView Watch")}
 watch_src = set(f for f in os.listdir(os.path.join(ROOT, "Watch")) if f.endswith(".swift"))
 shared = sorted(f for f in os.listdir(os.path.join(ROOT, "Shared")) if f.endswith(".swift"))
 for t in objs.get_objects_in_section("PBXNativeTarget"):
@@ -58,6 +60,30 @@ for t in objs.get_objects_in_section("PBXNativeTarget"):
         sch = open(os.path.join(ROOT, "EarnTheView.xcodeproj", "xcshareddata", "xcschemes", app_name + ".xcscheme")).read()
         if t.get_id() not in sch or "<Testables>" not in sch: errors.append("%s not a testable of %s" % (name, app_name))
         print("%-16s sources=%d (UI tests of %s)" % (name, len(usrc), app_name))
+        continue
+    if name in EXT:
+        # WidgetKit extensions: own folder, no package, embedded in their host app, no team, no entitlements
+        folder, bundle, sdk, host = EXT[name]
+        ph = {objs[p].isa: objs[p] for p in t.buildPhases}
+        esrc = set(objs[objs[b].fileRef].path for b in ph["PBXSourcesBuildPhase"].files)
+        want_src = set(f for f in os.listdir(os.path.join(ROOT, folder)) if f.endswith(".swift"))
+        if esrc != want_src: errors.append("%s sources %s" % (name, sorted(esrc ^ want_src)))
+        if t.productType != "com.apple.product-type.app-extension": errors.append(name + " product type")
+        if list(t.packageProductDependencies) or len(ph["PBXFrameworksBuildPhase"].files): errors.append(name + " links a package")
+        for cfgid in objs[t.buildConfigurationList].buildConfigurations:
+            s = objs[cfgid].buildSettings
+            keys = s.get_keys()
+            if str(s["PRODUCT_BUNDLE_IDENTIFIER"]).strip(chr(34)) != bundle: errors.append(name + " bundle id")
+            if s["SDKROOT"] != sdk: errors.append(name + " SDKROOT")
+            if "DEVELOPMENT_TEAM" in keys and s["DEVELOPMENT_TEAM"] not in ("", '""'): errors.append(name + " has a team")
+            if "CODE_SIGN_ENTITLEMENTS" in keys: errors.append(name + " has entitlements (a free team cannot sign most)")
+        plist = open(os.path.join(ROOT, folder, "Info.plist")).read()
+        if "com.apple.widgetkit-extension" not in plist: errors.append(name + " Info.plist extension point")
+        host_t = [x for x in objs.get_objects_in_section("PBXNativeTarget") if x.name == host][0]
+        if name not in [objs[objs[d].target].name for d in host_t.dependencies]: errors.append("%s does not depend on %s" % (host, name))
+        cf = [objs[p] for p in host_t.buildPhases if objs[p].isa == "PBXCopyFilesBuildPhase" and str(objs[p].dstSubfolderSpec) == "13"]
+        if len(cf) != 1: errors.append("%s lacks the PlugIns embed phase" % host)
+        print("%-26s sources=%d (extension in %s)" % (name, len(esrc), host))
         continue
     spec = want.get(name)
     if not spec: errors.append("unexpected target " + name); continue
@@ -88,9 +114,9 @@ for t in objs.get_objects_in_section("PBXNativeTarget"):
     if pk != ["EarnTheViewCore"]: errors.append("%s package deps %s" % (name, pk))
     if name == "EarnTheView iOS":
         deps = [objs[objs[d].target].name for d in t.dependencies]
-        if deps != ["EarnTheView Watch"]: errors.append("iOS dependencies %s" % deps)
+        if deps != ["EarnTheView Watch", "EarnTheView Live Activity"]: errors.append("iOS dependencies %s" % deps)
         cf = [objs[p] for p in t.buildPhases if objs[p].isa == "PBXCopyFilesBuildPhase"]
-        if len(cf) != 1 or str(cf[0].dstSubfolderSpec) != "16" or str(cf[0].dstPath).strip(chr(34)) != "$(CONTENTS_FOLDER_PATH)/Watch": errors.append("embed phase")
+        if sorted(str(c.dstSubfolderSpec) for c in cf) != ["13", "16"] or not any(str(c.dstPath).strip(chr(34)) == "$(CONTENTS_FOLDER_PATH)/Watch" for c in cf): errors.append("embed phases")
     if name == "EarnTheView Watch":
         for cfgid in objs[t.buildConfigurationList].buildConfigurations:
             s = objs[cfgid].buildSettings
@@ -101,7 +127,7 @@ for t in objs.get_objects_in_section("PBXNativeTarget"):
     if not os.path.exists(sch) or t.get_id() not in open(sch).read(): errors.append("scheme for " + name)
 
 # 3. every file on disk is in the project; every project file exists on disk
-for folder in ("Shared", "Mac", "iOS", "Watch", "PhoneSync", "MacUITests", "iOSUITests"):
+for folder in ("Shared", "Mac", "iOS", "Watch", "PhoneSync", "LiveActivity", "Complication", "MacUITests", "iOSUITests"):
     for f in os.listdir(os.path.join(ROOT, folder)):
         if f.endswith(".swift") and not any(r.path == f for r in objs.get_objects_in_section("PBXFileReference")):
             errors.append("not in project: %s/%s" % (folder, f))
