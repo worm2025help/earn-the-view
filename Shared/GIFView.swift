@@ -50,6 +50,7 @@ struct GIFThumb: View {
         }
         .buttonStyle(.plain)
         .accessibilityLabel("Enlarge demonstration: \(PlanEngine.demoName(id))")
+        .accessibilityValue((PlanEngine.exerciseMedia(id)?.isIllustration ?? false) ? "illustration" : "photo")
         .accessibilityHint("Opens a larger view")
         .help("Click to enlarge")
     }
@@ -64,11 +65,12 @@ struct GIFSheet: View {
     var body: some View {
         VStack(spacing: 12) {
             GIFView(id: id)
+                .accessibilityHidden(true)      // the caption below names it
                 .aspectRatio(GIFLibrary.aspect(id), contentMode: .fit)
                 .frame(maxWidth: Metrics.isPhone ? CGFloat.infinity : 520)
                 .background(Color.etv.gifMat)
                 .clipShape(RoundedRectangle(cornerRadius: 12))
-            Text(GIFLibrary.caption(id)).font(Fonts.body(16, .semibold))
+            Text(GIFLibrary.caption(id)).font(Fonts.body(16, .semibold)).accessibilityAddTraits(.isHeader)
             HStack {
                 if let v = PlanEngine.demoVideo(id), let u = URL(string: v.url) {
                     Link("Watch the demo on YouTube", destination: u)
