@@ -29,6 +29,17 @@ public enum DemoData {
         return d
     }
 
+    /// Ticks whatever is still open in today's morning sessions, so the day-complete card shows (`-ETVDayDone`).
+    public static func completingDay(_ data: AppData, today: Day) -> AppData {
+        var d = data
+        for s in PlanEngine(data: d, today: today).plan(for: today).morning {
+            for it in s.items where !d.dayDoc(today).isTicked(s.id + ":" + it.id) {
+                d.apply(.toggleTick(key: s.id + ":" + it.id, day: today), today: today)
+            }
+        }
+        return d
+    }
+
     /// `make`, plus a plan that started `start` and has run until `today`: weekly check-ins (with one missed week) and
     /// Monday lift logs, so the check-in charts and the 12-week map have something to draw (`-ETVStart`).
     public static func withHistory(today: Day, start: Day) -> AppData {
