@@ -23,20 +23,25 @@ if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
   xcrun simctl status_bar "$P" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularMode active --cellularBars 4 --wifiBars 3 >/dev/null 2>&1
   xcrun simctl install "$P" "$IOS_APP" && say "iOS installed"
   BID=com.example.earntheview
+  # On a slow (Intel) runner the first launch can take over half a minute: warm up so that shot 1 is not the home screen.
+  xcrun simctl launch "$P" $BID "${ARGS[@]}" >> "$LOG" 2>&1
+  sleep 45
   ios_shot() { # name appearance args...
     local name=$1 look=$2; shift 2
+    local png="shots/iphone-$name.png" size=0 try
     xcrun simctl ui "$P" appearance "$look" >/dev/null 2>&1
     xcrun simctl terminate "$P" $BID >/dev/null 2>&1
     xcrun simctl launch "$P" $BID "${ARGS[@]}" "$@" >> "$LOG" 2>&1
-    sleep 4
-    xcrun simctl io "$P" screenshot "shots/iphone-$name.png" >> "$LOG" 2>&1 && say "shot iphone-$name"
-    local size; size=$(stat -f%z "shots/iphone-$name.png" 2>/dev/null || echo 0)
-    if [ "$size" -lt 100000 ]; then
-      say "iphone-$name looks blank ($size bytes); waiting 20 s more"
-      sleep 20
-      xcrun simctl io "$P" screenshot "shots/iphone-$name-late.png" >> "$LOG" 2>&1
-      say "iphone-$name-late: $(stat -f%z "shots/iphone-$name-late.png" 2>/dev/null) bytes"
-    fi
+    sleep 8
+    # An empty frame compresses to under 100 KB: wait (up to about a minute more) until something is drawn.
+    for try in 1 2 3 4 5 6 7 8 9 10 11 12; do
+      xcrun simctl io "$P" screenshot "$png" >> "$LOG" 2>&1
+      size=$(stat -f%z "$png" 2>/dev/null || echo 0)
+      [ "$size" -ge 100000 ] && break
+      sleep 5
+    done
+    sleep 3   # let fades and late images finish, then take the shot that is kept
+    xcrun simctl io "$P" screenshot "$png" >> "$LOG" 2>&1 && say "shot iphone-$name (try $try, $(stat -f%z "$png" 2>/dev/null) bytes)"
   }
   ios_shot today-light light -ETVTab today
   ios_shot today-dark dark -ETVTab today
