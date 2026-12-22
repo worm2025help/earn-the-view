@@ -89,6 +89,10 @@ else
 fi
 
 # ---------------------------------------------------------------- Mac
+# On the Intel runners SwiftUI's renderer aborts while loading Metal shaders, so every shot would be a crash dialog.
+if [ "$(uname -m)" != arm64 ]; then
+  say "Mac shots skipped (Intel runner GPU cannot render SwiftUI)"
+else
 say "build mac"
 xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Mac" -destination 'platform=macOS' \
   -derivedDataPath "$DD/mac" "${FLAGS[@]}" build > shots/build-mac.log 2>&1 && say "mac built" || { say "mac BUILD FAILED"; grep -E 'error:' shots/build-mac.log | head -20 | tee -a "$LOG"; }
@@ -120,23 +124,14 @@ if [ -d "$MAC_APP" ]; then
   mac_shot week -ETVTab week
   mac_shot timer -ETVTab today -ETVTimer YES
   pkill -x EarnTheView >/dev/null 2>&1
+  sleep 10   # a crash report is written a little after the crash
+  for f in "$HOME"/Library/Logs/DiagnosticReports/EarnTheView*.ips; do
+    [ -f "$f" ] && [ "$f" -nt "shots/build-mac.log" ] && cp "$f" "shots/crash-$(basename "$f" | tr ' ' '-')" && say "mac crash report: $(basename "$f")"
+  done
 else
   say "mac shots skipped"
 fi
-
-# ---------------------------------------------------------------- crash reports
-sleep 30   # reports are written a little after the crash
-say "arch: $(uname -m); mac binary: $(lipo -archs "$MAC_APP/Contents/MacOS/EarnTheView" 2>/dev/null)"
-n=0
-for f in "$HOME"/Library/Logs/DiagnosticReports/*.ips "$HOME"/Library/Logs/DiagnosticReports/*EarnTheView* /Library/Logs/DiagnosticReports/*EarnTheView*; do
-  [ -f "$f" ] || continue
-  b="crash-$(basename "$f" | tr ' ' '-')"
-  [ -f "shots/$b" ] && continue
-  cp "$f" "shots/$b"; n=$((n+1))
-  echo "===== $b ====="; head -n 80 "$f"
-  python3 -I Tools/crash_summary.py "$f" | tee -a "$LOG"
-done
-say "crash reports: $n"
+fi
 
 # ---------------------------------------------------------------- index
 { echo "# Screenshots for ${GITHUB_SHA:-local}"; echo; echo "Simulators: $IOS_NAME; $WATCH_NAME"; echo; for f in shots/*.png; do echo "- $(basename "$f")"; done; } > shots/index.md
