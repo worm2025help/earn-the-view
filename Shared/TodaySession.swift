@@ -190,6 +190,7 @@ struct SessionSection: View {
 struct TodayHeader: View {
     @Environment(\.screenID) private var screenID        // the UI tests find the title as `screen-today` and the kicker as `band-kicker`
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var typeSize
     let screen: TodayScreen
     let previous: () -> Void
     let today: () -> Void
@@ -210,7 +211,7 @@ struct TodayHeader: View {
                 .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("screen-" + screenID)
             RichText(screen.header.lineHTML, style: .body, color: Color.etv.bandText, boldColor: Color(hex: 0xFFD9CC))
-                .lineLimit(lineOpen ? nil : 2)
+                .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
                 .expandFade(lineOpen)
                 .frame(maxWidth: 560, alignment: .leading)
                 .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }

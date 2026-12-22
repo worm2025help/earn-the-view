@@ -5,7 +5,12 @@ import EarnTheViewCore
 struct EarnTheViewApp: App {
     @StateObject private var model = AppModel()
 
-    init() { _ = Fonts.registered }      // register Barlow before the first view is drawn
+    init() {
+        _ = Fonts.registered
+        #if os(macOS)
+        UserDefaults.standard.register(defaults: ["NSQuitAlwaysKeepsWindows": false])   // never reopen with a stale or empty window set
+        #endif
+    }      // register Barlow before the first view is drawn
 
     var body: some Scene {
         WindowGroup {
