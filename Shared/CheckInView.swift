@@ -244,6 +244,7 @@ struct BenchCell: View {
             if def.options.isEmpty {
                 TextField("", text: $text)
                     .textFieldStyle(.roundedBorder)
+                    .fieldOutline()
                     .decimalKeyboard()
                     .frame(width: Metrics.isPhone ? nil : 80)
                     .frame(maxWidth: Metrics.isPhone ? CGFloat.infinity : nil)

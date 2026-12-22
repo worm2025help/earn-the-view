@@ -11,6 +11,8 @@ enum DemoMode {
     /// `-ETVStart 2026-10-05`: the plan started that day and has weeks of check-ins and lift logs (for the charts).
     static var start: Day? { d.string(forKey: "ETVStart").flatMap(Day.init(iso:)) }
     static var tab: String { d.string(forKey: "ETVTab") ?? "today" }
+    /// `-ETVDayDone YES`: every morning item of today is ticked (the day-complete card).
+    static var dayDone: Bool { d.bool(forKey: "ETVDayDone") }
     static var timer: Bool { d.bool(forKey: "ETVTimer") }
     /// `-ETVSheet gif` opens the enlarged-GIF sheet on a sample demo.
     static var sheet: String? { d.string(forKey: "ETVSheet") }

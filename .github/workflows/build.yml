@@ -92,12 +92,13 @@ jobs:
           for f in ci-logs/*.log; do [ "$(wc -l < "$f")" -gt 30000 ] && { tail -n 30000 "$f" > "$f.tmp"; mv "$f.tmp" "$f"; }; done
           rm -rf "$RUNNER_TEMP/cilogs" && mkdir -p "$RUNNER_TEMP/cilogs" && cp ci-logs/* "$RUNNER_TEMP/cilogs/"
           cd "$RUNNER_TEMP/cilogs"
-          git init -q -b ci-logs
+          REF="${GITHUB_REF_NAME//\//-}"
+          git init -q -b "ci-logs-$REF"
           git config user.name "github-actions"
           git config user.email "noreply@example.com"
           git add -A
           git commit -q -m "CI logs for run ${{ github.run_number }} (${{ github.sha }})"
-          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" ci-logs:ci-logs
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" "ci-logs-$REF:ci-logs-$REF"
 
       - name: Fail if any step failed
         if: always()

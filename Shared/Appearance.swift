@@ -1,8 +1,5 @@
 import SwiftUI
 import Foundation
-#if os(macOS)
-import AppKit
-#endif
 import EarnTheViewCore
 
 /// The Appearance setting (Setup): follow the system, or force dark or light.
@@ -32,25 +29,8 @@ private struct AppearanceApplier<Inner: View>: View {
         return (forced ?? AppearanceChoice(rawValue: raw) ?? .system).scheme
     }
     var body: some View {
-        #if os(macOS)
-        // On the Mac the choice is set on the app (NSApp.appearance) instead of `.preferredColorScheme` at the window root,
-        // which does not play well with the WindowGroup's window (the UI tests then found no window on relaunch).
-        inner()
-            .onAppear { Self.applyToApp(scheme) }
-            .onChange(of: raw) { _ in Self.applyToApp(scheme) }
-        #else
         inner().preferredColorScheme(scheme)
-        #endif
     }
-    #if os(macOS)
-    private static func applyToApp(_ s: ColorScheme?) {
-        switch s {
-        case .some(.dark): NSApp.appearance = NSAppearance(named: .darkAqua)
-        case .some(.light): NSApp.appearance = NSAppearance(named: .aqua)
-        default: NSApp.appearance = nil
-        }
-    }
-    #endif
 }
 
 /// Setup section: Appearance. Self-contained so it merges cleanly next to other Setup sections.
