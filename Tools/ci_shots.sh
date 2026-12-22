@@ -23,22 +23,26 @@ if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
   xcrun simctl status_bar "$P" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularMode active --cellularBars 4 --wifiBars 3 >/dev/null 2>&1
   xcrun simctl install "$P" "$IOS_APP" && say "iOS installed"
   BID=com.example.earntheview
+  # On a slow (Intel) runner the first launch can take over half a minute: warm up so that shot 1 is not the home screen.
+  xcrun simctl launch "$P" $BID "${ARGS[@]}" >> "$LOG" 2>&1
+  sleep 45
   ios_shot() { # name appearance args...
     local name=$1 look=$2; shift 2
+    local png="shots/iphone-$name.png" size=0 try
     xcrun simctl ui "$P" appearance "$look" >/dev/null 2>&1
     xcrun simctl terminate "$P" $BID >/dev/null 2>&1
     xcrun simctl launch "$P" $BID "${ARGS[@]}" "$@" >> "$LOG" 2>&1
-    sleep 10   # Intel runners can still show a blank launch screen after several seconds
-    xcrun simctl io "$P" screenshot "shots/iphone-$name.png" >> "$LOG" 2>&1
-    # a blank screen (app not drawn yet) makes a tiny PNG: wait and take it again
-    for _ in 1 2 3; do
-      [ "$(stat -f%z "shots/iphone-$name.png" 2>/dev/null || echo 0)" -ge 100000 ] && break
-      say "iphone-$name looks blank, retrying"; sleep 10
-      xcrun simctl io "$P" screenshot "shots/iphone-$name.png" >> "$LOG" 2>&1
+    sleep 8
+    # An empty frame compresses to under 100 KB: wait (up to about a minute more) until something is drawn.
+    for try in 1 2 3 4 5 6 7 8 9 10 11 12; do
+      xcrun simctl io "$P" screenshot "$png" >> "$LOG" 2>&1
+      size=$(stat -f%z "$png" 2>/dev/null || echo 0)
+      [ "$size" -ge 100000 ] && break
+      sleep 5
     done
-    [ -f "shots/iphone-$name.png" ] && say "shot iphone-$name"
+    sleep 3   # let fades and late images finish, then take the shot that is kept
+    xcrun simctl io "$P" screenshot "$png" >> "$LOG" 2>&1 && say "shot iphone-$name (try $try, $(stat -f%z "$png" 2>/dev/null) bytes)"
   }
-  xcrun simctl launch "$P" $BID "${ARGS[@]}" >> "$LOG" 2>&1; sleep 30   # warm-up: the first launch is by far the slowest
   ios_shot today-light light -ETVTab today
   ios_shot today-dark dark -ETVTab today
   ios_shot done-light light -ETVTab today -ETVDayDone YES
@@ -101,6 +105,10 @@ else
 fi
 
 # ---------------------------------------------------------------- Mac
+# On the Intel runners SwiftUI's renderer aborts while loading Metal shaders, so every shot would be a crash dialog.
+if [ "$(uname -m)" != arm64 ]; then
+  say "Mac shots skipped (Intel runner GPU cannot render SwiftUI)"
+else
 say "build mac"
 xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Mac" -destination 'platform=macOS' \
   -derivedDataPath "$DD/mac" "${FLAGS[@]}" build > shots/build-mac.log 2>&1 && say "mac built" || { say "mac BUILD FAILED"; grep -E 'error:' shots/build-mac.log | head -20 | tee -a "$LOG"; }
@@ -133,26 +141,13 @@ if [ -d "$MAC_APP" ]; then
   mac_shot week -ETVTab week
   mac_shot timer -ETVTab today -ETVTimer YES
   pkill -x EarnTheView >/dev/null 2>&1
-  # if the app crashed, put the reason and the crashing thread in the log
-  for r in "$HOME"/Library/Logs/DiagnosticReports/EarnTheView*.ips; do
-    [ -f "$r" ] || continue
-    say "mac crash report:"
-    python3 -I - "$r" >> "$LOG" 2>&1 <<'PY'
-import json, sys
-body = json.loads(open(sys.argv[1]).read().split("\n", 1)[1])
-print(body.get("exception"), body.get("termination", {}).get("indicator"), body.get("asi"))
-images = body.get("usedImages", [])
-def show(frames):
-    for f in frames[:30]:
-        print(" ", images[f["imageIndex"]].get("name"), f.get("symbol"), f.get("symbolLocation"))
-show(body.get("lastExceptionBacktrace", []))
-print("faulting thread:")
-show(body["threads"][body.get("faultingThread", 0)]["frames"])
-PY
-    break
+  sleep 10   # a crash report is written a little after the crash
+  for f in "$HOME"/Library/Logs/DiagnosticReports/EarnTheView*.ips; do
+    [ -f "$f" ] && [ "$f" -nt "shots/build-mac.log" ] && cp "$f" "shots/crash-$(basename "$f" | tr ' ' '-')" && say "mac crash report: $(basename "$f")"
   done
 else
   say "mac shots skipped"
+fi
 fi
 
 # ---------------------------------------------------------------- index
