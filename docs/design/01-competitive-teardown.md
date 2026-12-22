@@ -228,6 +228,8 @@ Earn the View is a fixed 12-week plan follower, so most of these apps' complexit
 ## 8. Decisions & open questions (conclusions I am least sure about)
 
 1. **Visual specifics (colours, radii, row heights, type) for all three apps are from memory, not measured.** Treat the "visual language" and "typography" rows as hypotheses. The structural findings (loop, timer, set types) are better supported, but still mostly from help text and listings. Recommend capturing 10 to 15 screenshots per app and re-measuring before Phase 2 sets numeric tokens.
+
+   *Iteration 4 follow-up (4.10):* not done. Measuring the competitors' colours, radii and row heights needs their apps installed and running, which the build environment for this project does not have, so no numbers are given. The figures above stay hypotheses; the app's own tokens are measured in `10-visual-qa.md`.
 2. **Whether Digital Crown input and an on-watch timer exist in Hevy/Strong/MacroFactor.** I found no confirmation either way. My Watch recommendation (ticks and timers only, Watch owns the timer) rests on Strong's reported sync problems [S7, S8], which are user reviews of unknown date.
 3. **Whether MacroFactor Workouts' data visualisation matches the nutrition app's trend-line quality.** I found strong evidence for the nutrition trend (pale raw, bold trend, gap-resilient [S15]) but none for axes, labels or any strength-trend chart in Workouts. Applying the two-layer idea to a per-lift working-weight chart is my extrapolation.
 
