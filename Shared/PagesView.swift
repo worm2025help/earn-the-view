@@ -191,9 +191,12 @@ struct RuleRow: View {
             .accessibilityValue(open ? "expanded" : "collapsed")
             .accessibilityIdentifier("why-rule-\(number)")
             if open {
-                InlineText(rule.text, size: 16)
-                Text("Chapter \(rule.chapter)").etv(.footnote).foregroundColor(Color.etv.textSecondary)
-                    .padding(.bottom, Space.xs)
+                VStack(alignment: .leading, spacing: Space.s) {
+                    InlineText(rule.text, size: 16)
+                    Text("Chapter \(rule.chapter)").etv(.footnote).foregroundColor(Color.etv.textSecondary)
+                        .padding(.bottom, Space.xs)
+                }
+                .expandFade(true)
             }
         }
         .padding(.horizontal, Space.l).padding(.vertical, Space.xs)

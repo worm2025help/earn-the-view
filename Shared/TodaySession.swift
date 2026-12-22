@@ -27,6 +27,7 @@ struct SessionSection: View {
                 VStack(alignment: .leading, spacing: 0) {
                     RichText(line, style: .callout, color: Color.etv.textSecondary)
                         .lineLimit(lineOpen ? nil : 2)
+                        .expandFade(lineOpen)
                     Button {
                         withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() }
                     } label: {
@@ -210,6 +211,7 @@ struct TodayHeader: View {
                 .accessibilityIdentifier("screen-" + screenID)
             RichText(screen.header.lineHTML, style: .body, color: Color.etv.bandText, boldColor: Color(hex: 0xFFD9CC))
                 .lineLimit(lineOpen ? nil : 2)
+                .expandFade(lineOpen)
                 .frame(maxWidth: 560, alignment: .leading)
                 .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
             if screen.total > 0 {

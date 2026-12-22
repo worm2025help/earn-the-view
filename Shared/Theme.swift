@@ -196,6 +196,7 @@ struct Band<Trailing: View>: View {
                     .etv(.callout)
                     .foregroundColor(Theme.bandText)
                     .lineLimit(lineOpen ? nil : 2)
+                    .expandFade(lineOpen)
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: 560, alignment: .leading)
                     .contentShape(Rectangle())

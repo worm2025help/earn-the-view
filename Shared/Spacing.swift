@@ -81,7 +81,36 @@ private struct DaySlide: ViewModifier {
     }
 }
 
+/// Add / expand with Reduce Motion: the layout changes at once and what was revealed fades in over 150 ms.
+/// With motion on this does nothing; `Motion.expand` animates the change.
+private struct ExpandFade: ViewModifier {
+    let open: Bool
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    func body(content: Content) -> some View {
+        if reduceMotion {
+            content.modifier(FadeIn(active: open)).id(open)       // new identity when `open` flips
+        } else {
+            content
+        }
+    }
+}
+
+private struct FadeIn: ViewModifier {
+    let active: Bool
+    @State private var shown = false
+
+    func body(content: Content) -> some View {
+        content
+            .opacity(active && !shown ? 0 : 1)
+            .onAppear { withAnimation(Motion.fade) { shown = true } }
+    }
+}
+
 extension View {
+    /// Apply to content that a disclosure reveals; `open` is the disclosure's state.
+    func expandFade(_ open: Bool) -> some View { modifier(ExpandFade(open: open)) }
+
     /// Apply to the day's content; `key` is the ISO date so the direction follows the order of days.
     func daySlide(_ key: String) -> some View { modifier(DaySlide(key: key)) }
 }
