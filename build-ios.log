@@ -1,0 +1,400 @@
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Theme.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TickControl.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerBar.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerNotifications.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TodaySession.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 Compiling\ TodayView.swift,\ Typography.swift,\ WeekView.swift,\ GIFViewiOS.swift,\ PhoneRootView.swift,\ PhoneSync.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TodayView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Typography.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/WeekView.swift /Users/runner/work/earn-the-view/earn-the-view/iOS/GIFViewiOS.swift /Users/runner/work/earn-the-view/earn-the-view/iOS/PhoneRootView.swift /Users/runner/work/earn-the-view/earn-the-view/PhoneSync/PhoneSync.swift /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TodayView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Typography.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/WeekView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/iOS/GIFViewiOS.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/iOS/PhoneRootView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/PhoneSync/PhoneSync.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/dd/ios/ModuleCache.noindex/SwiftUI-DQR6DQGEB96G01WKSU5FKDN7D.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for EarnTheView (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftDriver\ Compilation\ Requirements EarnTheView\ iOS normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheView -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/ios/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/ios/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView\ iOS-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ios/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView\ iOS_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ EarnTheView (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+EmitSwiftModule normal arm64 (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+Copy /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.swiftmodule (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.swiftmodule /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.swiftdoc (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.swiftdoc /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.abi.json (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.abi.json /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.swiftsourceinfo (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.swiftsourceinfo /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ TodayView.swift,\ Typography.swift,\ WeekView.swift,\ GIFViewiOS.swift,\ PhoneRootView.swift,\ PhoneSync.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TodayView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Typography.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/WeekView.swift /Users/runner/work/earn-the-view/earn-the-view/iOS/GIFViewiOS.swift /Users/runner/work/earn-the-view/earn-the-view/iOS/PhoneRootView.swift /Users/runner/work/earn-the-view/earn-the-view/PhoneSync/PhoneSync.swift /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TodayView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Typography.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/WeekView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/iOS/GIFViewiOS.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/iOS/PhoneRootView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/PhoneSync/PhoneSync.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 Compiling\ Spacing.swift,\ SummitMark.swift,\ Theme.swift,\ TickControl.swift,\ TimerBar.swift,\ TimerNotifications.swift,\ TodaySession.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Spacing.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/SummitMark.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Theme.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TickControl.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerBar.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerNotifications.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/TodaySession.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Spacing.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/SummitMark.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Theme.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TickControl.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerBar.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TimerNotifications.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/TodaySession.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for EarnTheView (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftDriver\ Compilation\ Requirements EarnTheView\ iOS normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheView -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/ios/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/ios/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView\ iOS-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ios/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView\ iOS_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling TodayView.swift, Typography.swift, WeekView.swift, GIFViewiOS.swift, PhoneRootView.swift, PhoneSync.swift, GeneratedAssetSymbols.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+LinkAssetCatalog /Users/runner/work/earn-the-view/earn-the-view/iOS/Assets.xcassets (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-linkAssetCatalog --thinned /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app --plist-output /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Assets.car (in target 'EarnTheView iOS' from project 'EarnTheView')
+note: Emplaced /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/AppIcon76x76@2x~ipad.png (in target 'EarnTheView iOS' from project 'EarnTheView')
+note: Emplaced /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/AppIcon60x60@2x.png (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftCompile normal x86_64 Compiling\ ItemRow.swift,\ Metrics.swift,\ PagesView.swift,\ PlanView.swift,\ Platform.swift,\ Previews.swift,\ SetupView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/ItemRow.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Metrics.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/PagesView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/PlanView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Platform.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Previews.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/SetupView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/ItemRow.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Metrics.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/PagesView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/PlanView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Platform.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Previews.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/SetupView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/EarnTheView-Swift.h /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView-Swift.h /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView-Swift.h (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView-Swift.h -arch x86_64 /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView-Swift.h -o /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/EarnTheView-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Spacing.swift, SummitMark.swift, Theme.swift, TickControl.swift, TimerBar.swift, TimerNotifications.swift, TodaySession.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+Copy /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.swiftmodule (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.swiftmodule /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.swiftdoc (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.swiftdoc /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.abi.json (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.abi.json /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.swiftsourceinfo (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.swiftsourceinfo /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal x86_64 Compiling\ App.swift,\ AppModel.swift,\ CheckInView.swift,\ Colors.swift,\ Demo.swift,\ Fonts.swift,\ GIFDecoder.swift,\ GIFView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/App.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/AppModel.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/CheckInView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Colors.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Demo.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFDecoder.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/App.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/AppModel.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/CheckInView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Colors.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Demo.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFDecoder.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling Spacing.swift, SummitMark.swift, Theme.swift, TickControl.swift, TimerBar.swift, TimerNotifications.swift, TodaySession.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftCompile normal arm64 Compiling\ ItemRow.swift,\ Metrics.swift,\ PagesView.swift,\ PlanView.swift,\ Platform.swift,\ Previews.swift,\ SetupView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/ItemRow.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Metrics.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/PagesView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/PlanView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Platform.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Previews.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/SetupView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/ItemRow.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Metrics.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/PagesView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/PlanView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Platform.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Previews.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/SetupView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 Compiling\ App.swift,\ AppModel.swift,\ CheckInView.swift,\ Colors.swift,\ Demo.swift,\ Fonts.swift,\ GIFDecoder.swift,\ GIFView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/App.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/AppModel.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/CheckInView.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Colors.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Demo.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFDecoder.swift /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/App.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/AppModel.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/CheckInView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Colors.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Demo.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/Fonts.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFDecoder.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftCompile normal arm64 /Users/runner/work/earn-the-view/earn-the-view/Shared/GIFView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling TodayView.swift, Typography.swift, WeekView.swift, GIFViewiOS.swift, PhoneRootView.swift, PhoneSync.swift, GeneratedAssetSymbols.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling App.swift, AppModel.swift, CheckInView.swift, Colors.swift, Demo.swift, Fonts.swift, GIFDecoder.swift, GIFView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftDriverJobDiscovery normal arm64 Compiling App.swift, AppModel.swift, CheckInView.swift, Colors.swift, Demo.swift, Fonts.swift, GIFDecoder.swift, GIFView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ItemRow.swift, Metrics.swift, PagesView.swift, PlanView.swift, Platform.swift, Previews.swift, SetupView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftDriver\ Compilation EarnTheView\ iOS normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheView -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/ios/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/ios/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView\ iOS-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ios/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView\ iOS_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/Binary/EarnTheView.debug.dylib normal x86_64 (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.LinkFileList -install_name @rpath/EarnTheView.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.swiftmodule @/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView-linker-args.resp -Wl,-no_warn_duplicate_libraries -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/Binary/EarnTheView.debug.dylib -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-iphonesimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore.swiftmodule @/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-iphonesimulator/EarnTheViewCore.build/Objects-normal/x86_64/EarnTheViewCore-linker-args.resp
+
+ConstructStubExecutorLinkFileList /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-ExecutorLinkFileList-normal-x86_64.txt (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    construct-stub-executor-link-file-list /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/Binary/EarnTheView.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+Ld /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/Binary/EarnTheView normal x86_64 (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-ExecutorLinkFileList-normal-x86_64.txt /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/Binary/EarnTheView.debug.dylib -o /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/Binary/EarnTheView
+
+SwiftDriverJobDiscovery normal arm64 Compiling ItemRow.swift, Metrics.swift, PagesView.swift, PlanView.swift, Platform.swift, Previews.swift, SetupView.swift (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+SwiftDriver\ Compilation EarnTheView\ iOS normal arm64 com.apple.xcode.tools.swift.compiler (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name EarnTheView -Onone -enforce-exclusivity\=checked @/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/ios/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64 -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/ios/SDKStatCaches.noindex/iphonesimulator26.2-23C57-dc75598d0054f22ec865fa860f139d72e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView\ iOS-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ios/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ios/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView\ iOS_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView-ede5cef32c9240b47d3f982e1ee049e0-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView-Swift.h -working-directory /Users/runner/work/earn-the-view/earn-the-view -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/Binary/EarnTheView.debug.dylib normal arm64 (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.LinkFileList -install_name @rpath/EarnTheView.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.swiftmodule @/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView-linker-args.resp -Wl,-no_warn_duplicate_libraries -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/Binary/EarnTheView.debug.dylib -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-iphonesimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore.swiftmodule @/Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheViewCore.build/Debug-iphonesimulator/EarnTheViewCore.build/Objects-normal/arm64/EarnTheViewCore-linker-args.resp
+
+CreateUniversalBinary /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/EarnTheView.debug.dylib normal arm64\ x86_64 (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/Binary/EarnTheView.debug.dylib /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/Binary/EarnTheView.debug.dylib -output /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/EarnTheView.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-ExecutorLinkFileList-normal-arm64.txt (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    construct-stub-executor-link-file-list /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/Binary/EarnTheView.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'EarnTheView iOS' from project 'EarnTheView')
+
+Ld /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/Binary/EarnTheView normal arm64 (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/Binary/EarnTheView.debug.dylib -o /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/Binary/EarnTheView
+
+CreateUniversalBinary /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/EarnTheView normal arm64\ x86_64 (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/Binary/EarnTheView /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/Binary/EarnTheView -output /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/EarnTheView
+
+Copy /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Watch/Earn\ the\ View.app /Users/runner/work/_temp/dd/ios/Build/Products/Debug-watchsimulator/Earn\ the\ View.app (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks -remove-static-executable /Users/runner/work/_temp/dd/ios/Build/Products/Debug-watchsimulator/Earn\ the\ View.app /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Watch
+
+ProcessInfoPlistFile /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Info.plist /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/empty-EarnTheView.plist (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-infoPlistUtility /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/empty-EarnTheView.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Watch/Earn\ the\ View.app -o /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --module-name EarnTheView --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --xcode-version 17C529 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.example.earntheview --output /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app --target-triple arm64-apple-ios16.0-simulator --target-triple x86_64-apple-ios16.0-simulator --binary-file /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/EarnTheView --dependency-file /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView_dependency_info.dat --dependency-file /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.SwiftFileList --source-file-list /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.SwiftFileList --metadata-file-list /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/arm64/EarnTheView.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/Objects-normal/x86_64/EarnTheView.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-22 11:18:56.423 appintentsmetadataprocessor[7248:23403] Starting appintentsmetadataprocessor export
+2026-12-22 11:18:56.430 appintentsmetadataprocessor[7248:23403] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/EarnTheView.debug.dylib --scan-folder /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Frameworks --scan-folder /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/PlugIns --scan-folder /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/SystemExtensions --scan-folder /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Extensions --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ValidateEmbeddedBinary /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Watch/Earn\ the\ View.app (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Watch/Earn\ the\ View.app -info-plist-path /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Info.plist
+
+AppIntentsSSUTraining (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Info.plist --temp-dir-path /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/ssu --bundle-id com.example.earntheview --product-path /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app --extracted-metadata-path /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app/Metadata.appintents --metadata-file-list /Users/runner/work/_temp/dd/ios/Build/Intermediates.noindex/EarnTheView.build/Debug-iphonesimulator/EarnTheView\ iOS.build/EarnTheView.DependencyMetadataFileList --archive-ssu-assets
+2026-12-22 11:18:56.524 appintentsnltrainingprocessor[7250:23420] Parsing options for appintentsnltrainingprocessor
+2026-12-22 11:18:56.527 appintentsnltrainingprocessor[7250:23420] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app
+
+Validate /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    builtin-validationUtility /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app (in target 'EarnTheView iOS' from project 'EarnTheView')
+    cd /Users/runner/work/earn-the-view/earn-the-view
+    /usr/bin/touch -c /Users/runner/work/_temp/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app
+
+** BUILD SUCCEEDED **
+
