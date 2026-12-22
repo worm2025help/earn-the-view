@@ -1,0 +1,37 @@
+Skipped export for iOSUITests/testEveryTabAndMoreOpens(): no matching attachments
+
+Exported 11 attachments for: iOSUITests/testSafetyPages():
+File: D2941DA1-D993-4D12-BE30-F381E08D6A31, suggested name: "Synthesized Event 2026-12-22 at 10.22.10 AM"
+File: A1496EA9-163C-4452-AB3E-0A9735AE1D0A, suggested name: "Synthesized Event 2026-12-22 at 10.22.06 AM"
+File: 6EB95E58-F305-4E7E-BF49-263CD56498B5, suggested name: "Synthesized Event 2026-12-22 at 10.21.59 AM"
+File: F5C66679-30D1-4275-B915-012FCE0C5FBD, suggested name: "Synthesized Event 2026-12-22 at 10.20.53 AM"
+File: DC6F554E-4BBE-4085-8FB3-712E52CD397B, suggested name: "Synthesized Event 2026-12-22 at 10.20.36 AM"
+File: 5D0CEB7E-D022-4C12-AE83-B270F2373204, suggested name: "Synthesized Event 2026-12-22 at 10.20.29 AM"
+File: BB8FD71C-639D-462F-8F9C-ABF87EECD6DB, suggested name: "Synthesized Event 2026-12-22 at 10.19.40 AM"
+File: CE5A78A9-6889-4DE0-A40E-D3C45574559E, suggested name: "Synthesized Event 2026-12-22 at 10.19.32 AM"
+File: 4E8DF84B-3DED-40AA-A8E3-0D569AD9FC81.txt, suggested name: "Debug description for `"screen-today" Any`_0_B79E6037-0FCE-429E-92EC-E9442E9C3A46.txt"
+File: 68E17579-43A9-419E-9ED8-21A9A1AC8F01.txt, suggested name: "Debug description for `"screen-today" Any`_0_C6848DBF-6575-46EF-9556-C72710A88739.txt"
+File: E4830BA8-2F23-436E-AFE8-8EE753C5E37A.mp4, suggested name: "Screen Recording 2026-12-22 at 10.16.35 AM.mp4"
+
+Exported 1 attachment for: iOSUITests/testSetupSettings():
+File: ACEFCE84-9F91-4CB2-9AF2-8619DD3CE7A5.mp4, suggested name: "Screen Recording 2026-12-22 at 10.45.01 AM.mp4"
+
+Exported 13 attachments for: iOSUITests/testTodayCoreFlow():
+File: FB5BB347-FED8-48E0-AC55-F0F5C98EEF1A, suggested name: "UI Snapshot 2026-12-22 at 11.08.12 AM"
+File: 9292A9E8-72E1-4178-8BA7-9589962B2E27, suggested name: "Synthesized Event 2026-12-22 at 11.08.13 AM"
+File: 846D2030-52DB-40E9-A1A4-C26A9424ACCA, suggested name: "UI Snapshot 2026-12-22 at 11.07.09 AM"
+File: E5271BEA-6CA8-4CBC-B5A8-FE4C9C54731E, suggested name: "Synthesized Event 2026-12-22 at 11.07.09 AM"
+File: D88D7811-F142-4A94-AF18-9FF1C7CBD9FE.txt, suggested name: "Debug description for `"why-session-gym" Any`_0_C27A07AD-BB8E-4F2D-ADE9-41F1C6DC9724.txt"
+File: 25EA1C85-D8B6-4B45-B9CC-1DC3C1149770, suggested name: "Synthesized Event 2026-12-22 at 11.05.59 AM"
+File: 173B92EE-F83A-4DEF-8C1D-B8169CC24A25, suggested name: "Synthesized Event 2026-12-22 at 11.05.06 AM"
+File: AFEFC147-46D4-4AB5-8774-C72202B00661.txt, suggested name: "Debug description for `"tick-tenbr" Any`_0_BDAA8AB3-E43A-4908-85AA-F96899A4AE2A.txt"
+File: 93C39115-1350-425F-9DC1-64045326669D, suggested name: "Synthesized Event 2026-12-22 at 11.03.27 AM"
+File: 5116C7D2-3BAE-453D-B388-74833F12B05C, suggested name: "Synthesized Event 2026-12-22 at 11.03.23 AM"
+File: 117CC852-E0F9-4A76-AA22-9F17974550C1, suggested name: "Synthesized Event 2026-12-22 at 11.03.12 AM"
+File: FA3CE208-12F2-4336-932A-92E9E39E933D, suggested name: "Synthesized Event 2026-12-22 at 11.03.05 AM"
+File: C97E8FBC-83CD-4595-9F34-1BD00FD22BFC.mp4, suggested name: "Screen Recording 2026-12-22 at 10.46.17 AM.mp4"
+
+Exported 1 attachment for: iOSUITests/testWeekPlanCheckIn():
+File: AE5D7252-4E63-4417-924C-84C356C0CDA3.mp4, suggested name: "Screen Recording 2026-12-22 at 11.09.57 AM.mp4"
+
+Generated manifest file with attachment details: /Users/runner/work/earn-the-view/earn-the-view/ui-out/ios/attachments/manifest.json
