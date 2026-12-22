@@ -10,13 +10,16 @@ final class MacUITests: XCTestCase {
         app = XCUIApplication()
         // Monday 2026-12-21, except the Setup test, which needs a day where "Next Monday" is not today (Wednesday the 23rd)
         let date = name.contains("testSetupEverySetting") ? "2026-12-23" : "2026-12-21"
-        app.launchArguments = ["-ETVFreshStore", "YES", "-ETVDate", date]
+        // no window-state restoration: a relaunched app must open a fresh window, not restore the last run's
+        app.launchArguments = ["-ETVFreshStore", "YES", "-ETVDate", date, "-ApplePersistenceIgnoreState", "YES", "-NSQuitAlwaysKeepsWindows", "NO"]
         app.launch()
         app.activate()
         XCTAssertTrue(app.windows.firstMatch.waitForExistence(timeout: 30), "the app opened no window (app state \(app.state.rawValue): 1 = not running, 4 = foreground)\n\(app.debugDescription)")
         // the first screen is Today
         XCTAssertTrue(el("screen-today").waitForExistence(timeout: 20), "Today did not appear\n\(app.debugDescription)")
     }
+
+    override func tearDownWithError() throws { app.terminate() }
 
     // MARK: helpers
 

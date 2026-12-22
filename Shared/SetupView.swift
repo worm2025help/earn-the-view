@@ -194,6 +194,7 @@ struct BodyweightField: View {
     var body: some View {
         TextField("", text: $text)
             .textFieldStyle(.roundedBorder)
+            .fieldOutline()
             .decimalKeyboard()
             .frame(width: 110)
             .focused($focused)
