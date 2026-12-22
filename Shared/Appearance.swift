@@ -1,8 +1,5 @@
 import SwiftUI
 import Foundation
-#if os(macOS)
-import AppKit
-#endif
 import EarnTheViewCore
 
 /// The Appearance setting (Setup): follow the system, or force dark or light.
@@ -32,25 +29,8 @@ private struct AppearanceApplier<Inner: View>: View {
         return (forced ?? AppearanceChoice(rawValue: raw) ?? .system).scheme
     }
     var body: some View {
-        #if os(macOS)
-        // On the Mac the choice is set on the app (NSApp.appearance) instead of `.preferredColorScheme` at the window root,
-        // which does not play well with the WindowGroup's window (the UI tests then found no window on relaunch).
-        inner()
-            .onAppear { Self.applyToApp(scheme) }
-            .onChange(of: raw) { _ in Self.applyToApp(scheme) }
-        #else
         inner().preferredColorScheme(scheme)
-        #endif
     }
-    #if os(macOS)
-    private static func applyToApp(_ s: ColorScheme?) {
-        switch s {
-        case .some(.dark): NSApp.appearance = NSAppearance(named: .darkAqua)
-        case .some(.light): NSApp.appearance = NSAppearance(named: .aqua)
-        default: NSApp.appearance = nil
-        }
-    }
-    #endif
 }
 
 /// Setup section: Appearance. Self-contained so it merges cleanly next to other Setup sections.
@@ -60,7 +40,7 @@ struct AppearanceCard: View {
 
     var body: some View {
         Card {
-            Text("Appearance").font(displayFont(26))
+            Text("Appearance").font(displayFont(26)).accessibilityAddTraits(.isHeader)
             HStack {
                 ForEach(AppearanceChoice.allCases, id: \.rawValue) { c in
                     Chip(title: c.title, on: raw == c.rawValue, id: "setup-appearance-" + c.rawValue) { raw = c.rawValue }
@@ -118,7 +98,7 @@ struct ExpiryBanner: View {
     var body: some View {
         if let n = SideloadExpiry.daysLeft, n <= 2, dismissedOn != today {
             HStack(alignment: .top, spacing: 10) {
-                Image(systemName: "exclamationmark.triangle.fill").foregroundColor(Color.etv.onWarning)
+                Image(systemName: "exclamationmark.triangle.fill").foregroundColor(Color.etv.onWarning).accessibilityHidden(true)
                 Text(SideloadExpiry.message(daysLeft: n)).font(Fonts.body(14, .semibold)).foregroundColor(Color.etv.onWarning)
                     .frame(maxWidth: .infinity, alignment: .leading)
                 Button { dismissedOn = today } label: {

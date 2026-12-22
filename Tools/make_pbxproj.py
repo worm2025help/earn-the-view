@@ -27,10 +27,11 @@ PACKAGE_PATH = "EarnTheViewCore"       # local Swift package, relative to the pr
 PACKAGE_PRODUCT = "EarnTheViewCore"
 
 # Folders shown as groups in the navigator, in order. Their *.swift files are sources; `*.xcassets` and `gifs` are resources.
-FOLDERS = ["Shared", "Mac", "iOS", "Watch", "PhoneSync", "MacUITests", "iOSUITests"]
+FOLDERS = ["Shared", "Mac", "iOS", "Watch", "PhoneSync", "LiveActivity", "Complication", "MacUITests", "iOSUITests"]
 # Non-Swift items of a folder that may be listed as resources of a target: (folder-relative path) -> Xcode file type
 FOLDER_ITEMS = {"Shared/gifs": "folder", "Shared/Fonts": "folder", "iOS/Assets.xcassets": "folder.assetcatalog", "Mac/Assets.xcassets": "folder.assetcatalog",
-                "Watch/Assets.xcassets": "folder.assetcatalog", "Watch/Info.plist": "text.plist.xml"}
+                "Watch/Assets.xcassets": "folder.assetcatalog", "Watch/Info.plist": "text.plist.xml",
+                "LiveActivity/Info.plist": "text.plist.xml", "Complication/Info.plist": "text.plist.xml"}
 
 COMMON_PROJECT = [
     "EARN_ID_PREFIX = com.example",      # change (or override: update.sh does) to get unique bundle ids on a free Apple ID
@@ -72,6 +73,7 @@ IOS_SETTINGS = COMMON_TARGET + [
     'CODE_SIGN_IDENTITY = "Apple Development"',
     'DEVELOPMENT_TEAM = ""',
     "INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO",
+    "INFOPLIST_KEY_NSSupportsLiveActivities = YES",     # an Info.plist key only: no entitlement or capability is involved
     "INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES",
     "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES",
     "INFOPLIST_KEY_UILaunchScreen_Generation = YES",
@@ -100,14 +102,47 @@ WATCH_SETTINGS = [s for s in COMMON_TARGET if not s.startswith(("PRODUCT_NAME", 
     'WK_COMPANION_BUNDLE_ID = "$(EARN_ID_PREFIX).earntheview"',
 ]
 
+# WidgetKit extensions (no App Group, no entitlements: a free Personal Team can sign them). They do not link the core package.
+EXT_COMMON = [s for s in COMMON_TARGET if not s.startswith(("PRODUCT_NAME", "INFOPLIST_KEY_CFBundleDisplayName"))] + [
+    'INFOPLIST_KEY_CFBundleDisplayName = "Earn the View"',
+    "SKIP_INSTALL = YES",
+]
+LIVEACT_SETTINGS = EXT_COMMON + [
+    'CODE_SIGN_IDENTITY = "Apple Development"',
+    'DEVELOPMENT_TEAM = ""',
+    "INFOPLIST_FILE = LiveActivity/Info.plist",
+    "IPHONEOS_DEPLOYMENT_TARGET = 16.1",
+    'LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks")',
+    'PRODUCT_NAME = "EarnTheViewLiveActivity"',
+    "SDKROOT = iphoneos",
+    'SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"',
+    "TARGETED_DEVICE_FAMILY = 1",
+]
+COMPLICATION_SETTINGS = EXT_COMMON + [
+    "INFOPLIST_FILE = Complication/Info.plist",
+    'LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks")',
+    'PRODUCT_NAME = "EarnTheViewComplication"',
+    "SDKROOT = watchos",
+    'SUPPORTED_PLATFORMS = "watchos watchsimulator"',
+    "TARGETED_DEVICE_FAMILY = 4",
+    "WATCHOS_DEPLOYMENT_TARGET = 9.0",
+]
+EMBED_WATCH = dict(spec=16, path="$(CONTENTS_FOLDER_PATH)/Watch", title="Embed Watch Content")
+EMBED_EXT = dict(spec=13, path="", title="Embed Foundation Extensions")
+
 TARGETS = [
     dict(name="EarnTheView Mac", key="mac", bundle="$(EARN_ID_PREFIX).earntheview.mac", folders=["Shared", "Mac"],
          resources=["Shared/gifs", "Shared/Fonts", "Mac/Assets.xcassets"], settings=MAC_SETTINGS),
     dict(name="EarnTheView iOS", key="ios", bundle="$(EARN_ID_PREFIX).earntheview", folders=["Shared", "iOS"],
          resources=["Shared/gifs", "Shared/Fonts", "iOS/Assets.xcassets"], settings=IOS_SETTINGS,
-         extra_sources=["PhoneSync/PhoneSync.swift"], embeds=["watch"]),
+         extra_sources=["PhoneSync/PhoneSync.swift", "LiveActivity/TimerActivityAttributes.swift"], embeds=["watch", "liveact"]),
     dict(name="EarnTheView Watch", key="watch", bundle="$(EARN_ID_PREFIX).earntheview.watchkitapp", folders=["Watch"],
-         resources=["Watch/Assets.xcassets", "Shared/Fonts"], settings=WATCH_SETTINGS, extra_sources=["Shared/Fonts.swift"], product_name="Earn the View.app"),
+         resources=["Watch/Assets.xcassets", "Shared/Fonts"], settings=WATCH_SETTINGS, extra_sources=["Shared/Fonts.swift"], product_name="Earn the View.app",
+         embed=EMBED_WATCH, embeds=["complication"]),
+    dict(name="EarnTheView Live Activity", key="liveact", bundle="$(EARN_ID_PREFIX).earntheview.liveactivity", folders=["LiveActivity"], resources=[],
+         settings=LIVEACT_SETTINGS, product_name="EarnTheViewLiveActivity.appex", ext=True, embed=EMBED_EXT),
+    dict(name="EarnTheView Complication", key="complication", bundle="$(EARN_ID_PREFIX).earntheview.watchkitapp.complication", folders=["Complication"], resources=[],
+         settings=COMPLICATION_SETTINGS, product_name="EarnTheViewComplication.appex", ext=True, embed=EMBED_EXT),
 ]
 # XCUITest bundles: they drive the built app (`uitest_of` = the app target's key) and compile only their own folder.
 MACUI_SETTINGS = [
@@ -162,8 +197,11 @@ for t in TARGETS:
         t["id_" + n] = oid(k + ":" + n)
     t.setdefault("product_name", "EarnTheView.app")
     t.setdefault("embeds", [])
-    for n in ["embed", "embedFile", "proxy", "dependency"]:
-        t["id_" + n] = oid(k + ":" + n)
+    t["deps"] = t["embeds"] + ([t["uitest_of"]] if t.get("uitest_of") else [])
+    for e in t["deps"]:
+        for n in ["embed", "embedFile", "proxy", "dependency"]:
+            t["id_%s_%s" % (n, e)] = oid("%s:%s:%s" % (k, n, e))
+    t["has_pkg"] = not t.get("uitest_of") and not t.get("ext")
     t["sources_list"] = [p for folder in t["folders"] for p, ty in files if p.startswith(folder + "/") and ty == "sourcecode.swift" and p.count("/") == 1]
     t["sources_list"] += t.get("extra_sources", [])
     for p in t["sources_list"]:
@@ -196,8 +234,8 @@ for t in TARGETS:
     for p in t["resources"]:
         w("\t\t%s /* %s in Resources */ = {isa = PBXBuildFile; fileRef = %s /* %s */; };" % (build_id(t, p), os.path.basename(p), ref_id(p), os.path.basename(p)))
     for e in t["embeds"]:
-        w("\t\t%s /* %s in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = %s /* %s */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };" % (t["id_embedFile"], BY_KEY[e]["product_name"], BY_KEY[e]["id_product"], BY_KEY[e]["product_name"]))
-    if not t.get("uitest_of"):
+        w("\t\t%s /* %s in %s */ = {isa = PBXBuildFile; fileRef = %s /* %s */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };" % (t["id_embedFile_" + e], BY_KEY[e]["product_name"], BY_KEY[e]["embed"]["title"], BY_KEY[e]["id_product"], BY_KEY[e]["product_name"]))
+    if t["has_pkg"]:
         w("\t\t%s /* %s in Frameworks */ = {isa = PBXBuildFile; productRef = %s /* %s */; };" % (t["id_pkgBuild"], PACKAGE_PRODUCT, t["id_pkgDep"], PACKAGE_PRODUCT))
 w("/* End PBXBuildFile section */")
 w("")
@@ -206,14 +244,14 @@ w("/* Begin PBXFileReference section */")
 for p, ty in files:
     w("\t\t%s /* %s */ = {isa = PBXFileReference; lastKnownFileType = %s; path = %s; sourceTree = \"<group>\"; };" % (ref_id(p), os.path.basename(p), ty, q(os.path.basename(p))))
 for t in TARGETS:
-    w("\t\t%s /* %s */ = {isa = PBXFileReference; explicitFileType = %s; includeInIndex = 0; path = %s; sourceTree = BUILT_PRODUCTS_DIR; };" % (t["id_product"], t["product_name"], "wrapper.cfbundle" if t.get("uitest_of") else "wrapper.application", q(t["product_name"])))
+    w("\t\t%s /* %s */ = {isa = PBXFileReference; explicitFileType = %s; includeInIndex = 0; path = %s; sourceTree = BUILT_PRODUCTS_DIR; };" % (t["id_product"], t["product_name"], "wrapper.cfbundle" if t.get("uitest_of") else ("wrapper.app-extension" if t.get("ext") else "wrapper.application"), q(t["product_name"])))
 w("/* End PBXFileReference section */")
 w("")
 
 w("/* Begin PBXContainerItemProxy section */")
 for t in TARGETS:
-    for e in t["embeds"] + ([t["uitest_of"]] if t.get("uitest_of") else []):
-        w("\t\t%s /* PBXContainerItemProxy */ = {" % t["id_proxy"])
+    for e in t["deps"]:
+        w("\t\t%s /* PBXContainerItemProxy */ = {" % t["id_proxy_" + e])
         w("\t\t\tisa = PBXContainerItemProxy;")
         w("\t\t\tcontainerPortal = %s /* Project object */;" % P["project"])
         w("\t\t\tproxyType = 1;")
@@ -226,15 +264,16 @@ w("")
 w("/* Begin PBXCopyFilesBuildPhase section */")
 for t in TARGETS:
     for e in t["embeds"]:
-        w("\t\t%s /* Embed Watch Content */ = {" % t["id_embed"])
+        em = BY_KEY[e]["embed"]
+        w("\t\t%s /* %s */ = {" % (t["id_embed_" + e], em["title"]))
         w("\t\t\tisa = PBXCopyFilesBuildPhase;")
         w("\t\t\tbuildActionMask = 2147483647;")
-        w('\t\t\tdstPath = "$(CONTENTS_FOLDER_PATH)/Watch";')
-        w("\t\t\tdstSubfolderSpec = 16;")
+        w('\t\t\tdstPath = "%s";' % em["path"])
+        w("\t\t\tdstSubfolderSpec = %d;" % em["spec"])
         w("\t\t\tfiles = (")
-        w("\t\t\t\t%s /* %s in Embed Watch Content */," % (t["id_embedFile"], BY_KEY[e]["product_name"]))
+        w("\t\t\t\t%s /* %s in %s */," % (t["id_embedFile_" + e], BY_KEY[e]["product_name"], em["title"]))
         w("\t\t\t);")
-        w('\t\t\tname = "Embed Watch Content";')
+        w('\t\t\tname = "%s";' % em["title"])
         w("\t\t\trunOnlyForDeploymentPostprocessing = 0;")
         w("\t\t};")
 w("/* End PBXCopyFilesBuildPhase section */")
@@ -246,7 +285,7 @@ for t in TARGETS:
     w("\t\t\tisa = PBXFrameworksBuildPhase;")
     w("\t\t\tbuildActionMask = 2147483647;")
     w("\t\t\tfiles = (")
-    if not t.get("uitest_of"):
+    if t["has_pkg"]:
         w("\t\t\t\t%s /* %s in Frameworks */," % (t["id_pkgBuild"], PACKAGE_PRODUCT))
     w("\t\t\t);")
     w("\t\t\trunOnlyForDeploymentPostprocessing = 0;")
@@ -297,22 +336,22 @@ for t in TARGETS:
     w("\t\t\t\t%s /* Frameworks */," % t["id_frameworks"])
     w("\t\t\t\t%s /* Resources */," % t["id_resources"])
     for e in t["embeds"]:
-        w("\t\t\t\t%s /* Embed Watch Content */," % t["id_embed"])
+        w("\t\t\t\t%s /* %s */," % (t["id_embed_" + e], BY_KEY[e]["embed"]["title"]))
     w("\t\t\t);")
     w("\t\t\tbuildRules = (")
     w("\t\t\t);")
     w("\t\t\tdependencies = (")
-    for e in t["embeds"] + ([t["uitest_of"]] if t.get("uitest_of") else []):
-        w("\t\t\t\t%s /* PBXTargetDependency */," % t["id_dependency"])
+    for e in t["deps"]:
+        w("\t\t\t\t%s /* PBXTargetDependency */," % t["id_dependency_" + e])
     w("\t\t\t);")
     w("\t\t\tname = %s;" % q(t["name"]))
     w("\t\t\tpackageProductDependencies = (")
-    if not t.get("uitest_of"):
+    if t["has_pkg"]:
         w("\t\t\t\t%s /* %s */," % (t["id_pkgDep"], PACKAGE_PRODUCT))
     w("\t\t\t);")
     w("\t\t\tproductName = %s;" % q(t["name"]))
     w("\t\t\tproductReference = %s /* %s */;" % (t["id_product"], t["product_name"]))
-    w("\t\t\tproductType = \"%s\";" % ("com.apple.product-type.bundle.ui-testing" if t.get("uitest_of") else "com.apple.product-type.application"))
+    w("\t\t\tproductType = \"%s\";" % ("com.apple.product-type.bundle.ui-testing" if t.get("uitest_of") else ("com.apple.product-type.app-extension" if t.get("ext") else "com.apple.product-type.application")))
     w("\t\t};")
 w("/* End PBXNativeTarget section */")
 w("")
@@ -372,11 +411,11 @@ w("")
 
 w("/* Begin PBXTargetDependency section */")
 for t in TARGETS:
-    for e in t["embeds"] + ([t["uitest_of"]] if t.get("uitest_of") else []):
-        w("\t\t%s /* PBXTargetDependency */ = {" % t["id_dependency"])
+    for e in t["deps"]:
+        w("\t\t%s /* PBXTargetDependency */ = {" % t["id_dependency_" + e])
         w("\t\t\tisa = PBXTargetDependency;")
         w("\t\t\ttarget = %s /* %s */;" % (BY_KEY[e]["id_target"], BY_KEY[e]["name"]))
-        w("\t\t\ttargetProxy = %s /* PBXContainerItemProxy */;" % t["id_proxy"])
+        w("\t\t\ttargetProxy = %s /* PBXContainerItemProxy */;" % t["id_proxy_" + e])
         w("\t\t};")
 w("/* End PBXTargetDependency section */")
 w("")
@@ -443,7 +482,7 @@ w("/* End XCLocalSwiftPackageReference section */")
 w("")
 
 w("/* Begin XCSwiftPackageProductDependency section */")
-for t in [x for x in TARGETS if not x.get("uitest_of")]:
+for t in [x for x in TARGETS if x["has_pkg"]]:
     w("\t\t%s /* %s */ = {" % (t["id_pkgDep"], PACKAGE_PRODUCT))
     w("\t\t\tisa = XCSwiftPackageProductDependency;")
     w("\t\t\tproductName = %s;" % PACKAGE_PRODUCT)
@@ -538,7 +577,7 @@ def bref(t):
             '               ReferencedContainer = "container:%s.xcodeproj">\n            </BuildableReference>') % (t["id_target"], t["product_name"], t["name"], PROJECT)
 
 for t in TARGETS:
-    if t.get("uitest_of"):
+    if t.get("uitest_of") or t.get("ext"):
         continue                      # UI test bundles ride along in their app's scheme
     uis = [u for u in TARGETS if u.get("uitest_of") == t["key"]]
     testables = "".join('\n         <TestableReference\n            skipped = "NO">\n            %s\n         </TestableReference>' % bref(u) for u in uis)

@@ -31,6 +31,8 @@ struct TimerDock: View {
                     .clipShape(UnevenTopRectangle(radius: Metrics.isPhone ? 24 : 0))
                     .transition(.move(edge: .bottom).combined(with: .opacity))
                     .accessibilityElement(children: .contain)
+                    // The long-press menu has no VoiceOver gesture: the same action is in the rotor's Actions.
+                    .accessibilityAction(named: "Stop timer") { if Metrics.isPhone && !d.finished { model.stopTimer() } }
                     .contextMenu {
                         if Metrics.isPhone && !d.finished {
                             Button(role: .destructive) { model.stopTimer() } label: { Label("Stop timer", systemImage: "xmark") }
@@ -78,6 +80,7 @@ struct TimerDock: View {
             .buttonStyle(.plain)
             .accessibilityLabel(d.accessibilityLabel)
             .accessibilityHint(Metrics.isPhone && !d.finished ? "Opens the timer" : "")
+            .accessibilityAddTraits(d.finished ? [] : .updatesFrequently)      // digits change every second: read on demand, no chatter
             .accessibilityIdentifier("timer-expand")
 
             if !d.finished {
@@ -116,6 +119,7 @@ struct TimerSheet: View {
                         Text(d.time).font(Fonts.digits(96)).lineLimit(1).minimumScaleFactor(0.6)
                             .foregroundColor(d.running ? Color.etv.textPrimary : Color.etv.textSecondary)
                             .accessibilityLabel(d.accessibilityLabel)
+                            .accessibilityAddTraits(.updatesFrequently)
                         Label(d.phase, systemImage: d.glyph).etv(.subhead).foregroundColor(Color.etv.textSecondary).lineLimit(1)
                     }
                     .frame(width: 180)
@@ -124,6 +128,7 @@ struct TimerSheet: View {
                 if d.phases.count > 1 { PhaseStrip(display: d).frame(height: 8) }
                 Text(d.next).etv(.callout).foregroundColor(Color.etv.textSecondary).lineLimit(typeSize.isAccessibilitySize ? nil : 2)
                     .frame(maxWidth: .infinity, alignment: .leading)
+                    .accessibilityHidden(true)      // the digits' label already ends with "next: ..."
                 HStack(spacing: Space.m) {
                     TimerButton(text: "−15", label: "Remove 15 seconds", size: 56, id: "timer-sheet-minus15") { model.addTimerSeconds(-15) }
                     TimerButton(symbol: d.running ? "pause.fill" : "play.fill", label: "\(d.pauseTitle) \(d.noun)", size: 56, prominent: true, id: "timer-sheet-pause") { model.togglePause() }

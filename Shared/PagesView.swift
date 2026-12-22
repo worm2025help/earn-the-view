@@ -36,7 +36,7 @@ struct PageCardView: View {
 
     private var plainCard: some View {
         Card {
-            Text(card.title).font(displayFont(26)).fixedSize(horizontal: false, vertical: true)
+            Text(card.title).font(displayFont(26)).fixedSize(horizontal: false, vertical: true).accessibilityAddTraits(.isHeader)
             ForEach(Array(card.blocks.enumerated()), id: \.offset) { _, b in
                 if !(b.kind == "hint" && skipHintPrefix != nil && (b.text ?? "").hasPrefix(skipHintPrefix!)) {
                     PageBlockView(block: b)
@@ -54,7 +54,7 @@ struct PageBlockView: View {
         switch block.kind {
         case "lead": InlineText(block.text ?? "").padding(.top, 4)
         case "hint": Hint(block.text ?? "")
-        case "subheading": Text(InlineMarkup.plainText(block.text ?? "")).font(displayFont(21)).padding(.top, 8)
+        case "subheading": Text(InlineMarkup.plainText(block.text ?? "")).font(displayFont(21)).padding(.top, 8).accessibilityAddTraits(.isHeader)
         case "list": bullets(block.items ?? [])
         case "details":
             Details(summary: block.summary ?? TodayText.why) {
@@ -70,7 +70,7 @@ struct PageBlockView: View {
         VStack(alignment: .leading, spacing: 8) {
             ForEach(Array(items.enumerated()), id: \.offset) { _, it in
                 HStack(alignment: .top, spacing: 8) {
-                    Text("•").foregroundColor(muted ? Theme.mute : Theme.ink)
+                    Text("•").foregroundColor(muted ? Theme.mute : Theme.ink).accessibilityHidden(true)
                     VStack(alignment: .leading, spacing: 6) {
                         InlineText(it.html, size: muted ? 15 : 16, color: muted ? Theme.mute : Theme.ink)
                         if !it.videos.isEmpty {
@@ -124,7 +124,7 @@ struct WhyView: View {
                     .overlay(RoundedRectangle(cornerRadius: Radius.card, style: .continuous).strokeBorder(Color.etv.separator, lineWidth: 1))
                     .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
                     Card {
-                        Text(ScreenText.excuseTitle).font(displayFont(26))
+                        Text(ScreenText.excuseTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
                         InlineText(ScreenText.excuseLead)
                         VStack(spacing: 0) {
                             ForEach(Array(Content.excuses.enumerated()), id: \.offset) { i, e in
@@ -134,13 +134,14 @@ struct WhyView: View {
                                     InlineText(e.quote, size: 16, weight: .semibold).frame(maxWidth: Metrics.isPhone ? CGFloat.infinity : 260, alignment: .leading)
                                     InlineText(e.reply)
                                 }
+                                .accessibilityElement(children: .combine)
                                 .padding(.vertical, 8)
                             }
                         }
                     }
                     ForEach(Array(Content.extraCards.prefix(1).enumerated()), id: \.offset) { _, c in PageCardView(card: c) }
                     Card {
-                        Text(ScreenText.bottomLineTitle).font(displayFont(26))
+                        Text(ScreenText.bottomLineTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
                         ForEach(Content.chapters, id: \.number) { ch in
                             Details(summary: "\(ch.number). \(ch.title)") {
                                 VStack(alignment: .leading, spacing: 6) {
@@ -328,7 +329,7 @@ struct GuideView: View {
 
     private var followAlongCard: some View {
         Card {
-            Text(ScreenText.followAlongTitle).font(displayFont(26))
+            Text(ScreenText.followAlongTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
             VStack(spacing: 0) {
                 ForEach(Array(Content.followAlongVideos.enumerated()), id: \.offset) { i, v in
                     if i > 0 { Divider() }
@@ -340,6 +341,7 @@ struct GuideView: View {
                         Spacer()
                         if let u = URL(string: v.url) {
                             Link("Open", destination: u).font(Fonts.body(15, .semibold))
+                                .accessibilityLabel("Open \(v.label)")
                         }
                     }
                     .padding(.vertical, 8)

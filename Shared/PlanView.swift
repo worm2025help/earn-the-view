@@ -91,7 +91,7 @@ struct PlanView: View {
 
     private func tableCard(_ s: PlanEngine.PlanScreen) -> some View {
         Card {
-            Text(ScreenText.tableTitle).font(displayFont(26))
+            Text(ScreenText.tableTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
             ScrollView(.horizontal) {
                 Grid(alignment: .leading, horizontalSpacing: 18, verticalSpacing: 0) {
                     GridRow {
@@ -119,7 +119,7 @@ struct PlanView: View {
 
     private func blockCard(_ b: PlanEngine.BlockCard) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(b.title.withoutDots).font(displayFont(21))
+            Text(b.title.withoutDots).font(displayFont(21)).accessibilityAddTraits(.isHeader)
             Text(b.subtitle.withoutDots).font(Fonts.body(14)).foregroundColor(Theme.mute)
             ForEach(Array(b.lifts.enumerated()), id: \.offset) { _, l in
                 VStack(alignment: .leading, spacing: 4) {
@@ -144,7 +144,7 @@ struct PlanView: View {
         let lead = c.blocks.filter { $0.kind == "lead" }
         let rest = c.blocks.filter { $0.kind != "lead" && $0.kind != "hint" }       // the stored hint is replaced by the live status
         return Card {
-            Text(c.title).font(displayFont(26))
+            Text(c.title).font(displayFont(26)).accessibilityAddTraits(.isHeader)
             ForEach(Array(lead.enumerated()), id: \.offset) { _, b in PageBlockView(block: b) }
             if Metrics.isPhone { hingeStages(screen) } else { hingeTable(screen) }
             Hint(screen.hinge.text)
@@ -192,6 +192,7 @@ struct PlanView: View {
                 .padding(.vertical, 7).padding(.horizontal, 4)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .background(i == screen.currentHingeRow ? Theme.todayRow : Color.clear)
+                .accessibilityElement(children: .combine)
             }
         }
     }

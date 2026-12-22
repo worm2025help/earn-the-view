@@ -35,5 +35,6 @@ struct TickControl: View {
         .accessibilityIdentifier(identifier ?? "tick-" + label)
         .accessibilityLabel(label)
         .accessibilityValue(isOn ? "done" : "not done")
+        .accessibilityHint(isOn ? "Double tap to mark not done" : "Double tap to mark done")
     }
 }

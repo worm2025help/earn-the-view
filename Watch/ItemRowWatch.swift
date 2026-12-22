@@ -25,8 +25,9 @@ struct ItemRowWatch: View {
             }
         }
         .listRowBackground(WatchRowBackground(highlighted: item.isDone).opacity(dim ? 0 : 1))
-        .accessibilityLabel(item.name)
+        .accessibilityLabel(title + ", " + item.dose)
         .accessibilityValue(item.isDone ? "done" : "not done")
+        .accessibilityHint(item.isDone ? "Double tap to mark not done" : "Double tap to mark done")
         if let spec = item.timer {
             Button { model.startTimer(spec) } label: {
                 Label(timerTitle(spec), systemImage: "timer").font(Fonts.body(15, .semibold))

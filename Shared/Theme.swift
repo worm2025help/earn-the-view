@@ -204,6 +204,9 @@ struct Band<Trailing: View>: View {
                     .frame(maxWidth: 560, alignment: .leading)
                     .contentShape(Rectangle())
                     .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
+                    .accessibilityAddTraits(.isButton)
+                    .accessibilityValue(lineOpen ? "expanded" : "collapsed")
+                    .accessibilityHint("Shows the whole sentence")
             }
         }
         .padding(.horizontal, Space.margin).padding(.top, Space.s).padding(.bottom, 40)
@@ -221,6 +224,17 @@ struct Band<Trailing: View>: View {
 }
 extension Band where Trailing == EmptyView {
     init(header: ScreenHeader) { self.init(header: header, trailing: { EmptyView() }) }
+}
+
+extension View {
+    /// The system's rounded field border is nearly invisible on the cards (worst in dark): draw the 3:1 control outline.
+    func fieldOutline() -> some View {
+        #if os(iOS)
+        return overlay(RoundedRectangle(cornerRadius: 6, style: .continuous).strokeBorder(Color.etv.tickRing, lineWidth: 1).allowsHitTesting(false))
+        #else
+        return self
+        #endif
+    }
 }
 
 /// Previous week, This week, next week in a short band: each at least 44 pt (the old pill had 24 pt arrows).

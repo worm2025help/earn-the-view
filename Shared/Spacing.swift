@@ -1,4 +1,5 @@
 import SwiftUI
+import EarnTheViewCore
 #if os(iOS)
 import UIKit
 #endif
@@ -68,4 +69,61 @@ enum Haptics {
         UIImpactFeedbackGenerator(style: .rigid).impactOccurred()
         #endif
     }
+
+    /// Pain light = red selected, and any other "careful" moment.
+    static func warning() {
+        #if os(iOS)
+        guard enabled else { return }
+        UINotificationFeedbackGenerator().notificationOccurred(.warning)
+        #endif
+    }
+    /// An error or a refused action.
+    static func error() {
+        #if os(iOS)
+        guard enabled else { return }
+        UINotificationFeedbackGenerator().notificationOccurred(.error)
+        #endif
+    }
+
+    /// A timer cue (04, section 6.2): one pattern per meaning.
+    static func play(_ cue: HapticCue) {
+        #if os(iOS)
+        guard enabled else { return }
+        switch cue {
+        case .start: UIImpactFeedbackGenerator(style: .rigid).impactOccurred()         // timer start
+        case .click: UISelectionFeedbackGenerator().selectionChanged()                 // 3-2-1
+        case .hardPhase: UINotificationFeedbackGenerator().notificationOccurred(.warning)
+        case .stop:                                                                    // easy / walk / rest begins: soft x2
+            UIImpactFeedbackGenerator(style: .soft).impactOccurred()
+            after(0.08) { UIImpactFeedbackGenerator(style: .soft).impactOccurred() }
+        case .restDone: UINotificationFeedbackGenerator().notificationOccurred(.success)
+        case .notification, .dayComplete: finished()                                   // whole timer / day done
+        }
+        #endif
+    }
+
+    /// The cues for a batch of timer events.
+    static func play(_ events: [TimerEvent], spec: TimerSpec?) {
+        #if os(iOS)
+        let cues = spec.map { HapticCue.cues(for: events, spec: $0) } ?? events.compactMap(HapticCue.init(event:))
+        for cue in cues { play(cue) }
+        #endif
+    }
+
+    /// The last item of the day was ticked.
+    static func dayComplete() { play(.dayComplete) }
+
+    #if os(iOS)
+    /// Success, then a light tap 180 ms later.
+    private static func finished() {
+        UINotificationFeedbackGenerator().notificationOccurred(.success)
+        after(0.18) { UIImpactFeedbackGenerator(style: .light).impactOccurred() }
+    }
+    private static func after(_ seconds: Double, _ work: @escaping @MainActor () -> Void) {
+        Task { @MainActor in
+            try? await Task.sleep(nanoseconds: UInt64(seconds * 1_000_000_000))
+            if enabled { work() }
+        }
+    }
+    #endif
 }

@@ -55,6 +55,7 @@ struct ItemRow: View {
                     nameLine
                     RichText(item.dose, style: .dose, color: Color.etv.accent)
                 }
+                .accessibilityHidden(item.link == nil)      // the tick's label already says "A1, name, dose, not done"
                 TickControl(isOn: on, label: spokenName, identifier: "tick-" + key) { toggle(on: on) }
                     .padding(.trailing, -(Tap.tick - Tap.tickDrawn) / 2)
             }
@@ -118,7 +119,6 @@ struct ItemRow: View {
         if let title = engine.timerButtonTitle(for: item) {
             let phases = item.phases != nil
             Button {
-                Haptics.timerStart()
                 model.startTimer(engine.timerSpec(for: item, in: session, day: day))
             } label: {
                 Label(title, systemImage: "timer")
@@ -247,7 +247,14 @@ struct LiftControls: View {
             .accessibilityIdentifier("weight-" + liftKey)
             .accessibilityLabel("Weight")
             .accessibilityValue(current.map { "\(plainNumber($0)) \(spoken)" } ?? "not set")
-            .accessibilityHint("Tap to type an exact weight")
+            .accessibilityHint("Swipe up or down to change by \(plainNumber(step)) \(unit). Double tap to type an exact weight")
+            .accessibilityAdjustableAction { direction in
+                switch direction {
+                case .increment: Haptics.step(); set((current ?? 0) + step)
+                case .decrement: Haptics.step(); set(max(0, (current ?? step) - step))
+                @unknown default: break
+                }
+            }
             stepButton("plus", "Heavier by \(plainNumber(step)) \(unit)", id: "weight-plus-" + liftKey) {
                 set((current ?? 0) + step)
             }
@@ -280,6 +287,7 @@ struct LiftControls: View {
             HStack(spacing: Space.s) {
                 Image(systemName: hint.feltEasyOn ? "checkmark.square.fill" : "square").font(.system(size: 22))
                     .foregroundColor(hint.feltEasyOn ? Color.etv.achievement : Color.etv.tickRing)
+                    .accessibilityHidden(true)
                 Text(hint.chipLabel).etv(.subhead).foregroundColor(Color.etv.textPrimary)
             }
             .frame(minHeight: Tap.minimum, alignment: .leading)

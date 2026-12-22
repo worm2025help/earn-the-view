@@ -60,7 +60,6 @@ struct SessionSection: View {
             }
             if session.hasRestTimer && !replaced {
                 Button {
-                    Haptics.timerStart()
                     model.startTimer(TimerSpec.rest(day: day))
                 } label: {
                     Label("Rest 1:30", systemImage: "timer").etv(.subhead).foregroundColor(Color.etv.accent)
@@ -81,6 +80,8 @@ struct SessionSection: View {
         .overlay(alignment: .leading) { Rectangle().fill(kind.color).frame(width: 3).accessibilityHidden(true) }
         .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
         .overlay(RoundedRectangle(cornerRadius: Radius.card, style: .continuous).strokeBorder(Color.etv.separator, lineWidth: 1))
+        .accessibilityElement(children: .contain)
+        .accessibilityLabel(counts.total > 0 && swap == nil ? "\(session.title), \(counts.done) of \(counts.total) done" : session.title)
     }
 
     private func header(kind: SessionKind, done: Int, total: Int, swapActive: Bool) -> some View {
@@ -215,6 +216,9 @@ struct TodayHeader: View {
                 .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
                 .frame(maxWidth: 560, alignment: .leading)
                 .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
+                .accessibilityAddTraits(.isButton)
+                .accessibilityValue(lineOpen ? "expanded" : "collapsed")
+                .accessibilityHint("Shows the whole sentence")
             if screen.total > 0 {
                 HStack(alignment: .firstTextBaseline, spacing: Space.s) {
                     Text("\(screen.done)").etv(.numeralL).foregroundColor(.white)
@@ -231,6 +235,7 @@ struct TodayHeader: View {
             RidgeProgress(fraction: screen.fraction).frame(height: 56).accessibilityHidden(true)
         }
         .background(Color.etv.spruce.ignoresSafeArea(edges: .top))
+        .accessibilityElement(children: .contain)
     }
 }
 
@@ -253,6 +258,7 @@ struct DayStepper: View {
             .accessibilityIdentifier("day-today")
             arrow("chevron.right", "Next day", id: "day-next", next)
         }
+        .accessibilitySortPriority(-1)      // after the title and the count: the day buttons are not what you came to hear first
     }
 
     private func arrow(_ symbol: String, _ label: String, id: String, _ action: @escaping () -> Void) -> some View {

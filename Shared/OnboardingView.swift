@@ -81,14 +81,14 @@ struct OnboardingView: View {
 
     private func startStep(_ c: Config) -> some View {
         Group {
-            Text("When do you start?").font(displayFont(34))
+            Text("When do you start?").font(displayFont(34)).accessibilityAddTraits(.isHeader)
             Text("The plan runs on weeks, and Week 1 begins on a Monday. Pick the day you really will start, not the day you feel like it.")
                 .font(Fonts.body(17)).foregroundColor(Theme.mute)
             HStack {
                 Chip(title: ScreenText.startToday, id: "onboarding-start-today") { model.act(.startToday) }
                 Chip(title: ScreenText.setupNextMonday, id: "onboarding-next-monday") { model.act(.startNextMonday) }
             }
-            DatePicker("", selection: Binding<Date>(
+            DatePicker("Start date", selection: Binding<Date>(
                 get: { c.start.date() },
                 set: { model.act(.setStart(Day(date: $0))) }
             ), displayedComponents: .date)
@@ -99,7 +99,7 @@ struct OnboardingView: View {
 
     private func unitsStep(_ c: Config) -> some View {
         Group {
-            Text("Pounds or kilos?").font(displayFont(34))
+            Text("Pounds or kilos?").font(displayFont(34)).accessibilityAddTraits(.isHeader)
             Text("Every weight in the app uses this. Change it later in Setup.").font(Fonts.body(17)).foregroundColor(Theme.mute)
             HStack {
                 Chip(title: ScreenText.unitLabels[0], on: !c.isKg, id: "onboarding-unit-lb") { model.act(.setSetting(key: "unit", value: "lb")) }
@@ -110,7 +110,7 @@ struct OnboardingView: View {
 
     private func hikeStep(_ c: Config) -> some View {
         Group {
-            Text("Which day is your hike?").font(displayFont(34))
+            Text("Which day is your hike?").font(displayFont(34)).accessibilityAddTraits(.isHeader)
             HStack {
                 Chip(title: TodayText.saturday, on: c.hike != "sun", id: "onboarding-hike-sat") { model.act(.setSetting(key: "hike", value: "sat")) }
                 Chip(title: TodayText.sunday, on: c.hike == "sun", id: "onboarding-hike-sun") { model.act(.setSetting(key: "hike", value: "sun")) }
@@ -121,7 +121,7 @@ struct OnboardingView: View {
 
     private func prepStep() -> some View {
         Group {
-            Text(TodayText.preStartTitle).font(displayFont(34))
+            Text(TodayText.preStartTitle).font(displayFont(34)).accessibilityAddTraits(.isHeader)
             Text("Tick what you have already done. The rest is your list for this week.").font(Fonts.body(17)).foregroundColor(Theme.mute)
             ForEach(Array(Content.prepItems.enumerated()), id: \.offset) { i, p in
                 HStack(alignment: .top, spacing: 12) {
