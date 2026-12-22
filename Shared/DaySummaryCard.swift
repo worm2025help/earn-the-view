@@ -76,7 +76,7 @@ struct DaySummaryCard: View {
             if !l.weightText.isEmpty { Text(l.weightText).etv(.numeralM).foregroundColor(Color.etv.textPrimary) }
             if let p = l.progression {
                 HStack(spacing: Space.xxs) {
-                    Image(systemName: "arrow.up")
+                    Image(systemName: "arrow.up").accessibilityHidden(true)
                     Text(p)
                 }
                 .etv(.caption).foregroundColor(Color.etv.achievement)

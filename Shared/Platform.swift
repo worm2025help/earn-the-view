@@ -13,13 +13,14 @@ import AudioToolbox
 enum Platform {
 
     @MainActor
-    static func play(_ events: [TimerEvent]) {
+    static func play(_ events: [TimerEvent], spec: TimerSpec? = nil) {
+        Haptics.play(events, spec: spec)
         for e in events {
             if case .beep(let frequency, _, let count) = e { beep(frequency: frequency, count: count) }
         }
     }
 
-    /// The web app beeps at different pitches; we map them to system sounds (Mac) or system sounds plus haptics (iPhone).
+    /// The web app beeps at different pitches; we map them to system sounds (the iPhone's haptics come from `Haptics.play`).
     @MainActor
     static func beep(frequency: Double, count: Int) {
         let name: String
@@ -49,27 +50,10 @@ enum Platform {
             for i in 0..<max(1, count) {
                 if i > 0 { try? await Task.sleep(nanoseconds: 280_000_000) }
                 AudioServicesPlaySystemSound(soundID)
-                haptic(frequency: frequency)
             }
         }
         #endif
     }
-
-    #if os(iOS)
-    /// All done = success buzz; hard / run starts = warning buzz; everything else = a light tap.
-    @MainActor
-    private static func haptic(frequency: Double) {
-        guard Haptics.enabled else { return }
-        switch frequency {
-        case 1100...:
-            UINotificationFeedbackGenerator().notificationOccurred(.success)
-        case 900..<1100:
-            UINotificationFeedbackGenerator().notificationOccurred(.warning)
-        default:
-            UIImpactFeedbackGenerator(style: .light).impactOccurred()
-        }
-    }
-    #endif
 
     /// A light tap when something is ticked (iPhone).
     @MainActor
@@ -80,12 +64,16 @@ enum Platform {
         #endif
     }
 
-    /// A VoiceOver announcement (iPhone; nothing when VoiceOver is off, nothing on the Mac).
+    /// A VoiceOver announcement (iPhone and Mac; nothing when VoiceOver is off).
     @MainActor
     static func announce(_ text: String) {
         #if os(iOS)
         guard UIAccessibility.isVoiceOverRunning else { return }
         UIAccessibility.post(notification: .announcement, argument: text)
+        #elseif os(macOS)
+        guard NSWorkspace.shared.isVoiceOverEnabled else { return }
+        NSAccessibility.post(element: NSApp as Any, notification: .announcementRequested,
+                             userInfo: [.announcement: text, .priority: NSAccessibilityPriorityLevel.high.rawValue])
         #endif
     }
 

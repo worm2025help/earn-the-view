@@ -35,7 +35,7 @@ struct TodayView: View {
 
                     if screen.showSundayCheckIn {
                         Card {
-                            Text(TodayText.sundayTitle).font(displayFont(28))
+                            Text(TodayText.sundayTitle).font(displayFont(28)).accessibilityAddTraits(.isHeader)
                             Text(TodayText.sundaySub(done: screen.sundayCheckInDone).withoutDots).font(Fonts.body(15)).foregroundColor(Theme.mute)
                             InlineText(TodayText.sundayLead)
                             ActionButton(title: TodayText.sundayButton, primary: true, id: "sunday-open") { model.section = .checkin }
@@ -74,7 +74,7 @@ struct TodayView: View {
         }
         if screen.notices.cycleComplete {
             Card(hot: true) {
-                Text(TodayText.cycleCompleteTitle).font(displayFont(28))
+                Text(TodayText.cycleCompleteTitle).font(displayFont(28)).accessibilityAddTraits(.isHeader)
                 InlineText(screen.cycleCompleteText)
             }
         }
@@ -82,7 +82,7 @@ struct TodayView: View {
 
     private func shinPrompt(_ yesterday: Day) -> some View {
         Card(hot: true) {
-            Text(TodayText.shinTitle).font(displayFont(28))
+            Text(TodayText.shinTitle).font(displayFont(28)).accessibilityAddTraits(.isHeader)
             InlineText(TodayText.shinLead)
             ButtonRow {
                 ForEach(Content.shinLights, id: \.key) { l in
@@ -178,7 +178,7 @@ struct PreStartCard: View {
     var body: some View {
         let engine = model.engine
         Card {
-            Text(TodayText.preStartTitle).font(displayFont(26))
+            Text(TodayText.preStartTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
             Text(TodayText.prepSub(done: engine.prepDoneCount, total: Content.prepItems.count))
                 .font(Fonts.body(15)).foregroundColor(Theme.mute)
             VStack(spacing: 0) {
@@ -224,6 +224,7 @@ struct NoteCard: View {
                 .background(Theme.bg)
                 .overlay(RoundedRectangle(cornerRadius: 8).stroke(Theme.line, lineWidth: 1))
                 .onChange(of: text) { _ in schedule() }
+                .accessibilityLabel(label)
                 .accessibilityIdentifier("note-text")
         }
         .onAppear { text = model.data.dayDoc(day).note ?? "" }

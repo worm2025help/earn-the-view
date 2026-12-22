@@ -122,7 +122,7 @@ struct WeekDayRow: View {
 
     private func sessionTag(_ kind: SessionKind, _ name: String) -> some View {
         HStack(spacing: Space.xs) {
-            Image(systemName: kind.symbol).font(.system(size: 13, weight: .semibold)).foregroundColor(kind.color)
+            Image(systemName: kind.symbol).font(.system(size: 13, weight: .semibold)).foregroundColor(kind.color).accessibilityHidden(true)
             Text(name).etv(.subhead).foregroundColor(Color.etv.textPrimary)
         }
     }

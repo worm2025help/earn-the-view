@@ -34,9 +34,12 @@ struct NowPanel: View {
             if let lab = item.label, !lab.isEmpty { Text(lab).etv(.title2).foregroundColor(Color.etv.accent) }
             Text(item.name).etv(.title2).foregroundColor(Color.etv.textPrimary).fixedSize(horizontal: false, vertical: true)
         }
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isHeader)
         RichText(item.dose, style: .dose, color: Color.etv.accent)
         if let g = gifs.first {
             GIFView(id: g)
+                .accessibilityLabel("Demonstration: \(PlanEngine.demoName(g)), \(GIFLibrary.caption(g).components(separatedBy: ", ").last ?? "photo")")
                 .frame(maxWidth: 360)
                 .aspectRatio(GIFLibrary.aspect(g), contentMode: .fit)
                 .background(Color.etv.gifMat)
@@ -72,6 +75,7 @@ private struct NowTimer: View {
                 Text(d.phase).etv(.subhead).foregroundColor(Color.etv.textSecondary)
                 Text(d.time).font(Fonts.digits(44)).foregroundColor(Color.etv.textPrimary)
                     .accessibilityLabel("\(d.phase), \(d.time) left")
+                    .accessibilityAddTraits(.updatesFrequently)
                 Text(d.next).etv(.caption).foregroundColor(Color.etv.textSecondary)
             }
             .accessibilityIdentifier("now-timer")

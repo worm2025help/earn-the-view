@@ -12,6 +12,7 @@ struct BigSessionView: View {
             if let n = model.nextItem {
                 if let lab = n.item.label, !lab.isEmpty { Text(lab).font(Fonts.display(48, .bold)).foregroundColor(Color.etv.accent) }
                 Text(InlineMarkup.plainText(n.item.name)).font(Fonts.display(72, .bold)).foregroundColor(Color.etv.textPrimary).minimumScaleFactor(0.5)
+                    .accessibilityAddTraits(.isHeader)
                 Text(InlineMarkup.plainText(n.item.dose)).font(Fonts.display(84, .semibold)).foregroundColor(Color.etv.accent).minimumScaleFactor(0.5)
                 if let lift = n.item.lift {
                     let hint = model.engine.liftHint(lift, on: model.viewing)
@@ -58,6 +59,8 @@ private struct BigTimer: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text(d.phase).etv(.title3).foregroundColor(Color.etv.textSecondary)
                 Text(d.time).font(Fonts.digits(120)).foregroundColor(Color.etv.textPrimary)
+                    .accessibilityLabel("\(d.phase), \(d.time) left")
+                    .accessibilityAddTraits(.updatesFrequently)
             }
         }
     }
