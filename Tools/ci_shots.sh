@@ -28,9 +28,10 @@ if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
     xcrun simctl ui "$P" appearance "$look" >/dev/null 2>&1
     xcrun simctl terminate "$P" $BID >/dev/null 2>&1
     xcrun simctl launch "$P" $BID "${ARGS[@]}" "$@" >> "$LOG" 2>&1
-    sleep 4
+    sleep 10   # Intel runners can still show a blank launch screen after several seconds
     xcrun simctl io "$P" screenshot "shots/iphone-$name.png" >> "$LOG" 2>&1 && say "shot iphone-$name"
   }
+  xcrun simctl launch "$P" $BID "${ARGS[@]}" >> "$LOG" 2>&1; sleep 30   # warm-up: the first launch is by far the slowest
   ios_shot today-light light -ETVTab today
   ios_shot today-dark dark -ETVTab today
   ios_shot done-light light -ETVTab today -ETVDayDone YES
@@ -125,6 +126,24 @@ if [ -d "$MAC_APP" ]; then
   mac_shot week -ETVTab week
   mac_shot timer -ETVTab today -ETVTimer YES
   pkill -x EarnTheView >/dev/null 2>&1
+  # if the app crashed, put the reason and the crashing thread in the log
+  for r in "$HOME"/Library/Logs/DiagnosticReports/EarnTheView*.ips; do
+    [ -f "$r" ] || continue
+    say "mac crash report:"
+    python3 -I - "$r" >> "$LOG" 2>&1 <<'PY'
+import json, sys
+body = json.loads(open(sys.argv[1]).read().split("\n", 1)[1])
+print(body.get("exception"), body.get("termination", {}).get("indicator"), body.get("asi"))
+images = body.get("usedImages", [])
+def show(frames):
+    for f in frames[:30]:
+        print(" ", images[f["imageIndex"]].get("name"), f.get("symbol"), f.get("symbolLocation"))
+show(body.get("lastExceptionBacktrace", []))
+print("faulting thread:")
+show(body["threads"][body.get("faultingThread", 0)]["frames"])
+PY
+    break
+  done
 else
   say "mac shots skipped"
 fi
