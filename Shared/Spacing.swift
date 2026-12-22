@@ -66,7 +66,7 @@ private struct DaySlide: ViewModifier {
 
     init(key: String) { self.key = key; _last = State(initialValue: key) }
 
-    func body(content: Content) -> some View {
+    func body(content: Self.Content) -> some View {
         content
             .offset(x: dx)
             .opacity(opacity)
@@ -88,7 +88,7 @@ private struct ExpandFade: ViewModifier {
     let open: Bool
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
-    func body(content: Content) -> some View {
+    func body(content: Self.Content) -> some View {
         if reduceMotion {
             content.modifier(FadeIn(active: open)).id(open)       // new identity when `open` flips
         } else {
@@ -101,7 +101,7 @@ private struct FadeIn: ViewModifier {
     let active: Bool
     @State private var shown = false
 
-    func body(content: Content) -> some View {
+    func body(content: Self.Content) -> some View {
         content
             .opacity(active && !shown ? 0 : 1)
             .onAppear { withAnimation(Motion.fade) { shown = true } }
