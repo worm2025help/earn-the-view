@@ -33,6 +33,8 @@ if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
   }
   ios_shot today-light light -ETVTab today
   ios_shot today-dark dark -ETVTab today
+  ios_shot done-light light -ETVTab today -ETVDayDone YES
+  ios_shot done-dark dark -ETVTab today -ETVDayDone YES
   ios_shot gym-light light -ETVTab today -ETVScrollTo gym
   ios_shot gym-dark dark -ETVTab today -ETVScrollTo gym
   ios_shot timer-light light -ETVTab today -ETVTimer YES
@@ -118,6 +120,7 @@ if [ -d "$MAC_APP" ]; then
     screencapture -x "shots/mac-$name-fullscreen.png" 2>>"$LOG" && say "shot mac-$name-fullscreen"
   }
   mac_shot today -ETVTab today
+  mac_shot done -ETVTab today -ETVDayDone YES
   mac_shot gym -ETVTab today -ETVScrollTo gym
   mac_shot week -ETVTab week
   mac_shot timer -ETVTab today -ETVTimer YES
