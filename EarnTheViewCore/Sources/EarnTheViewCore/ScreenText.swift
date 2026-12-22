@@ -85,7 +85,7 @@ public enum ScreenText {
     // Videos
     public static let demosTitle = "Every exercise, demonstrated"
     public static let demosLead = "Each button opens a short demonstration video in YouTube, outside this page. The same buttons sit under every exercise on your daily cards."
-    public static let demosCredit = "Photos: free-exercise-db (public domain). Tags on each animation say whether it is a photo or an illustration drawn for this plan."
+    public static let demosCredit = "Photos: from the free-exercise-db project's image set; copyright belongs to their original owners. Tags on each animation say whether it is a photo or an illustration drawn for this plan."
     public static let demosFollowAlong = "Your daily yoga and follow-along routines are listed below. Videos belong to their creators; this page only links to them."
     public static let followAlongTitle = "Follow-along videos, in order"
     // Setup
