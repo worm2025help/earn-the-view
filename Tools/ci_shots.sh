@@ -30,6 +30,13 @@ if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
     xcrun simctl launch "$P" $BID "${ARGS[@]}" "$@" >> "$LOG" 2>&1
     sleep 4
     xcrun simctl io "$P" screenshot "shots/iphone-$name.png" >> "$LOG" 2>&1 && say "shot iphone-$name"
+    local size; size=$(stat -f%z "shots/iphone-$name.png" 2>/dev/null || echo 0)
+    if [ "$size" -lt 100000 ]; then
+      say "iphone-$name looks blank ($size bytes); waiting 20 s more"
+      sleep 20
+      xcrun simctl io "$P" screenshot "shots/iphone-$name-late.png" >> "$LOG" 2>&1
+      say "iphone-$name-late: $(stat -f%z "shots/iphone-$name-late.png" 2>/dev/null) bytes"
+    fi
   }
   ios_shot today-light light -ETVTab today
   ios_shot today-dark dark -ETVTab today
@@ -111,6 +118,20 @@ if [ -d "$MAC_APP" ]; then
 else
   say "mac shots skipped"
 fi
+
+# ---------------------------------------------------------------- crash reports
+sleep 30   # reports are written a little after the crash
+say "arch: $(uname -m); mac binary: $(lipo -archs "$MAC_APP/Contents/MacOS/EarnTheView" 2>/dev/null)"
+n=0
+for f in "$HOME"/Library/Logs/DiagnosticReports/*.ips "$HOME"/Library/Logs/DiagnosticReports/*EarnTheView* /Library/Logs/DiagnosticReports/*EarnTheView*; do
+  [ -f "$f" ] || continue
+  b="crash-$(basename "$f" | tr ' ' '-')"
+  [ -f "shots/$b" ] && continue
+  cp "$f" "shots/$b"; n=$((n+1))
+  echo "===== $b ====="; head -n 80 "$f"
+  python3 -I Tools/crash_summary.py "$f" | tee -a "$LOG"
+done
+say "crash reports: $n"
 
 # ---------------------------------------------------------------- index
 { echo "# Screenshots for ${GITHUB_SHA:-local}"; echo; echo "Simulators: $IOS_NAME; $WATCH_NAME"; echo; for f in shots/*.png; do echo "- $(basename "$f")"; done; } > shots/index.md

@@ -38,11 +38,13 @@ jobs:
           set +e
           rm -rf "$RUNNER_TEMP/out" && mkdir -p "$RUNNER_TEMP/out"
           cp shots/*.png shots/index.md shots/log.txt "$RUNNER_TEMP/out/" 2>/dev/null
+          cp shots/crash-* "$RUNNER_TEMP/out/" 2>/dev/null
           for f in shots/build-*.log; do tail -n 400 "$f" > "$RUNNER_TEMP/out/$(basename "$f")"; done
           cd "$RUNNER_TEMP/out"
           git init -q -b ci-shots
+          OUT="ci-shots-${GITHUB_REF_NAME//\//-}"
           git config user.name "github-actions"
           git config user.email "noreply@example.com"
           git add -A
           git commit -q -m "Screenshots for ${{ github.sha }}"
-          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" ci-shots:ci-shots
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" "ci-shots:$OUT"
