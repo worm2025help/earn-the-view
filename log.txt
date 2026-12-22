@@ -1,0 +1,208 @@
+[11:56:20] iOS sim: iPhone 16 Pro / iOS 26.2
+[11:56:20] watch sim: Apple Watch Series 10 (46mm) / watchOS 26.2
+[11:56:20] build iOS
+[12:00:39] iOS built
+[12:05:55] iOS installed
+com.example.earntheview: 11241
+com.example.earntheview: 13185
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-today-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-today-light.png
+[12:08:13] shot iphone-today-light (try 1, 76409 bytes)
+com.example.earntheview: 14033
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-today-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-today-dark.png
+[12:09:35] shot iphone-today-dark (try 1, 363755 bytes)
+com.example.earntheview: 15850
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-gym-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-gym-light.png
+[12:10:22] shot iphone-gym-light (try 1, 605355 bytes)
+com.example.earntheview: 17420
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-gym-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-gym-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-gym-dark.png
+[12:11:46] shot iphone-gym-dark (try 2, 548671 bytes)
+com.example.earntheview: 19491
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-timer-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-timer-light.png
+[12:12:44] shot iphone-timer-light (try 1, 394392 bytes)
+com.example.earntheview: 20952
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-timer-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-timer-dark.png
+[12:13:23] shot iphone-timer-dark (try 1, 357157 bytes)
+com.example.earntheview: 22903
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-week-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-week-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-week-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-week-light.png
+[12:14:17] shot iphone-week-light (try 3, 452076 bytes)
+com.example.earntheview: 24690
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-plan-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-plan-light.png
+[12:14:36] shot iphone-plan-light (try 1, 403773 bytes)
+com.example.earntheview: 25465
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-checkin-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-checkin-light.png
+[12:14:53] shot iphone-checkin-light (try 1, 425049 bytes)
+com.example.earntheview: 26152
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-more-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-more-light.png
+[12:15:10] shot iphone-more-light (try 1, 168178 bytes)
+com.example.earntheview: 26879
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-week-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-week-dark.png
+[12:15:27] shot iphone-week-dark (try 1, 397188 bytes)
+com.example.earntheview: 27666
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-checkin-hist-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-checkin-hist-light.png
+[12:15:54] shot iphone-checkin-hist-light (try 1, 425173 bytes)
+com.example.earntheview: 28974
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-checkin-hist-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-checkin-hist-dark.png
+[12:16:15] shot iphone-checkin-hist-dark (try 1, 378733 bytes)
+com.example.earntheview: 29751
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-trends-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-trends-light.png
+[12:16:38] shot iphone-trends-light (try 1, 343187 bytes)
+com.example.earntheview: 30547
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-trends-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-trends-dark.png
+[12:16:57] shot iphone-trends-dark (try 1, 315416 bytes)
+com.example.earntheview: 31195
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-plan-hist-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-plan-hist-light.png
+[12:17:19] shot iphone-plan-hist-light (try 1, 405258 bytes)
+com.example.earntheview: 31971
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-plan-hist-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-plan-hist-dark.png
+[12:17:41] shot iphone-plan-hist-dark (try 1, 359341 bytes)
+com.example.earntheview: 33038
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-week-hist-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-week-hist-light.png
+[12:18:01] shot iphone-week-hist-light (try 1, 456827 bytes)
+com.example.earntheview: 33738
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-why-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-why-light.png
+[12:18:17] shot iphone-why-light (try 1, 384952 bytes)
+com.example.earntheview: 34454
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-setup-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-setup-light.png
+[12:18:33] shot iphone-setup-light (try 1, 426712 bytes)
+com.example.earntheview: 35114
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-setup-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-setup-dark.png
+[12:18:51] shot iphone-setup-dark (try 1, 388298 bytes)
+com.example.earntheview: 35823
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-onboarding-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-onboarding-light.png
+[12:19:23] shot iphone-onboarding-light (try 1, 167744 bytes)
+com.example.earntheview: 37158
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-onboarding-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-onboarding-dark.png
+[12:19:45] shot iphone-onboarding-dark (try 1, 166237 bytes)
+com.example.earntheview: 37893
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-expiry-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-expiry-light.png
+[12:20:05] shot iphone-expiry-light (try 1, 450263 bytes)
+com.example.earntheview: 38611
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-back-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-back-light.png
+[12:20:21] shot iphone-back-light (try 1, 537964 bytes)
+com.example.earntheview: 39330
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-guide-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-guide-light.png
+[12:21:55] shot iphone-guide-light (try 1, 602386 bytes)
+com.example.earntheview: 41270
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-back-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-back-dark.png
+[12:22:18] shot iphone-back-dark (try 1, 495369 bytes)
+com.example.earntheview: 41989
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-guide-dark.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-guide-dark.png
+[12:22:36] shot iphone-guide-dark (try 1, 524333 bytes)
+com.example.earntheview: 42705
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-gifsheet-light.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-gifsheet-light.png
+[12:23:14] shot iphone-gifsheet-light (try 1, 596001 bytes)
+com.example.earntheview: 43636
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-today-large.png
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/iphone-today-large.png
+[12:23:45] shot iphone-today-large (try 1, 454400 bytes)
+[12:24:20] build watch
+[12:26:30] watch built
+[12:28:40] watch installed
+com.example.earntheview.watchkitapp: 51148
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/watch-today.png
+[12:28:50] shot watch-today
+com.example.earntheview.watchkitapp: 51372
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/watch-session.png
+[12:28:57] shot watch-session
+com.example.earntheview.watchkitapp: 51415
+Detected file type 'PNG' from extension
+Wrote screenshot to: shots/watch-timer.png
+[12:29:04] shot watch-timer
+[12:29:08] Mac shots skipped (Intel runner GPU cannot render SwiftUI)
