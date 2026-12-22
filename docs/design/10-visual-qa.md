@@ -27,7 +27,7 @@ Under protanopia and deuteranopia the trail red and the green become the same ol
 |---|---|---|
 | Done / not done | Filled box with a check versus an empty outline | today, gym |
 | Session progress | "3/8", "9/9" in the ring | today, gym |
-| Hard / easy phase, rest | Glyph (`bolt.fill`, `figure.walk`, `timer`), the word "Rest" and the phase label | timer, Mac timer, watch |
+| Hard / easy phase, rest | Glyph (`bolt.fill`, `figure.walk`, `timer`) and the word "Rest" on phone and Mac; the phase name on the watch | timer, Mac timer, watch (code) |
 | Traffic lights | Glyph, the word and the range | back care, gym chip "Back: green" |
 | Red-flag card | Heavy outline and the X glyph, heading text | back care |
 | Easy weeks / now (12-week map) | Diagonal stripes; red outline plus the word "now"; tick for 80% done | plan |
@@ -35,7 +35,7 @@ Under protanopia and deuteranopia the trail red and the green become the same ol
 | Session kinds | Glyph and the session title | week |
 | Selected tab | Filled glyph and bold label | all |
 
-Weak spots, not changed: the Watch timer ring carries running/paused/hard/easy by tint only; the watch shows the countdown and the step name but does not name the phase. Under deuteranopia the dark-mode accent and success rings have almost the same luminance, so on the watch the phase is not readable from colour alone. On iPhone and Mac the glyph and "Rest" label carry it. Suggested follow-up: add the phase glyph beside the watch countdown.
+Weak spot, not changed: under deuteranopia the dark-mode accent and success rings have almost the same luminance, so no ring on any platform should be read by colour alone. The phone and Mac timers carry the meaning with the glyph and label; the watch timer names the phase in words above the countdown (`phaseTitle` in `Watch/TimerView.swift`). The watch demo shot only shows a hold timer, so a run/walk or hard/easy phase was checked in the code, not in a screenshot.
 
 ## 3. Changes
 
