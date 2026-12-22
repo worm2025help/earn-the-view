@@ -1,0 +1,412 @@
+Application, 0x107e66090, pid: 50943, label: 'Earn the View' <App element pid: 50943>
+  Window (Main), 0x107e6c040, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4569957488.4>
+    Other, 0x107e462a0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4569964944.5>
+      Other, 0x107e463c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4592858192.6>
+        Other, 0x107e464e0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4569947584.7>
+          Other, 0x107e6c160, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4570467360.8>
+            Other, 0x107e6c280, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4592834064.9>
+              Other, 0x107e6c4a0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4570030160.10>
+                Other, 0x107e6c5c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4593005472.12>
+                  Other, 0x107e6c6e0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4570031696.15>
+                    Other, 0x107e6c800, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4672370928.625>
+                      Other, 0x107e6c920, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4672380560.626>
+                        Other, 0x107e6ca40, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4594627328.27>
+                          NavigationBar, 0x107e6cb60, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Today' <AX element pid: 50943, elementOrHash.elementID: 4593017184.36>
+                            StaticText, 0x107e6cc80, {{200.3, 83.3}, {1.0, 1.3}}, label: 'Today' <AX element pid: 50943, elementOrHash.elementID: 4606786048.47>
+                              Other, 0x107e6cda0, {{200.3, 83.3}, {1.0, 1.3}} <AX element pid: 50943, elementOrHash.elementID: 4594800000.749>
+                                Other, 0x107e6cec0, {{0.0, 0.0}, {0.0, 0.0}} <AX element pid: 50943, elementOrHash.elementID: 4688121680.750>
+                          Other, 0x107e6cfe0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4594769712.37>
+                            Other, 0x107e6d100, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4671527216.48>
+                              Other, 0x107e6d220, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4592902912.53>
+                                Other, 0x107e6d340, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4594499728.751>
+                                  ScrollView, 0x107e6d460, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4573214720.59>
+                                    Other, 0x107e6d580, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4671466448.60>
+                                      Other, 0x107e6d6a0, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 50943, elementOrHash.elementID: 4595800096.64>
+                                      Other, 0x107e6e8a0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 50943, elementOrHash.elementID: 4671505232.65>
+                                    Other, 0x107e6e9c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4671466032.61>
+                                      Other, 0x107e6eae0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 50943, elementOrHash.elementID: 4671513776.66>
+                                        Image, 0x107e6ec00, {{-120.0, 731.0}, {642.0, 286.0}}, identifier: 'AdditionalDimmingOverlay' <AX element pid: 50943, elementOrHash.elementID: 4671566448.76>
+                                        Other, 0x107e6ed20, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 50943, elementOrHash.elementID: 4671561296.77>
+                                          Other, 0x107e6ee40, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 50943, elementOrHash.elementID: 4671558720.257>
+                                        Other, 0x107e6ef60, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 50943, elementOrHash.elementID: 4671561952.78>
+                                          Other, 0x107e6f080, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 50943, elementOrHash.elementID: 4570018208.258>
+                                          Other, 0x107e6f1a0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 50943, elementOrHash.elementID: 4594757840.757>
+                                    Other, 0x107e6f2c0, {{0.0, 116.0}, {402.0, 6585.0}} <AX element pid: 50943, elementOrHash.elementID: 4570503328.62>
+                                      Other, 0x107e6f3e0, {{0.0, 116.0}, {402.0, 249.7}} <AX element pid: 50943, elementOrHash.elementID: 4593323888.67>
+                                        Other, 0x107e6f500, {{0.0, 315.0}, {402.0, 50.7}} <AX element pid: 50943, elementOrHash.elementID: 4593356608.79>
+                                        StaticText, 0x107e6f620, {{16.0, 137.0}, {187.0, 18.0}}, identifier: 'band-kicker', label: 'Week 1 of 12, Block 1: Rebuild' <AX element pid: 50943, elementOrHash.elementID: 4593345168.80>
+                                        Button, 0x107e6f740, {{243.0, 124.0}, {44.0, 44.0}}, identifier: 'day-prev', label: 'Previous day' <AX element pid: 50943, elementOrHash.elementID: 4917870992.81>
+                                        Button, 0x107e6f860, {{287.0, 124.0}, {55.0, 44.0}}, identifier: 'day-today', label: 'Today' <AX element pid: 50943, elementOrHash.elementID: 4593396848.82>
+                                        Button, 0x107e6f980, {{342.0, 124.0}, {44.0, 44.0}}, identifier: 'day-next', label: 'Next day' <AX element pid: 50943, elementOrHash.elementID: 4593397744.83>
+                                        StaticText, 0x107e6faa0, {{16.0, 176.0}, {369.7, 48.0}}, identifier: 'screen-today', label: 'Wednesday, December 23' <AX element pid: 50943, elementOrHash.elementID: 4593398176.84>
+                                        Button, 0x107e6fbc0, {{16.0, 232.0}, {326.7, 20.7}}, label: 'Five lifts. Crisp reps. Leave reps in the bank.', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4593347456.85>
+                                        Other, 0x107e6fce0, {{16.0, 260.7}, {90.0, 41.0}}, identifier: 'today-count', label: '0 of 17 items done' <AX element pid: 50943, elementOrHash.elementID: 4593348752.86>
+                                          StaticText, 0x107e6fe00, {{16.0, 260.7}, {17.0, 41.0}}, label: '0' <AX element pid: 50943, elementOrHash.elementID: 4593347888.260>
+                                          StaticText, 0x107e6ff20, {{41.0, 279.7}, {65.0, 18.0}}, label: 'of 17 done' <AX element pid: 50943, elementOrHash.elementID: 4593348320.261>
+                                      StaticText, 0x107e70040, {{26.0, 381.7}, {340.0, 42.3}}, label: 'You’re looking at Wednesday, December 23, not today.' <AX element pid: 50943, elementOrHash.elementID: 4594732752.752>
+                                      Button, 0x107e70160, {{26.0, 430.0}, {110.0, 38.0}}, identifier: 'back-to-today', label: 'Back to today' <AX element pid: 50943, elementOrHash.elementID: 4687670848.753>
+                                      Other, 0x107e70280, {{10.0, 496.0}, {382.0, 2438.0}}, label: 'The 10, 0 of 9 done' <AX element pid: 50943, elementOrHash.elementID: 4918075952.68>
+                                        Image, 0x107e703a0, {{30.3, 545.7}, {19.7, 27.0}}, identifier: 'figure.cooldown', label: 'figure.cooldown' <AX element pid: 50943, elementOrHash.elementID: 4593290432.87>
+                                        StaticText, 0x107e704c0, {{66.0, 531.0}, {68.7, 36.0}}, label: 'The 10' <AX element pid: 50943, elementOrHash.elementID: 4593290864.88>
+                                        StaticText, 0x107e705e0, {{66.0, 569.0}, {61.3, 18.0}}, label: '10–15 min' <AX element pid: 50943, elementOrHash.elementID: 4593271696.89>
+                                        Other, 0x107e70700, {{325.0, 509.0}, {54.0, 54.0}}, label: '0 of 9 done' <AX element pid: 50943, elementOrHash.elementID: 4593251280.90>
+                                          StaticText, 0x107e70820, {{342.5, 527.0}, {19.0, 18.0}}, label: '0/9' <AX element pid: 50943, elementOrHash.elementID: 4593257248.262>
+                                        Button, 0x107e70940, {{329.3, 562.0}, {45.7, 44.0}}, identifier: 'tickall-ten', label: 'Tick all' <AX element pid: 50943, elementOrHash.elementID: 4593252384.91>
+                                        Button, 0x107e673e0, {{26.0, 618.0}, {120.7, 18.0}}, identifier: 'why-session-ten', label: 'Why this session', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4593622208.92>
+                                          Image, 0x107e67500, {{28.0, 622.0}, {6.0, 10.0}}, identifier: 'chevron.right', label: 'Forward' <AX element pid: 50943, elementOrHash.elementID: 4593232656.263>
+                                          StaticText, 0x107e67620, {{38.7, 618.0}, {108.0, 18.0}}, label: 'Why this session' <AX element pid: 50943, elementOrHash.elementID: 4593233088.264>
+                                        StaticText, 0x107e67740, {{26.0, 662.0}, {141.7, 24.0}}, label: '90/90 breathing' <AX element pid: 50943, elementOrHash.elementID: 4917955920.93>
+                                        StaticText, 0x107e67860, {{26.0, 690.0}, {117.3, 26.7}}, label: '5 slow breaths' <AX element pid: 50943, elementOrHash.elementID: 4917956352.94>
+                                        Button, 0x107e67980, {{326.0, 662.0}, {56.0, 56.0}}, identifier: 'tick-ten:br', label: '90/90 breathing, 5 slow breaths', value: not done <AX element pid: 50943, elementOrHash.elementID: 4917959312.95>
+                                          Image, 0x107e67aa0, {{326.0, 662.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4917958880.265>
+                                        Button, 0x107e67bc0, {{25.5, 725.5}, {97.0, 73.0}}, label: 'Enlarge demonstration: 90/90 breathing', value: illustration <AX element pid: 50943, elementOrHash.elementID: 4917944640.96>
+                                          Image, 0x107e67ce0, {{26.0, 726.0}, {96.0, 72.0}} <AX element pid: 50943, elementOrHash.elementID: 4593227024.266>
+                                          StaticText, 0x107c70b70, {{37.0, 775.4}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 50943, elementOrHash.elementID: 4917943536.267>
+                                        StaticText, 0x107c28360, {{134.0, 726.0}, {227.0, 41.7}}, label: 'On your back, feet on a wall. Ribs down, long exhale.' <AX element pid: 50943, elementOrHash.elementID: 4917961648.97>
+                                        Button, 0x107c713b0, {{26.0, 806.0}, {147.3, 44.0}}, identifier: 'more-ten:br', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4917898384.98>
+                                          Image, 0x107c70f90, {{28.0, 825.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4917962080.268>
+                                          StaticText, 0x107c717d0, {{26.0, 806.0}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4917897952.269>
+                                        StaticText, 0x107dc2d60, {{26.0, 879.0}, {92.7, 24.0}}, label: 'Cat–camel' <AX element pid: 50943, elementOrHash.elementID: 4917899952.99>
+                                        StaticText, 0x107dc2720, {{26.0, 907.0}, {125.7, 26.7}}, label: '6–8 slow cycles' <AX element pid: 50943, elementOrHash.elementID: 4917900384.100>
+                                        Button, 0x107dc2300, {{326.0, 879.0}, {56.0, 56.0}}, identifier: 'tick-ten:cc', label: 'Cat–camel, 6–8 slow cycles', value: not done <AX element pid: 50943, elementOrHash.elementID: 4917872896.101>
+                                          Image, 0x107dc1ee0, {{326.0, 879.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4917872464.270>
+                                        Button, 0x107dc1ac0, {{25.5, 942.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Cat–camel', value: photo <AX element pid: 50943, elementOrHash.elementID: 4917973232.102>
+                                          Image, 0x107dc3180, {{26.0, 943.0}, {96.0, 63.7}} <AX element pid: 50943, elementOrHash.elementID: 4570272624.271>
+                                          StaticText, 0x107dc32a0, {{37.0, 984.0}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4917971456.272>
+                                        StaticText, 0x107dc33c0, {{134.0, 943.0}, {208.7, 19.3}}, label: 'Gentle. No forcing at the ends.' <AX element pid: 50943, elementOrHash.elementID: 4917974128.103>
+                                        Button, 0x107c718f0, {{26.0, 1014.7}, {147.3, 44.0}}, identifier: 'more-ten:cc', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4917976096.104>
+                                          Image, 0x107dc34e0, {{28.0, 1034.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4917974560.273>
+                                          StaticText, 0x107dc3600, {{26.0, 1014.7}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4917975664.274>
+                                        StaticText, 0x107dc3720, {{26.0, 1087.6}, {280.0, 50.0}}, label: 'Half-kneeling hip-flexor stretch with a reach' <AX element pid: 50943, elementOrHash.elementID: 4917977664.105>
+                                        StaticText, 0x107dc3840, {{26.0, 1141.6}, {162.3, 26.7}}, label: '2 × 30–45 s per side' <AX element pid: 50943, elementOrHash.elementID: 4917978096.106>
+                                        Button, 0x107dc3960, {{326.0, 1087.7}, {56.0, 56.0}}, identifier: 'tick-ten:hf', label: 'Half-kneeling hip-flexor stretch with a reach, 2 × 30–45 s per side', value: not done <AX element pid: 50943, elementOrHash.elementID: 4917980304.107>
+                                          Image, 0x107dc3a80, {{326.0, 1087.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4917979872.275>
+                                        Button, 0x107dc3ba0, {{25.5, 1175.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Hip-flexor stretch', value: photo <AX element pid: 50943, elementOrHash.elementID: 4917984080.108>
+                                          Image, 0x107dc3cc0, {{26.0, 1176.3}, {96.0, 63.7}} <AX element pid: 50943, elementOrHash.elementID: 4570310912.276>
+                                          StaticText, 0x107dc3de0, {{37.0, 1217.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4917982304.277>
+                                        StaticText, 0x107dc3f00, {{134.0, 1176.3}, {241.0, 63.7}}, label: 'Tuck your pelvis before you shift forward. Reach the same-side arm overhead.' <AX element pid: 50943, elementOrHash.elementID: 4917984976.109>
+                                        Button, 0x107dc4020, {{26.0, 1248.0}, {84.7, 44.0}}, identifier: 'timer-ten:hf', label: 'Start a 45 second timer' <AX element pid: 50943, elementOrHash.elementID: 4917986944.110>
+                                          Image, 0x107dc4140, {{43.3, 1263.3}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer' <AX element pid: 50943, elementOrHash.elementID: 4917985408.278>
+                                          StaticText, 0x107dc4260, {{26.0, 1248.0}, {84.7, 44.0}}, label: '45 s' <AX element pid: 50943, elementOrHash.elementID: 4917986512.279>
+                                        Button, 0x107dc4380, {{26.0, 1300.0}, {147.3, 44.0}}, identifier: 'more-ten:hf', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4917990048.111>
+                                          Image, 0x107dc44a0, {{28.0, 1319.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4917988512.280>
+                                          StaticText, 0x107dc45c0, {{26.0, 1300.0}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4917989616.281>
+                                        StaticText, 0x107dc46e0, {{26.0, 1373.0}, {107.0, 24.0}}, label: 'Glute bridge' <AX element pid: 50943, elementOrHash.elementID: 4917991616.112>
+                                        StaticText, 0x107dc4800, {{26.0, 1401.0}, {235.7, 26.7}}, label: '2 × 10, 2 s squeeze at the top' <AX element pid: 50943, elementOrHash.elementID: 4917992048.113>
+                                        Button, 0x107dc4a70, {{326.0, 1373.0}, {56.0, 56.0}}, identifier: 'tick-ten:gb', label: 'Glute bridge, 2 × 10, 2 s squeeze at the top', value: not done <AX element pid: 50943, elementOrHash.elementID: 4917994256.114>
+                                          Image, 0x107dc4b90, {{326.0, 1373.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4917993824.282>
+                                        Button, 0x107dc4cb0, {{25.5, 1436.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Glute bridge', value: photo <AX element pid: 50943, elementOrHash.elementID: 4917998032.115>
+                                          Image, 0x107dc84a0, {{26.0, 1437.0}, {96.0, 63.7}} <AX element pid: 50943, elementOrHash.elementID: 4594518480.283>
+                                          StaticText, 0x107dc85c0, {{37.0, 1477.9}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4917996256.284>
+                                        StaticText, 0x107dc86e0, {{134.0, 1437.0}, {221.7, 41.7}}, label: 'Finish with your glutes, not your low back.' <AX element pid: 50943, elementOrHash.elementID: 4917998928.116>
+                                        Button, 0x107dc8800, {{26.0, 1508.7}, {147.3, 44.0}}, identifier: 'more-ten:gb', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918001248.117>
+                                          Image, 0x107dc8920, {{28.0, 1528.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4917999360.285>
+                                          StaticText, 0x107dc8a40, {{26.0, 1508.7}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4918000816.286>
+                                        StaticText, 0x107dc8b60, {{26.0, 1581.6}, {120.0, 24.0}}, label: 'McGill curl-up' <AX element pid: 50943, elementOrHash.elementID: 4918002816.118>
+                                        StaticText, 0x107dc8c80, {{26.0, 1609.6}, {150.7, 26.7}}, label: '5, 3, 1 × 10 s holds' <AX element pid: 50943, elementOrHash.elementID: 4918003248.119>
+                                        Button, 0x107dc8da0, {{326.0, 1581.7}, {56.0, 56.0}}, identifier: 'tick-ten:cu', label: 'McGill curl-up, 5, 3, 1 × 10 s holds', value: not done <AX element pid: 50943, elementOrHash.elementID: 4918005808.120>
+                                          Image, 0x107c71a10, {{326.0, 1581.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4918005376.287>
+                                        Button, 0x107c71b30, {{25.5, 1645.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: McGill curl-up', value: illustration <AX element pid: 50943, elementOrHash.elementID: 4918009584.121>
+                                          Image, 0x107c71c50, {{26.0, 1645.7}, {96.0, 72.0}} <AX element pid: 50943, elementOrHash.elementID: 4593243376.288>
+                                          StaticText, 0x107c71d70, {{37.0, 1694.9}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 50943, elementOrHash.elementID: 4918007808.289>
+                                        StaticText, 0x107c71e90, {{134.0, 1645.6}, {237.3, 63.7}}, label: 'Hands under your low back, one knee bent. Head and shoulders lift as one unit.' <AX element pid: 50943, elementOrHash.elementID: 4918010480.122>
+                                        Button, 0x107c71fb0, {{26.0, 1725.7}, {82.0, 44.0}}, identifier: 'timer-ten:cu', label: 'Start a 10 second timer' <AX element pid: 50943, elementOrHash.elementID: 4918012608.123>
+                                          Image, 0x107c720d0, {{43.3, 1740.7}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer' <AX element pid: 50943, elementOrHash.elementID: 4918010912.290>
+                                          StaticText, 0x107c721f0, {{26.0, 1725.7}, {82.0, 44.0}}, label: '10 s' <AX element pid: 50943, elementOrHash.elementID: 4918011344.291>
+                                        Button, 0x107c72310, {{26.0, 1777.7}, {147.3, 44.0}}, identifier: 'more-ten:cu', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918016384.124>
+                                          Image, 0x107c72430, {{28.0, 1797.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4918013504.292>
+                                          StaticText, 0x107c72550, {{26.0, 1777.7}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4918015952.293>
+                                        StaticText, 0x107c72670, {{26.0, 1850.6}, {91.0, 24.0}}, label: 'Side plank' <AX element pid: 50943, elementOrHash.elementID: 4918018352.125>
+                                        StaticText, 0x107c72790, {{26.0, 1878.6}, {172.3, 26.7}}, label: '5, 3, 1 × 10 s per side' <AX element pid: 50943, elementOrHash.elementID: 4918018784.126>
+                                        Button, 0x107c728b0, {{326.0, 1850.7}, {56.0, 56.0}}, identifier: 'tick-ten:sp', label: 'Side plank, 5, 3, 1 × 10 s per side', value: not done <AX element pid: 50943, elementOrHash.elementID: 4918020992.127>
+                                          Image, 0x107c729d0, {{326.0, 1850.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4918020560.294>
+                                        Button, 0x107c72af0, {{25.5, 1914.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: Side plank', value: photo <AX element pid: 50943, elementOrHash.elementID: 4918024800.128>
+                                          Image, 0x107c72c10, {{26.0, 1914.7}, {96.0, 63.7}} <AX element pid: 50943, elementOrHash.elementID: 4594528464.295>
+                                          StaticText, 0x107c72d30, {{37.0, 1955.6}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4918023024.296>
+                                        StaticText, 0x107c72e50, {{134.0, 1914.6}, {219.3, 41.7}}, label: 'Knees, then feet. A straight line from ear to knee or ankle.' <AX element pid: 50943, elementOrHash.elementID: 4918025696.129>
+                                        Button, 0x107c73190, {{26.0, 1986.3}, {82.0, 44.0}}, identifier: 'timer-ten:sp', label: 'Start a 10 second timer' <AX element pid: 50943, elementOrHash.elementID: 4918027664.130>
+                                          Image, 0x107c732b0, {{43.3, 2001.3}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer' <AX element pid: 50943, elementOrHash.elementID: 4918026128.297>
+                                          StaticText, 0x107c733d0, {{26.0, 1986.3}, {82.0, 44.0}}, label: '10 s' <AX element pid: 50943, elementOrHash.elementID: 4918026560.298>
+                                        Button, 0x107c734f0, {{26.0, 2038.3}, {147.3, 44.0}}, identifier: 'more-ten:sp', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918031168.131>
+                                          Image, 0x107c73750, {{28.0, 2057.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4918029632.299>
+                                          StaticText, 0x107c73870, {{26.0, 2038.3}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4918030736.300>
+                                        StaticText, 0x107c73990, {{26.0, 2111.2}, {73.3, 24.0}}, label: 'Bird dog' <AX element pid: 50943, elementOrHash.elementID: 4918033680.132>
+                                        StaticText, 0x107c73ab0, {{26.0, 2139.2}, {172.3, 26.7}}, label: '5, 3, 1 × 10 s per side' <AX element pid: 50943, elementOrHash.elementID: 4918034112.133>
+                                        Button, 0x107c73bd0, {{326.0, 2111.3}, {56.0, 56.0}}, identifier: 'tick-ten:bd', label: 'Bird dog, 5, 3, 1 × 10 s per side', value: not done <AX element pid: 50943, elementOrHash.elementID: 4918036320.134>
+                                          Image, 0x107c73cf0, {{326.0, 2111.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4918035888.301>
+                                        Button, 0x107c73e10, {{25.5, 2174.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Bird dog', value: illustration <AX element pid: 50943, elementOrHash.elementID: 4918040128.135>
+                                          Image, 0x107c73f30, {{26.0, 2175.3}, {96.0, 72.0}} <AX element pid: 50943, elementOrHash.elementID: 4594561408.302>
+                                          StaticText, 0x107e67e00, {{37.0, 2224.6}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 50943, elementOrHash.elementID: 4918038352.303>
+                                        StaticText, 0x107e67f20, {{134.0, 2175.2}, {231.0, 41.7}}, label: 'Push out through your heel. Keep your hips level.' <AX element pid: 50943, elementOrHash.elementID: 4918041024.136>
+                                        Button, 0x107e68040, {{26.0, 2255.3}, {82.0, 44.0}}, identifier: 'timer-ten:bd', label: 'Start a 10 second timer' <AX element pid: 50943, elementOrHash.elementID: 4918042992.137>
+                                          Image, 0x107e68160, {{43.3, 2270.3}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer' <AX element pid: 50943, elementOrHash.elementID: 4918041456.304>
+                                          StaticText, 0x107e68280, {{26.0, 2255.3}, {82.0, 44.0}}, label: '10 s' <AX element pid: 50943, elementOrHash.elementID: 4918041888.305>
+                                        Button, 0x107e683a0, {{26.0, 2307.3}, {147.3, 44.0}}, identifier: 'more-ten:bd', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918046496.138>
+                                          Image, 0x107e684c0, {{28.0, 2326.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4918044960.306>
+                                          StaticText, 0x107e685e0, {{26.0, 2307.3}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4918046064.307>
+                                        StaticText, 0x107e68700, {{26.0, 2380.2}, {167.0, 24.0}}, label: '90/90 hip switches' <AX element pid: 50943, elementOrHash.elementID: 4918048464.139>
+                                        StaticText, 0x107e68820, {{26.0, 2408.2}, {80.0, 26.7}}, label: '5 per side' <AX element pid: 50943, elementOrHash.elementID: 4918048896.140>
+                                        Button, 0x107e68940, {{326.0, 2380.3}, {56.0, 56.0}}, identifier: 'tick-ten:hs', label: '90/90 hip switches, 5 per side', value: not done <AX element pid: 50943, elementOrHash.elementID: 4918051104.141>
+                                          Image, 0x107e68a60, {{326.0, 2380.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4918050672.308>
+                                        Button, 0x107e68b80, {{25.5, 2443.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: 90/90 hip switches', value: illustration <AX element pid: 50943, elementOrHash.elementID: 4918054912.142>
+                                          Image, 0x107e68ca0, {{26.0, 2444.3}, {96.0, 72.0}} <AX element pid: 50943, elementOrHash.elementID: 4594588736.309>
+                                          StaticText, 0x107e68dc0, {{37.0, 2493.6}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 50943, elementOrHash.elementID: 4918053136.310>
+                                        StaticText, 0x107e68ee0, {{134.0, 2444.2}, {68.3, 19.3}}, label: 'Spine tall.' <AX element pid: 50943, elementOrHash.elementID: 4918055808.143>
+                                        Button, 0x107e69000, {{26.0, 2524.3}, {147.3, 44.0}}, identifier: 'more-ten:hs', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918057776.144>
+                                          Image, 0x107e69120, {{28.0, 2543.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4918056240.311>
+                                          StaticText, 0x107e69240, {{26.0, 2524.3}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4918056672.312>
+                                        StaticText, 0x107e69360, {{26.0, 2597.3}, {141.0, 24.0}}, label: 'Deep squat hold' <AX element pid: 50943, elementOrHash.elementID: 4918059744.145>
+                                        StaticText, 0x107e69480, {{26.0, 2625.3}, {64.7, 26.7}}, label: '30–60 s' <AX element pid: 50943, elementOrHash.elementID: 4918060176.146>
+                                        Button, 0x107e695a0, {{326.0, 2597.3}, {56.0, 56.0}}, identifier: 'tick-ten:sq', label: 'Deep squat hold, 30–60 s', value: not done <AX element pid: 50943, elementOrHash.elementID: 4918062384.147>
+                                          Image, 0x107e696c0, {{326.0, 2597.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4918061952.313>
+                                        Button, 0x107e697e0, {{25.5, 2660.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Deep squat hold', value: illustration <AX element pid: 50943, elementOrHash.elementID: 4918066192.148>
+                                          Image, 0x107e69900, {{26.0, 2661.3}, {96.0, 72.0}} <AX element pid: 50943, elementOrHash.elementID: 4594545584.314>
+                                          StaticText, 0x107e69a20, {{37.0, 2710.6}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 50943, elementOrHash.elementID: 4918064416.315>
+                                        StaticText, 0x107e69b40, {{134.0, 2661.3}, {225.7, 41.7}}, label: 'Heels down. Hold a door frame if you need to.' <AX element pid: 50943, elementOrHash.elementID: 4918067088.149>
+                                        Button, 0x107e69c60, {{26.0, 2741.3}, {85.3, 44.0}}, identifier: 'timer-ten:sq', label: 'Start a 60 second timer' <AX element pid: 50943, elementOrHash.elementID: 4918069056.150>
+                                          Image, 0x107e69d80, {{43.3, 2756.3}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer' <AX element pid: 50943, elementOrHash.elementID: 4918067520.316>
+                                          StaticText, 0x107e69ea0, {{26.0, 2741.3}, {85.3, 44.0}}, label: '1:00' <AX element pid: 50943, elementOrHash.elementID: 4918067952.317>
+                                        Button, 0x107e69fc0, {{26.0, 2793.3}, {147.3, 44.0}}, identifier: 'more-ten:sq', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918072560.151>
+                                          Image, 0x107e6a0e0, {{28.0, 2812.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4918071024.318>
+                                          StaticText, 0x107e6a200, {{26.0, 2793.3}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4918072128.319>
+                                        StaticText, 0x107e6a320, {{26.0, 2863.3}, {328.7, 54.7}}, label: 'To progress: add a rep to each hold (6, 4, 2) rather than holding longer. Weekly form check: McGill Big 3 follow-along.' <AX element pid: 50943, elementOrHash.elementID: 4918075088.152>
+                                          Link, 0x107e6a440, {{26.0, 2882.1}, {328.7, 35.6}}, identifier: 'https://www.youtube.com/watch?v=Z08vWq0H_tE', label: 'McGill Big 3 follow-along' <AX element pid: 50943, elementOrHash.elementID: 105553156699840.320>
+                                        Other, 0x107e6a560, {{10.0, 496.0}, {3.0, 2438.0}} <AX element pid: 50943, elementOrHash.elementID: 4918075520.153>
+                                      Other, 0x107e6a680, {{10.0, 2950.0}, {382.0, 2977.7}}, label: 'Gym: Easy Strength, 0 of 8 done' <AX element pid: 50943, elementOrHash.elementID: 4687453248.69>
+                                        Image, 0x107e6a7a0, {{25.3, 3000.0}, {29.7, 17.0}}, identifier: 'dumbbell.fill', label: 'dumbbell.fill' <AX element pid: 50943, elementOrHash.elementID: 4918077056.154>
+                                        StaticText, 0x107e6a8c0, {{66.0, 2965.9}, {211.3, 36.0}}, label: 'Gym: Easy Strength' <AX element pid: 50943, elementOrHash.elementID: 4918078208.155>
+                                        StaticText, 0x107c74050, {{66.0, 3003.9}, {84.0, 18.0}}, label: 'about 36 min' <AX element pid: 50943, elementOrHash.elementID: 4918079312.156>
+                                        Other, 0x107c74170, {{66.0, 3024.0}, {161.0, 27.0}}, identifier: 'safety-chip-back', label: 'Back check: not checked' <AX element pid: 50943, elementOrHash.elementID: 4918081632.157>
+                                          Image, 0x107c74290, {{75.3, 3029.0}, {17.0, 17.0}}, identifier: 'questionmark.circle', label: 'questionmark.circle' <AX element pid: 50943, elementOrHash.elementID: 4918079744.321>
+                                          StaticText, 0x107c743b0, {{97.7, 3028.4}, {121.3, 18.0}}, label: 'Back: not checked' <AX element pid: 50943, elementOrHash.elementID: 4918081200.322>
+                                        Other, 0x107c744d0, {{325.0, 2981.3}, {54.0, 54.0}}, label: '0 of 8 done' <AX element pid: 50943, elementOrHash.elementID: 4918083520.158>
+                                          StaticText, 0x107c745f0, {{342.3, 2999.4}, {19.3, 18.0}}, label: '0/8' <AX element pid: 50943, elementOrHash.elementID: 4918083088.323>
+                                        StaticText, 0x107dc4920, {{26.0, 3062.9}, {348.7, 41.7}}, label: 'Same five lifts, same order, in pairs with 60–90 s rest. Start at a weight you could lift about 10 times. After two sessions that feel too easy, add 5 lb. Every set ends with 4 or more good reps left.' <AX element pid: 50943, elementOrHash.elementID: 4918084976.159>
+                                        Button, 0x107c748c0, {{26.0, 3104.7}, {93.3, 44.0}}, identifier: 'rules-gym', label: 'Read the rules', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918085408.160>
+                                        Button, 0x107c749e0, {{26.0, 3160.7}, {120.7, 18.0}}, identifier: 'why-session-gym', label: 'Why this session', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918086736.161>
+                                          Image, 0x107c74b00, {{28.0, 3164.7}, {6.0, 10.0}}, identifier: 'chevron.right', label: 'Forward' <AX element pid: 50943, elementOrHash.elementID: 4918086304.324>
+                                          StaticText, 0x107c74c20, {{38.7, 3160.6}, {108.0, 18.0}}, label: 'Why this session' <AX element pid: 50943, elementOrHash.elementID: 4918087216.325>
+                                        Button, 0x107c74d40, {{26.0, 3190.7}, {169.7, 44.0}}, identifier: 'swap-menu-gym', label: 'Can’t do it today?' <AX element pid: 50943, elementOrHash.elementID: 4918093232.162>
+                                          Button, 0x107c74e60, {{26.0, 3190.7}, {169.7, 44.0}} <AX element pid: 50943, elementOrHash.elementID: 4595773936.326>
+                                            Image, 0x107c74f80, {{43.7, 3206.0}, {14.7, 14.7}}, identifier: 'arrow.triangle.swap', label: 'Swap' <AX element pid: 50943, elementOrHash.elementID: 4918090640.427>
+                                            StaticText, 0x107c750a0, {{26.0, 3190.7}, {169.7, 44.0}}, label: 'Can’t do it today?' <AX element pid: 50943, elementOrHash.elementID: 4918091744.428>
+                                        StaticText, 0x107ea7ab0, {{26.0, 3260.6}, {81.3, 24.0}}, label: 'Warm-up' <AX element pid: 50943, elementOrHash.elementID: 4918094432.163>
+                                        StaticText, 0x107ea7bd0, {{26.0, 3288.6}, {45.0, 26.7}}, label: '6 min' <AX element pid: 50943, elementOrHash.elementID: 4918098800.164>
+                                        Button, 0x107ea7cf0, {{326.0, 3260.7}, {56.0, 56.0}}, identifier: 'tick-gym:wu', label: 'Warm-up, 6 min', value: not done <AX element pid: 50943, elementOrHash.elementID: 4918101360.165>
+                                          Image, 0x107ea7e10, {{326.0, 3260.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4918100928.327>
+                                        Button, 0x107ea7f30, {{25.5, 3324.2}, {97.0, 65.0}}, label: 'Enlarge demonstration: Rower technique', value: photo <AX element pid: 50943, elementOrHash.elementID: 4918105168.166>
+                                          Image, 0x107ea8050, {{26.0, 3324.7}, {96.0, 64.0}} <AX element pid: 50943, elementOrHash.elementID: 4593301552.328>
+                                          StaticText, 0x107ea8170, {{37.0, 3366.2}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4918103392.329>
+                                        StaticText, 0x107ea8290, {{134.0, 3324.6}, {236.7, 63.7}}, label: '3 min easy on the rower or bike, then 5 dowel hinges, 5 goblet squats and 5 push-ups. This week add hinge Stage 0: dowel hinge × 10 and glute bridge × 12. The dowel stays on your head, upper back and tailbone.' <AX element pid: 50943, elementOrHash.elementID: 4918106064.167>
+                                        Button, 0x107ea8570, {{26.0, 3396.7}, {88.0, 44.0}}, identifier: 'timer-gym:wu', label: 'Start a 180 second timer' <AX element pid: 50943, elementOrHash.elementID: 4918108032.168>
+                                          Image, 0x107ea8690, {{43.3, 3412.0}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer' <AX element pid: 50943, elementOrHash.elementID: 4918106496.330>
+                                          StaticText, 0x107ea87b0, {{26.0, 3396.7}, {88.0, 44.0}}, label: '3:00' <AX element pid: 50943, elementOrHash.elementID: 4918106928.331>
+                                        Button, 0x107ea88d0, {{26.0, 3448.7}, {147.3, 44.0}}, identifier: 'more-gym:wu', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918111808.169>
+                                          Image, 0x107ea89f0, {{28.0, 3468.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4918108928.332>
+                                          StaticText, 0x107ea8b10, {{26.0, 3448.7}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4918111376.333>
+                                        StaticText, 0x107ea8c30, {{34.0, 3523.8}, {16.3, 26.7}}, label: 'A1' <AX element pid: 50943, elementOrHash.elementID: 4918113776.170>
+                                        StaticText, 0x107ea8d50, {{66.3, 3525.8}, {158.7, 50.0}}, label: 'Trap-bar deadlift, high handles' <AX element pid: 50943, elementOrHash.elementID: 4918114208.171>
+                                        StaticText, 0x107ea8e70, {{26.0, 3579.8}, {46.7, 26.7}}, label: '5-3-2' <AX element pid: 50943, elementOrHash.elementID: 4918114640.172>
+                                        Button, 0x107dc8ec0, {{326.0, 3521.7}, {56.0, 56.0}}, identifier: 'tick-gym:a1', label: 'A1, Trap-bar deadlift, high handles, 5-3-2', value: not done <AX element pid: 50943, elementOrHash.elementID: 4918117872.173>
+                                          Image, 0x107ea8f90, {{326.0, 3521.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4918117440.334>
+                                        Button, 0x107ea90b0, {{25.5, 3613.8}, {97.0, 145.0}}, label: 'Enlarge demonstration: Trap-bar deadlift', value: photo <AX element pid: 50943, elementOrHash.elementID: 4918121680.174>
+                                          Image, 0x107ea91d0, {{26.0, 3614.3}, {96.0, 144.0}} <AX element pid: 50943, elementOrHash.elementID: 4570430000.335>
+                                          StaticText, 0x107ea92f0, {{37.0, 3735.8}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4918119904.336>
+                                        StaticText, 0x107ea9410, {{134.0, 3614.5}, {242.0, 63.7}}, label: 'Easy Strength loads. Move on when 2 × 5 feels crisp and your back is fine the next morning.' <AX element pid: 50943, elementOrHash.elementID: 4918122576.175>
+                                        Button, 0x107ea9530, {{26.0, 3766.3}, {48.0, 48.0}}, identifier: 'weight-minus-h1', label: 'Lighter by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4918123008.176>
+                                        Button, 0x107ea9650, {{74.0, 3766.3}, {72.0, 48.0}}, identifier: 'weight-h1', label: 'Weight', value: not set <AX element pid: 50943, elementOrHash.elementID: 4918126320.177>
+                                          StaticText, 0x107ea9770, {{105.3, 3768.1}, {9.3, 29.0}}, label: '–' <AX element pid: 50943, elementOrHash.elementID: 4918123904.337>
+                                          StaticText, 0x107ea9890, {{104.8, 3797.1}, {10.3, 15.7}}, label: 'lb' <AX element pid: 50943, elementOrHash.elementID: 4918124544.338>
+                                        Button, 0x107ea99b0, {{146.0, 3766.3}, {48.0, 48.0}}, identifier: 'weight-plus-h1', label: 'Heavier by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4918128048.178>
+                                        Button, 0x107ea9ad0, {{206.0, 3768.3}, {91.0, 44.0}}, identifier: 'easy-h1', label: 'Felt easy', value: off <AX element pid: 50943, elementOrHash.elementID: 4918130688.179>
+                                          Image, 0x107ea9bf0, {{208.7, 3780.3}, {20.0, 20.0}}, identifier: 'square', label: 'Square' <AX element pid: 50943, elementOrHash.elementID: 4918129152.339>
+                                          StaticText, 0x107ea9d10, {{206.0, 3768.3}, {91.0, 44.0}}, label: 'Felt easy' <AX element pid: 50943, elementOrHash.elementID: 4918130256.340>
+                                        Button, 0x107ea9e30, {{26.0, 3822.3}, {147.3, 44.0}}, identifier: 'more-gym:a1', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4918134016.180>
+                                          Image, 0x107ea9f50, {{28.0, 3842.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4918132256.341>
+                                          StaticText, 0x107dc8fe0, {{26.0, 3822.3}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4918133584.342>
+                                        StaticText, 0x107dc9250, {{34.0, 3897.4}, {19.7, 26.7}}, label: 'A2' <AX element pid: 50943, elementOrHash.elementID: 4918135984.181>
+                                        StaticText, 0x107dc9370, {{69.7, 3899.4}, {136.0, 24.0}}, label: 'DB bench press' <AX element pid: 50943, elementOrHash.elementID: 4918136416.182>
+                                        StaticText, 0x107dc9490, {{26.0, 3930.1}, {46.7, 26.7}}, label: '5-3-2' <AX element pid: 50943, elementOrHash.elementID: 4918136848.183>
+                                        Button, 0x107dc95b0, {{326.0, 3895.3}, {56.0, 56.0}}, identifier: 'tick-gym:a2', label: 'A2, DB bench press, 5-3-2', value: not done <AX element pid: 50943, elementOrHash.elementID: 4918139728.184>
+                                          Image, 0x107dc96d0, {{326.0, 3895.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4918139296.343>
+                                        Button, 0x107dc97f0, {{25.5, 3964.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: DB bench press', value: photo <AX element pid: 50943, elementOrHash.elementID: 4918143536.185>
+                                          Image, 0x107dc9910, {{26.0, 3964.7}, {96.0, 63.7}} <AX element pid: 50943, elementOrHash.elementID: 4593354640.344>
+                                          StaticText, 0x107dc9a30, {{37.0, 4005.7}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4918141760.345>
+                                        Button, 0x107dc9b50, {{26.0, 4036.3}, {48.0, 48.0}}, identifier: 'weight-minus-b1push', label: 'Lighter by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4918144432.186>
+                                        Button, 0x107dc9c70, {{74.0, 4036.3}, {72.0, 48.0}}, identifier: 'weight-b1push', label: 'Weight', value: not set <AX element pid: 50943, elementOrHash.elementID: 4918147936.187>
+                                          StaticText, 0x107dc9d90, {{105.3, 4038.0}, {9.3, 29.0}}, label: '–' <AX element pid: 50943, elementOrHash.elementID: 4918145728.346>
+                                          StaticText, 0x107dc9eb0, {{104.8, 4067.0}, {10.3, 15.7}}, label: 'lb' <AX element pid: 50943, elementOrHash.elementID: 4918146160.347>
+                                        Button, 0x107f27900, {{146.0, 4036.3}, {48.0, 48.0}}, identifier: 'weight-plus-b1push', label: 'Heavier by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4918149664.188>
+                                        Button, 0x107f80250, {{206.0, 4038.3}, {91.0, 44.0}}, identifier: 'easy-b1push', label: 'Felt easy', value: off <AX element pid: 50943, elementOrHash.elementID: 4918152304.189>
+                                          Image, 0x107f6bbf0, {{208.7, 4050.3}, {20.0, 20.0}}, identifier: 'square', label: 'Square' <AX element pid: 50943, elementOrHash.elementID: 4918150768.348>
+                                          StaticText, 0x107f6bd10, {{206.0, 4038.3}, {91.0, 44.0}}, label: 'Felt easy' <AX element pid: 50943, elementOrHash.elementID: 4918151872.349>
+                                        Button, 0x107f6be30, {{26.0, 4092.3}, {147.3, 44.0}}, identifier: 'more-gym:a2', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4570382656.190>
+                                          Image, 0x107f6bf50, {{28.0, 4111.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4570602096.350>
+                                          StaticText, 0x107f2aa10, {{26.0, 4092.3}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4570423552.351>
+                                        StaticText, 0x107f2ab30, {{34.0, 4167.4}, {16.3, 26.7}}, label: 'B1' <AX element pid: 50943, elementOrHash.elementID: 4570386880.191>
+                                        StaticText, 0x107f2ac50, {{66.3, 4169.4}, {240.7, 76.0}}, label: 'Pull-ups (band-assisted, or lat pulldown until you get 5 clean reps)' <AX element pid: 50943, elementOrHash.elementID: 4570387312.192>
+                                        StaticText, 0x107c751c0, {{26.0, 4249.4}, {46.7, 26.7}}, label: '5-3-2' <AX element pid: 50943, elementOrHash.elementID: 4570360368.193>
+                                        Button, 0x107c752e0, {{326.0, 4165.3}, {56.0, 56.0}}, identifier: 'tick-gym:b1', label: 'B1, Pull-ups (band-assisted, or lat pulldown until you get 5 clean reps), 5-3-2', value: not done <AX element pid: 50943, elementOrHash.elementID: 4570279232.194>
+                                          Image, 0x107eaa070, {{326.0, 4165.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4570360800.352>
+                                        Button, 0x107eaa190, {{25.5, 4283.5}, {97.0, 145.0}}, label: 'Enlarge demonstration: Band-assisted pull-up', value: photo <AX element pid: 50943, elementOrHash.elementID: 4570262448.195>
+                                          Image, 0x107f2ad70, {{26.0, 4284.0}, {96.0, 144.0}} <AX element pid: 50943, elementOrHash.elementID: 4594676272.353>
+                                          StaticText, 0x107f6a9f0, {{37.0, 4405.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4570281232.354>
+                                        Button, 0x107c75400, {{26.0, 4436.0}, {48.0, 48.0}}, identifier: 'weight-minus-b1pull', label: 'Lighter by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4570263776.197>
+                                        Button, 0x107c75740, {{74.0, 4436.0}, {72.0, 48.0}}, identifier: 'weight-b1pull', label: 'Weight', value: not set <AX element pid: 50943, elementOrHash.elementID: 4570564800.198>
+                                          StaticText, 0x107f6ab10, {{105.3, 4437.6}, {9.3, 29.0}}, label: '–' <AX element pid: 50943, elementOrHash.elementID: 4570562592.355>
+                                          StaticText, 0x107f6ac30, {{104.8, 4466.6}, {10.3, 15.7}}, label: 'lb' <AX element pid: 50943, elementOrHash.elementID: 4570563024.356>
+                                        Button, 0x107f6d930, {{146.0, 4436.0}, {48.0, 48.0}}, identifier: 'weight-plus-b1pull', label: 'Heavier by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4570566368.199>
+                                        Button, 0x107f6da50, {{206.0, 4438.0}, {91.0, 44.0}}, identifier: 'easy-b1pull', label: 'Felt easy', value: off <AX element pid: 50943, elementOrHash.elementID: 4570568800.200>
+                                          Image, 0x107f6db70, {{208.7, 4450.0}, {20.0, 20.0}}, identifier: 'square', label: 'Square' <AX element pid: 50943, elementOrHash.elementID: 4570567264.357>
+                                          StaticText, 0x107eaa2b0, {{206.0, 4438.0}, {91.0, 44.0}}, label: 'Felt easy' <AX element pid: 50943, elementOrHash.elementID: 4570568368.358>
+                                        Button, 0x107eaa3d0, {{26.0, 4492.0}, {147.3, 44.0}}, identifier: 'more-gym:b1', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4570557472.201>
+                                          Image, 0x107eaa4f0, {{28.0, 4511.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4570555936.359>
+                                          StaticText, 0x107eaa610, {{26.0, 4492.0}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4570557040.360>
+                                        StaticText, 0x107eaa730, {{34.0, 4567.0}, {19.7, 26.7}}, label: 'B2' <AX element pid: 50943, elementOrHash.elementID: 4570691200.202>
+                                        StaticText, 0x107eaa850, {{69.7, 4569.0}, {111.3, 24.0}}, label: 'Goblet squat' <AX element pid: 50943, elementOrHash.elementID: 4570691632.203>
+                                        StaticText, 0x107eaa970, {{26.0, 4599.6}, {46.7, 26.7}}, label: '5-3-2' <AX element pid: 50943, elementOrHash.elementID: 4570692064.204>
+                                        Button, 0x107eaaa90, {{326.0, 4565.0}, {56.0, 56.0}}, identifier: 'tick-gym:b2', label: 'B2, Goblet squat, 5-3-2', value: not done <AX element pid: 50943, elementOrHash.elementID: 4594521920.205>
+                                          Image, 0x107eaabb0, {{326.0, 4565.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4570692496.361>
+                                        Button, 0x107c75860, {{25.5, 4633.8}, {97.0, 65.3}}, label: 'Enlarge demonstration: Goblet squat', value: photo <AX element pid: 50943, elementOrHash.elementID: 4687582160.206>
+                                          Image, 0x107c75980, {{26.0, 4634.3}, {96.0, 64.3}} <AX element pid: 50943, elementOrHash.elementID: 4570532048.362>
+                                          StaticText, 0x107c75aa0, {{37.0, 4675.8}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4687593856.363>
+                                        Button, 0x107c75bc0, {{26.0, 4706.7}, {48.0, 48.0}}, identifier: 'weight-minus-b1squat', label: 'Lighter by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4687287216.207>
+                                        Button, 0x107c75ce0, {{74.0, 4706.7}, {72.0, 48.0}}, identifier: 'weight-b1squat', label: 'Weight', value: not set <AX element pid: 50943, elementOrHash.elementID: 4687460592.208>
+                                          StaticText, 0x107c75e00, {{105.3, 4708.2}, {9.3, 29.0}}, label: '–' <AX element pid: 50943, elementOrHash.elementID: 4687457184.364>
+                                          StaticText, 0x107c75f20, {{104.8, 4737.2}, {10.3, 15.7}}, label: 'lb' <AX element pid: 50943, elementOrHash.elementID: 4687495952.365>
+                                        Button, 0x107c76040, {{146.0, 4706.7}, {48.0, 48.0}}, identifier: 'weight-plus-b1squat', label: 'Heavier by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4594718080.209>
+                                        Button, 0x107c76160, {{206.0, 4708.7}, {91.0, 44.0}}, identifier: 'easy-b1squat', label: 'Felt easy', value: off <AX element pid: 50943, elementOrHash.elementID: 4593935552.210>
+                                          Image, 0x107c76280, {{208.7, 4720.7}, {20.0, 20.0}}, identifier: 'square', label: 'Square' <AX element pid: 50943, elementOrHash.elementID: 4594802992.366>
+                                          StaticText, 0x107c763a0, {{206.0, 4708.7}, {91.0, 44.0}}, label: 'Felt easy' <AX element pid: 50943, elementOrHash.elementID: 4687461824.367>
+                                        Button, 0x107f6dc90, {{26.0, 4762.7}, {147.3, 44.0}}, identifier: 'more-gym:b2', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4594455776.211>
+                                          Image, 0x107c764c0, {{28.0, 4782.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4687315600.368>
+                                          StaticText, 0x107c765e0, {{26.0, 4762.7}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4687418336.369>
+                                        StaticText, 0x107c76700, {{34.0, 4837.5}, {10.3, 26.7}}, label: 'C' <AX element pid: 50943, elementOrHash.elementID: 4594549744.212>
+                                        StaticText, 0x107c76820, {{60.3, 4839.5}, {113.7, 24.0}}, label: 'Farmer carry' <AX element pid: 50943, elementOrHash.elementID: 4594747824.213>
+                                        StaticText, 0x107c76940, {{26.0, 4870.2}, {69.7, 26.7}}, label: '2 × 40 m' <AX element pid: 50943, elementOrHash.elementID: 4594748608.214>
+                                        Button, 0x107c76a60, {{326.0, 4835.7}, {56.0, 56.0}}, identifier: 'tick-gym:c', label: 'C, Farmer carry, 2 × 40 m', value: not done <AX element pid: 50943, elementOrHash.elementID: 4594743200.215>
+                                          Image, 0x107c76b80, {{326.0, 4835.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4594742768.370>
+                                        Button, 0x107c76ca0, {{25.5, 4904.5}, {97.0, 64.3}}, label: 'Enlarge demonstration: Farmer carry', value: photo <AX element pid: 50943, elementOrHash.elementID: 4594656704.216>
+                                          Image, 0x107f6ddb0, {{26.0, 4905.0}, {96.0, 63.3}} <AX element pid: 50943, elementOrHash.elementID: 4570596640.371>
+                                          StaticText, 0x107f6ded0, {{37.0, 4945.8}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4594745200.372>
+                                        Button, 0x107f6dff0, {{26.0, 4976.3}, {48.0, 48.0}}, identifier: 'weight-minus-b1carry', label: 'Lighter by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4594689936.217>
+                                        Button, 0x107f6e110, {{74.0, 4976.3}, {72.0, 48.0}}, identifier: 'weight-b1carry', label: 'Weight', value: not set <AX element pid: 50943, elementOrHash.elementID: 4594798672.218>
+                                          StaticText, 0x107f6e230, {{105.3, 4978.1}, {9.3, 29.0}}, label: '–' <AX element pid: 50943, elementOrHash.elementID: 4594690832.373>
+                                          StaticText, 0x107dc9100, {{104.8, 5007.1}, {10.3, 15.7}}, label: 'lb' <AX element pid: 50943, elementOrHash.elementID: 4594797568.374>
+                                        Button, 0x107dc9fd0, {{146.0, 4976.3}, {48.0, 48.0}}, identifier: 'weight-plus-b1carry', label: 'Heavier by 5 lb' <AX element pid: 50943, elementOrHash.elementID: 4594737712.219>
+                                        Button, 0x107dca0f0, {{206.0, 4978.3}, {91.0, 44.0}}, identifier: 'easy-b1carry', label: 'Felt easy', value: off <AX element pid: 50943, elementOrHash.elementID: 4594710128.220>
+                                          Image, 0x107dca210, {{208.7, 4990.3}, {20.0, 20.0}}, identifier: 'square', label: 'Square' <AX element pid: 50943, elementOrHash.elementID: 4594723472.375>
+                                          StaticText, 0x107dca330, {{206.0, 4978.3}, {91.0, 44.0}}, label: 'Felt easy' <AX element pid: 50943, elementOrHash.elementID: 4594720768.376>
+                                        Button, 0x107f6e350, {{26.0, 5032.3}, {147.3, 44.0}}, identifier: 'more-gym:c', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4594684224.221>
+                                          Image, 0x107f6e470, {{28.0, 5052.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4594711696.377>
+                                          StaticText, 0x107f6e590, {{26.0, 5032.3}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4594689184.378>
+                                        StaticText, 0x107f6e6b0, {{26.0, 5105.5}, {191.7, 50.0}}, label: 'Finisher: DB curl + DB lateral raise' <AX element pid: 50943, elementOrHash.elementID: 4594685792.222>
+                                        StaticText, 0x107f6e7d0, {{26.0, 5159.5}, {276.0, 26.7}}, label: '2 rounds of 10–12, close to failure' <AX element pid: 50943, elementOrHash.elementID: 4594686224.223>
+                                        Button, 0x107f6ec60, {{326.0, 5105.3}, {56.0, 56.0}}, identifier: 'tick-gym:fin', label: 'Finisher: DB curl + DB lateral raise, 2 rounds of 10–12, close to failure', value: not done <AX element pid: 50943, elementOrHash.elementID: 4594613984.224>
+                                          Image, 0x107f6ed80, {{326.0, 5105.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4594674560.379>
+                                        Button, 0x107f6eea0, {{25.5, 5193.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: DB curl', value: photo <AX element pid: 50943, elementOrHash.elementID: 4594584912.225>
+                                          Image, 0x107f6efc0, {{26.0, 5194.0}, {96.0, 63.7}} <AX element pid: 50943, elementOrHash.elementID: 4570602848.380>
+                                          StaticText, 0x107f6f0e0, {{37.0, 5235.1}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 50943, elementOrHash.elementID: 4594614880.381>
+                                        StaticText, 0x107f6f200, {{134.0, 5194.1}, {133.3, 19.3}}, label: 'This is the fun part.' <AX element pid: 50943, elementOrHash.elementID: 4594578928.226>
+                                        Button, 0x107f6f320, {{26.0, 5265.7}, {147.3, 44.0}}, identifier: 'more-gym:fin', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4594570688.227>
+                                          Image, 0x107f6f440, {{28.0, 5285.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4594579360.382>
+                                          StaticText, 0x107eaacd0, {{26.0, 5265.7}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4594570256.383>
+                                        StaticText, 0x107eaadf0, {{26.0, 5338.8}, {87.3, 24.0}}, label: 'Cooldown' <AX element pid: 50943, elementOrHash.elementID: 4594552480.228>
+                                        StaticText, 0x107eaaf10, {{26.0, 5366.8}, {45.0, 26.7}}, label: '3 min' <AX element pid: 50943, elementOrHash.elementID: 4594552912.229>
+                                        Button, 0x107eab030, {{326.0, 5338.7}, {56.0, 56.0}}, identifier: 'tick-gym:cd', label: 'Cooldown, 3 min', value: not done <AX element pid: 50943, elementOrHash.elementID: 4594624672.230>
+                                          Image, 0x107eab150, {{326.0, 5338.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4594624240.384>
+                                        Button, 0x107eab270, {{25.5, 5402.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Dead hang', value: illustration <AX element pid: 50943, elementOrHash.elementID: 4594505008.231>
+                                          Image, 0x107eab390, {{26.0, 5402.7}, {96.0, 72.0}} <AX element pid: 50943, elementOrHash.elementID: 4593436864.385>
+                                          StaticText, 0x107eab4b0, {{37.0, 5452.1}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 50943, elementOrHash.elementID: 4594472976.386>
+                                        StaticText, 0x107eab5d0, {{134.0, 5402.8}, {227.3, 41.7}}, label: 'Dead hang 30–45 s, then a couch stretch for 30 s per side.' <AX element pid: 50943, elementOrHash.elementID: 4687535184.232>
+                                        Button, 0x107c75520, {{26.0, 5482.7}, {84.7, 44.0}}, identifier: 'timer-gym:cd', label: 'Start a 45 second timer' <AX element pid: 50943, elementOrHash.elementID: 4687546560.233>
+                                          Image, 0x107c76dc0, {{43.3, 5498.0}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer' <AX element pid: 50943, elementOrHash.elementID: 4687535616.387>
+                                          StaticText, 0x107c76ee0, {{26.0, 5482.7}, {84.7, 44.0}}, label: '45 s' <AX element pid: 50943, elementOrHash.elementID: 4687546128.388>
+                                        Button, 0x107c77000, {{26.0, 5534.7}, {147.3, 44.0}}, identifier: 'more-gym:cd', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4687552048.234>
+                                          Image, 0x107c77120, {{28.0, 5554.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4687548128.389>
+                                          StaticText, 0x107c77240, {{26.0, 5534.7}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4687580752.390>
+                                        Button, 0x107c77360, {{26.0, 5604.7}, {117.7, 44.0}}, identifier: 'rest-timer', label: 'Rest 1:30' <AX element pid: 50943, elementOrHash.elementID: 4687585856.235>
+                                          Image, 0x107c77480, {{43.3, 5620.0}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer' <AX element pid: 50943, elementOrHash.elementID: 4687552944.391>
+                                          StaticText, 0x107c775a0, {{26.0, 5604.7}, {117.7, 44.0}}, label: 'Rest 1:30' <AX element pid: 50943, elementOrHash.elementID: 4687585424.392>
+                                        StaticText, 0x107c776c0, {{26.0, 5675.1}, {253.0, 24.0}}, label: 'Back check after the session' <AX element pid: 50943, elementOrHash.elementID: 4687587424.236>
+                                        Button, 0x107c777e0, {{26.0, 5707.0}, {88.0, 75.3}}, identifier: 'back-g', label: 'Green, 0–2/10', value: off <AX element pid: 50943, elementOrHash.elementID: 4687426960.237>
+                                          Image, 0x107c77900, {{61.0, 5716.7}, {18.3, 18.3}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4687595456.393>
+                                          StaticText, 0x107c77a20, {{50.5, 5738.8}, {39.0, 18.0}}, label: 'Green' <AX element pid: 50943, elementOrHash.elementID: 4687596928.394>
+                                          StaticText, 0x107c77b40, {{51.0, 5758.8}, {38.0, 15.7}}, label: '0–2/10' <AX element pid: 50943, elementOrHash.elementID: 4687597360.395>
+                                        Button, 0x107c77c60, {{122.0, 5707.7}, {88.0, 74.0}}, identifier: 'back-y', label: 'Yellow, 3–5/10', value: off <AX element pid: 50943, elementOrHash.elementID: 4687439728.238>
+                                          Image, 0x107c77d80, {{156.7, 5717.3}, {19.0, 17.0}}, identifier: 'exclamationmark.triangle.fill', label: 'Warning' <AX element pid: 50943, elementOrHash.elementID: 4687435520.396>
+                                          StaticText, 0x107c77ea0, {{145.0, 5738.1}, {42.0, 18.0}}, label: 'Yellow' <AX element pid: 50943, elementOrHash.elementID: 4687436624.397>
+                                          StaticText, 0x107f6f560, {{147.3, 5758.1}, {37.3, 15.7}}, label: '3–5/10' <AX element pid: 50943, elementOrHash.elementID: 4687437952.398>
+                                        Button, 0x107dca450, {{218.0, 5707.3}, {88.0, 75.0}}, identifier: 'back-r', label: 'Red, above 5/10', value: off <AX element pid: 50943, elementOrHash.elementID: 4687443344.239>
+                                          Image, 0x107dca570, {{252.7, 5717.0}, {18.7, 18.0}}, identifier: 'xmark.octagon.fill', label: 'Error' <AX element pid: 50943, elementOrHash.elementID: 4687164832.399>
+                                          StaticText, 0x107dca690, {{249.2, 5738.6}, {25.7, 18.0}}, label: 'Red' <AX element pid: 50943, elementOrHash.elementID: 4687165936.400>
+                                          StaticText, 0x107dca7b0, {{231.5, 5758.6}, {61.0, 15.7}}, label: 'above 5/10' <AX element pid: 50943, elementOrHash.elementID: 4687166368.401>
+                                        StaticText, 0x107dca8d0, {{26.0, 5790.4}, {350.0, 50.3}}, label: 'Green 0–2/10, Yellow 3–5/10, Red above 5/10 or worse next morning. Come back tomorrow and change it if your back is worse.' <AX element pid: 50943, elementOrHash.elementID: 4687444912.240>
+                                        StaticText, 0x107c77fc0, {{26.0, 5848.8}, {259.0, 17.0}}, label: 'Hinge stage 1, on the calendar: Stage 1. ' <AX element pid: 50943, elementOrHash.elementID: 4687445344.241>
+                                        Button, 0x107eab6f0, {{26.0, 5873.7}, {104.0, 38.0}}, identifier: 'hinge-back', label: 'Back a stage', Disabled <AX element pid: 50943, elementOrHash.elementID: 4687445776.242>
+                                        Button, 0x107f6f680, {{138.0, 5873.7}, {124.7, 38.0}}, identifier: 'hinge-up', label: 'Move up a stage' <AX element pid: 50943, elementOrHash.elementID: 4687452352.243>
+                                        Other, 0x107eab810, {{10.0, 2950.0}, {3.0, 2977.7}} <AX element pid: 50943, elementOrHash.elementID: 4687584064.244>
+                                      StaticText, 0x107eab930, {{10.0, 5951.8}, {165.7, 31.3}}, label: 'Evening, together' <AX element pid: 50943, elementOrHash.elementID: 4687474128.70>
+                                      Other, 0x107eaba50, {{10.0, 5999.0}, {382.0, 377.7}}, label: 'Vest walk with a partner, 0 of 1 done' <AX element pid: 50943, elementOrHash.elementID: 4687557808.71>
+                                        Image, 0x107eabb70, {{30.3, 6049.3}, {22.7, 23.7}}, identifier: 'moon.stars.fill', label: 'Clear Night' <AX element pid: 50943, elementOrHash.elementID: 4687474560.245>
+                                        StaticText, 0x107eabc90, {{66.0, 6015.1}, {163.7, 72.0}}, label: 'Vest walk with a partner' <AX element pid: 50943, elementOrHash.elementID: 4687475664.246>
+                                        StaticText, 0x107eabdb0, {{66.0, 6089.1}, {67.7, 18.0}}, label: '30–40 min' <AX element pid: 50943, elementOrHash.elementID: 4687476768.247>
+                                        Other, 0x107c780e0, {{325.0, 6034.0}, {54.0, 54.0}}, label: '0 of 1 done' <AX element pid: 50943, elementOrHash.elementID: 4687477632.248>
+                                          StaticText, 0x107f6f7a0, {{343.7, 6052.1}, {16.7, 18.0}}, label: '0/1' <AX element pid: 50943, elementOrHash.elementID: 4687477200.402>
+                                        Button, 0x107eabed0, {{26.0, 6119.0}, {169.7, 44.0}}, identifier: 'swap-menu-vest', label: 'Can’t do it today?' <AX element pid: 50943, elementOrHash.elementID: 4687498256.249>
+                                          Button, 0x107eabff0, {{26.0, 6119.0}, {169.7, 44.0}} <AX element pid: 50943, elementOrHash.elementID: 4687285808.403>
+                                            Image, 0x107eac110, {{43.7, 6134.3}, {14.7, 14.7}}, identifier: 'arrow.triangle.swap', label: 'Swap' <AX element pid: 50943, elementOrHash.elementID: 4687478064.446>
+                                            StaticText, 0x107eac230, {{26.0, 6119.0}, {169.7, 44.0}}, label: 'Can’t do it today?' <AX element pid: 50943, elementOrHash.elementID: 4687494528.447>
+                                        StaticText, 0x107eac350, {{26.0, 6189.1}, {135.3, 24.0}}, label: 'Vest walk, 20 lb' <AX element pid: 50943, elementOrHash.elementID: 4687499152.250>
+                                        StaticText, 0x107c78200, {{26.0, 6217.1}, {85.3, 26.7}}, label: '30–40 min' <AX element pid: 50943, elementOrHash.elementID: 4687525808.251>
+                                        Button, 0x107c78320, {{326.0, 6189.0}, {56.0, 56.0}}, identifier: 'tick-vest:vw', label: 'Vest walk, 20 lb, 30–40 min', value: not done <AX element pid: 50943, elementOrHash.elementID: 4687528368.252>
+                                          Image, 0x107dcab00, {{326.0, 6189.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected <AX element pid: 50943, elementOrHash.elementID: 4687527936.404>
+                                        StaticText, 0x107dcac20, {{26.0, 6253.1}, {345.0, 41.7}}, label: 'You wear the vest; she doesn’t. Stand tall and take short steps.' <AX element pid: 50943, elementOrHash.elementID: 4687529936.253>
+                                        Button, 0x107c78440, {{26.0, 6302.7}, {147.3, 44.0}}, identifier: 'more-vest:vw', label: 'Steps, demos, why', value: collapsed <AX element pid: 50943, elementOrHash.elementID: 4687554976.254>
+                                          Image, 0x107c78560, {{28.0, 6322.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down' <AX element pid: 50943, elementOrHash.elementID: 4687543712.405>
+                                          StaticText, 0x107eac470, {{26.0, 6302.7}, {147.3, 44.0}}, label: 'Steps, demos, why' <AX element pid: 50943, elementOrHash.elementID: 4687544816.406>
+                                        Other, 0x107eac590, {{10.0, 5999.0}, {3.0, 377.7}} <AX element pid: 50943, elementOrHash.elementID: 4687557376.255>
+                                      StaticText, 0x107eac6b0, {{22.0, 6404.8}, {151.7, 20.7}}, label: 'One line about today' <AX element pid: 50943, elementOrHash.elementID: 4687654096.754>
+                                      TextView, 0x107eac7d0, {{26.0, 6439.3}, {350.0, 64.0}}, identifier: 'note-text', label: 'One line about today' <AX element pid: 50943, elementOrHash.elementID: 4571891200.755>
+                                        Other, 0x107eac8f0, {{343.0, 6439.3}, {30.0, 64.0}}, label: 'Vertical scroll bar, 1 page', value: 0% <AX element pid: 50943, elementOrHash.elementID: 4593252816.756>
+                                          Other, 0x107eaca10, {{370.0, 6470.3}, {3.0, 30.0}} <AX element pid: 50943, elementOrHash.elementID: 4593482656.758>
+                                      StaticText, 0x107eacb30, {{10.0, 6535.4}, {377.3, 83.7}}, label: 'Saved on this device, in /Users/runner/Library/Developer/CoreSimulator/Devices/15ADD702-F910-4481-A923-7A030B0B44DB/data/Containers/Data/Application/E7279823-5D53-4904-A244-C07E0671A52D/tmp/etv-ui-FF19EDFC-0A83-44F9-9DA9-28239CE375AF.' <AX element pid: 50943, elementOrHash.elementID: 4687560896.74>
+                                    Other, 0x107eacc50, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 10 pages', value: 0% <AX element pid: 50943, elementOrHash.elementID: 4593632992.63>
+                                      Other, 0x107eacd70, {{396.0, 119.0}, {3.0, 87.0}} <AX element pid: 50943, elementOrHash.elementID: 4593633968.75>
+                                    Other, 0x107eace90, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 10 pages', value: 0% <AX element pid: 50943, elementOrHash.elementID: 4593632992.63>
+                                      Other, 0x107eacfb0, {{396.0, 119.0}, {3.0, 87.0}} <AX element pid: 50943, elementOrHash.elementID: 4593633968.75>
+                          Other, 0x107c78680, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4671470672.38>
+                            Other, 0x107f6f8c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4671473456.49>
+              Other, 0x107dcad40, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 50943, elementOrHash.elementID: 4592884736.11>
+                Other, 0x107dcae60, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 50943, elementOrHash.elementID: 4594931760.13>
+                  TabBar, 0x107f6f9e0, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar' <AX element pid: 50943, elementOrHash.elementID: 4592887168.16>
+                    Other, 0x107f6fb00, {{21.0, 791.0}, {360.0, 62.0}} <AX element pid: 50943, elementOrHash.elementID: 4594257872.19>
+                      Other, 0x107f6fc20, {{21.0, 791.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4595010208.22>
+                      Other, 0x107f6fd40, {{21.0, 791.0}, {360.0, 62.0}} <AX element pid: 50943, elementOrHash.elementID: 4593928016.23>
+                        Button, 0x107f8e820, {{25.0, 795.0}, {74.0, 54.0}}, label: 'Today', Selected <AX element pid: 50943, elementOrHash.elementID: 4606033920.28>
+                          Image, 0x107f8e940, {{48.0, 800.0}, {29.0, 29.3}}, identifier: 'sun.max.fill', label: 'brightness higher' <AX element pid: 50943, elementOrHash.elementID: 4594405920.39>
+                        Button, 0x107f8ea60, {{93.1, 795.0}, {74.0, 54.0}}, label: 'Week' <AX element pid: 50943, elementOrHash.elementID: 4606179840.29>
+                          Image, 0x107f8eb80, {{116.1, 802.3}, {29.0, 25.0}}, identifier: 'calendar', label: 'calendar' <AX element pid: 50943, elementOrHash.elementID: 4594433040.40>
+                        Button, 0x107f8eca0, {{161.2, 795.0}, {77.0, 54.0}}, label: '12 weeks' <AX element pid: 50943, elementOrHash.elementID: 4597289984.30>
+                          Image, 0x107f8edc0, {{185.2, 801.7}, {29.7, 26.3}}, identifier: 'map.fill', label: 'show map' <AX element pid: 50943, elementOrHash.elementID: 4592914192.41>
+                        Button, 0x107f8eee0, {{232.3, 795.0}, {76.7, 54.0}}, label: 'Check-in' <AX element pid: 50943, elementOrHash.elementID: 4597635584.31>
+                          Image, 0x107f8f000, {{254.3, 801.3}, {32.0, 27.3}}, identifier: 'checklist', label: 'checklist' <AX element pid: 50943, elementOrHash.elementID: 4592943008.42>
+                        Button, 0x107f8f120, {{303.0, 795.0}, {74.0, 54.0}}, label: 'More' <AX element pid: 50943, elementOrHash.elementID: 4597641728.32>
+                          Image, 0x107f8f240, {{326.0, 801.3}, {27.3, 27.3}}, identifier: 'ellipsis.circle.fill', label: 'More' <AX element pid: 50943, elementOrHash.elementID: 4592972512.43>
+                      Other, 0x107f8f360, {{25.0, 795.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4592890272.24>
+                        Other, 0x107f8f480, {{25.0, 795.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4594945552.33>
+                          Other, 0x107f8f5a0, {{25.0, 795.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4569961856.44>
+                          Other, 0x107f8f6c0, {{25.0, 795.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4594905920.45>
+                            Other, 0x107f8f7e0, {{25.0, 795.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4594925552.50>
+                              Other, 0x107f8f900, {{25.0, 795.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4594926480.54>
+                                Other, 0x107f8fa20, {{25.0, 795.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4594927920.58>
+                              Other, 0x107f72690, {{25.0, 795.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4594915712.55>
+                            Other, 0x107f727b0, {{25.0, 795.0}, {74.0, 54.0}} <AX element pid: 50943, elementOrHash.elementID: 4594925136.51>
+                Other, 0x107f728d0, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 50943, elementOrHash.elementID: 4592821920.14>
+                  Other, 0x107f729f0, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 50943, elementOrHash.elementID: 4593007280.17>
+                    Other, 0x107f72b10, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 50943, elementOrHash.elementID: 4594414720.20>
+                      Other, 0x107f72c30, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 50943, elementOrHash.elementID: 4594420000.25>
+                        Other, 0x107f72d50, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 50943, elementOrHash.elementID: 4594420928.34>
+                          Other, 0x107f72e70, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 50943, elementOrHash.elementID: 4570060816.46>
+                      Other, 0x107f72f90, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 50943, elementOrHash.elementID: 4595025456.26>
+                        Other, 0x107f70090, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 50943, elementOrHash.elementID: 4570063472.35>

@@ -1,0 +1,40 @@
+Exported 2 attachments for: iOSUITests/testEveryTabAndMoreOpens():
+File: 21B726B3-12B4-41FE-B833-49BFED9045E3.txt, suggested name: "Debug description for `"screen-today" Any`_0_995BF7CE-A5D4-4C72-8415-8C8FBFECED33.txt"
+File: EC97E09C-DF93-451E-98DA-37F45C9643B2.mp4, suggested name: "Screen Recording 2026-12-22 at 10.06.31 AM.mp4"
+
+Exported 13 attachments for: iOSUITests/testSafetyPages():
+File: AD2BABCE-FB01-4DDE-8466-7756333434C0.txt, suggested name: "App UI hierarchy for com.example_0_1DEA3B10-BE71-4C63-BA1A-6754078165E8.earntheview"
+File: 983D7821-FD06-470F-A193-15C1397C46A8, suggested name: "UI Snapshot 2026-12-22 at 10.19.37 AM"
+File: 38784490-1425-48A6-A9C1-745C3D3B4552, suggested name: "Synthesized Event 2026-12-22 at 10.15.23 AM"
+File: 58C4F0AD-7676-4623-9056-038A1B7DEBDF.txt, suggested name: "Debug description for `"videos-search" Any`_0_0CD5DC03-178D-4397-B3CA-63358A836E89.txt"
+File: 2F2AEFF2-803B-4BC9-B919-0DEF5E951106, suggested name: "Synthesized Event 2026-12-22 at 10.13.27 AM"
+File: D0FD5D42-14B4-4A9E-BC7E-439B2E964C2E, suggested name: "Synthesized Event 2026-12-22 at 10.13.22 AM"
+File: 173C8301-A311-4BFF-91A2-60A35810EFE0, suggested name: "Synthesized Event 2026-12-22 at 10.13.15 AM"
+File: BE0328BD-F1C2-4D0F-BC00-475DF329BAC7, suggested name: "Synthesized Event 2026-12-22 at 10.13.03 AM"
+File: 28FBB196-C587-4920-B215-75C24D87EF70, suggested name: "Synthesized Event 2026-12-22 at 10.12.49 AM"
+File: 2D3AC970-1432-4121-8F63-56230A0441AF, suggested name: "Synthesized Event 2026-12-22 at 10.12.43 AM"
+File: 3995B860-8015-4200-B55F-B29FE64485B0, suggested name: "Synthesized Event 2026-12-22 at 10.12.28 AM"
+File: 31A91FF0-172B-4D2D-ACD6-FA85666533FF, suggested name: "Synthesized Event 2026-12-22 at 10.12.20 AM"
+File: B3094922-59A7-4CD5-B605-C3FB6CAE38B2.mp4, suggested name: "Screen Recording 2026-12-22 at 10.10.46 AM.mp4"
+
+Skipped export for iOSUITests/testSetupSettings(): no matching attachments
+
+Exported 2 attachments for: iOSUITests/testTodayControlsHaveLabels():
+File: D58B24ED-4FB8-47D9-85A7-E20D6B84BB43.png, suggested name: "failure accessibility tree of Today (61 controls checked)_0_D8AD9F81-2553-4B19-A37F-4ECCAC3B72AF.png"
+File: 47F16485-0281-42B4-9D19-E22641557F6C.txt, suggested name: "public.plain-text_0_36D4F317-DAE2-4BB5-A612-3AD71937F1DC.txt"
+
+Exported 1 attachment for: iOSUITests/testTodayCoreFlow():
+File: C5A30640-3CF1-40F2-8CDC-AF396D30BA21.mp4, suggested name: "Screen Recording 2026-12-22 at 10.44.37 AM.mp4"
+
+Exported 9 attachments for: iOSUITests/testWeekPlanCheckIn():
+File: 58B95227-846C-4608-95B2-347A72AEFA6A.txt, suggested name: "App UI hierarchy for com.example_0_EEE7EC19-B751-4895-A263-32A67C6FCB23.earntheview"
+File: FC0C0B26-9B02-4897-A38C-74C7F329C73B, suggested name: "UI Snapshot 2026-12-22 at 10.49.03 AM"
+File: C26C8282-BD58-4157-A011-F97FFF57B1F9, suggested name: "Synthesized Event 2026-12-22 at 10.47.21 AM"
+File: 9FB68FFE-7BC0-4846-8557-EB65F23F5413, suggested name: "Synthesized Event 2026-12-22 at 10.47.04 AM"
+File: 953E7DB2-099E-4BFD-AF5B-FCE850EFD0C6, suggested name: "Synthesized Event 2026-12-22 at 10.46.28 AM"
+File: 5FE112E3-7B3C-4486-8988-A06FC2FF1384, suggested name: "Synthesized Event 2026-12-22 at 10.46.25 AM"
+File: 4EA63888-83BE-4527-BB60-0DFF04F5C171, suggested name: "Synthesized Event 2026-12-22 at 10.46.14 AM"
+File: A028634F-8EFA-4417-815E-08B7311996DE, suggested name: "Synthesized Event 2026-12-22 at 10.46.08 AM"
+File: 2F8E6A38-1D50-4C4D-B84C-173D1CBCDE63.mp4, suggested name: "Screen Recording 2026-12-22 at 10.45.39 AM.mp4"
+
+Generated manifest file with attachment details: /Users/runner/work/earn-the-view/earn-the-view/ui-out/ios/attachments/manifest.json

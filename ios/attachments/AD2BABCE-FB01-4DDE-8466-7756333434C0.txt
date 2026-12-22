@@ -1,0 +1,966 @@
+Application, 0x107d34760, pid: 12929, label: 'Earn the View' <App element pid: 12929>
+  Window (Main), 0x107d373d0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4463898800.3>
+    Other, 0x107c4cfd0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4467208560.4>
+      Other, 0x107c4e250, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4467210272.5>
+        Other, 0x107c4cbb0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4467203136.6>
+          Other, 0x107c4c790, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4465389696.7>
+            Other, 0x107c4e670, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4468106368.8>
+              Other, 0x107c4e790, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4463946800.9>
+                Other, 0x107c4e8b0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4467248848.11>
+                  Other, 0x107c4e9d0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4463959408.450>
+                    Other, 0x107c4eaf0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4465236560.451>
+                      Other, 0x107c4ec10, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4465364800.452>
+                        Other, 0x107c4ed30, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4464504768.453>
+                          NavigationBar, 0x107c4ee50, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Videos + Outdoors' <AX element pid: 12929, elementOrHash.elementID: 4464061856.454>
+                            Button, 0x107c4ef70, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'More' <AX element pid: 12929, elementOrHash.elementID: 105553141694592.517>
+                            StaticText, 0x107c4f090, {{126.7, 73.7}, {148.3, 20.7}}, label: 'Videos + Outdoors' <AX element pid: 12929, elementOrHash.elementID: 5020111952.829>
+                          Other, 0x107d35860, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4464159264.455>
+                            Other, 0x107d34e10, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4825781568.458>
+                              Other, 0x107d343f0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4468041792.830>
+                                Other, 0x107d36970, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 5102831664.831>
+                                  ScrollView, 0x107d37030, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4523354624.832>
+                                    Other, 0x107d37730, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4570573328.833>
+                                      Other, 0x107d38560, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 12929, elementOrHash.elementID: 4826427248.837>
+                                      Other, 0x107d39360, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 12929, elementOrHash.elementID: 4570623472.838>
+                                    Other, 0x107d36600, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4570572912.834>
+                                      Other, 0x107d35510, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 12929, elementOrHash.elementID: 4570642160.839>
+                                        Image, 0x107d35190, {{-120.0, 731.0}, {642.0, 286.0}}, identifier: 'AdditionalDimmingOverlay' <AX element pid: 12929, elementOrHash.elementID: 4825471568.1214>
+                                        Other, 0x107d36cc0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 12929, elementOrHash.elementID: 5017877440.1215>
+                                          Other, 0x107d35bd0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 12929, elementOrHash.elementID: 4570618688.1667>
+                                        Other, 0x107d37ab0, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 12929, elementOrHash.elementID: 4570641136.1216>
+                                          Other, 0x107d37e40, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 12929, elementOrHash.elementID: 4570550256.1668>
+                                          Other, 0x107d38900, {{0.0, 726.2}, {402.0, 147.8}} <AX element pid: 12929, elementOrHash.elementID: 4825539120.1669>
+                                    Other, 0x107d381e0, {{0.0, 116.0}, {402.0, 13704.3}} <AX element pid: 12929, elementOrHash.elementID: 4570572144.835>
+                                      StaticText, 0x107d396d0, {{16.0, 124.0}, {195.0, 18.0}}, identifier: 'band-kicker', label: 'Every exercise, demonstrated' <AX element pid: 12929, elementOrHash.elementID: 4826447744.840>
+                                      StaticText, 0x107d38c60, {{16.0, 146.0}, {262.3, 48.0}}, identifier: 'screen-guide', label: 'Videos + Outdoors' <AX element pid: 12929, elementOrHash.elementID: 4826459552.841>
+                                      Button, 0x107d3a150, {{16.0, 198.0}, {370.0, 41.7}}, label: 'Real people, real demos: tap any one to open it in YouTube. Then go outside. Winter is a season, not a reason.', value: collapsed <AX element pid: 12929, elementOrHash.elementID: 4826502384.842>
+                                      StaticText, 0x107d39df0, {{22.0, 295.7}, {271.3, 30.0}}, label: 'Every exercise, demonstrated' <AX element pid: 12929, elementOrHash.elementID: 4826138720.843>
+                                      StaticText, 0x107c4f1b0, {{22.0, 335.7}, {355.7, 57.3}}, label: 'Each button opens a short demonstration video in YouTube, outside this page. The same buttons sit under every exercise on your daily cards.' <AX element pid: 12929, elementOrHash.elementID: 4826227440.844>
+                                      TextField, 0x107c4f2d0, {{62.3, 414.0}, {305.7, 22.3}}, identifier: 'videos-search', placeholderValue: 'Search demos', Keyboard Focused <AX element pid: 12929, elementOrHash.elementID: 4488612352.845>
+                                      StaticText, 0x107c4f3f0, {{22.0, 467.0}, {48.3, 25.3}}, label: 'The 10' <AX element pid: 12929, elementOrHash.elementID: 4826265984.846>
+                                      Button, 0x107c4f510, {{21.5, 509.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: 90/90 breathing', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5020654768.847>
+                                        Image, 0x107c4f630, {{22.0, 510.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4570599392.1217>
+                                        StaticText, 0x107c4f750, {{33.0, 559.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5020671712.1218>
+                                      StaticText, 0x107c4f870, {{130.0, 510.3}, {141.7, 24.0}}, label: '90/90 breathing' <AX element pid: 12929, elementOrHash.elementID: 5020676096.848>
+                                      Button, 0x107d33970, {{130.0, 538.3}, {149.7, 44.0}}, label: 'Watch 90/90 breathing on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021349888.849>
+                                        Image, 0x107d39a70, {{132.0, 554.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5020648144.1219>
+                                        StaticText, 0x107d3afb0, {{130.0, 538.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5020718608.1220>
+                                      Button, 0x107d38fe0, {{130.0, 586.3}, {134.7, 44.0}}, identifier: 'demo-animation-breath90', label: 'Show 90/90 breathing animation' <AX element pid: 12929, elementOrHash.elementID: 5020689392.850>
+                                        Image, 0x107d3a4a0, {{132.0, 601.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5020879680.1221>
+                                        StaticText, 0x107d3b670, {{130.0, 586.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5020737040.1222>
+                                      Button, 0x107e052f0, {{21.5, 646.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Cat–camel', value: photo <AX element pid: 12929, elementOrHash.elementID: 5020860704.851>
+                                        Image, 0x107e6de40, {{22.0, 647.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4570627728.1223>
+                                        StaticText, 0x107e6e260, {{33.0, 688.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5020728848.1224>
+                                      StaticText, 0x107e6a6e0, {{130.0, 647.3}, {92.7, 24.0}}, label: 'Cat–camel' <AX element pid: 12929, elementOrHash.elementID: 5020948032.852>
+                                      Button, 0x107e6a800, {{130.0, 675.3}, {149.7, 44.0}}, label: 'Watch Cat–camel on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5020961312.853>
+                                        Image, 0x107e6a920, {{132.0, 691.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 4826449232.1225>
+                                        StaticText, 0x107e6e680, {{130.0, 675.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021263584.1226>
+                                      Button, 0x107e6e7a0, {{130.0, 723.3}, {134.7, 44.0}}, identifier: 'demo-animation-catcamel', label: 'Show Cat–camel animation' <AX element pid: 12929, elementOrHash.elementID: 4826241520.854>
+                                        Image, 0x107e6e8c0, {{132.0, 738.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5021013232.1227>
+                                        StaticText, 0x107e6e9e0, {{130.0, 723.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 4826492912.1228>
+                                      Button, 0x107e6eb00, {{21.5, 783.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Hip-flexor stretch', value: photo <AX element pid: 12929, elementOrHash.elementID: 5021518368.855>
+                                        Image, 0x107e6ec20, {{22.0, 784.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4824754944.1229>
+                                        StaticText, 0x107e6ed40, {{33.0, 825.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5021380096.1230>
+                                      StaticText, 0x107e6ee60, {{130.0, 784.3}, {156.3, 24.0}}, label: 'Hip-flexor stretch' <AX element pid: 12929, elementOrHash.elementID: 4826445120.856>
+                                      Button, 0x107e6ef80, {{130.0, 812.3}, {149.7, 44.0}}, label: 'Watch Hip-flexor stretch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5020985088.857>
+                                        Image, 0x107e6f1e0, {{132.0, 828.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5020987408.1231>
+                                        StaticText, 0x107e6f300, {{130.0, 812.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5020984656.1232>
+                                      Button, 0x107c4f990, {{130.0, 860.3}, {134.7, 44.0}}, identifier: 'demo-animation-hipflexor', label: 'Show Hip-flexor stretch animation' <AX element pid: 12929, elementOrHash.elementID: 5020971712.858>
+                                        Image, 0x107f70390, {{132.0, 875.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5020983296.1233>
+                                        StaticText, 0x107f27360, {{130.0, 860.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5020971280.1234>
+                                      Button, 0x107f710f0, {{21.5, 920.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Glute bridge', value: photo <AX element pid: 12929, elementOrHash.elementID: 5020978752.859>
+                                        Image, 0x107f6bef0, {{22.0, 921.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4824845504.1235>
+                                        StaticText, 0x107f72770, {{33.0, 962.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5020978320.1236>
+                                      StaticText, 0x107f72890, {{130.0, 921.3}, {107.0, 24.0}}, label: 'Glute bridge' <AX element pid: 12929, elementOrHash.elementID: 5020967488.860>
+                                      Button, 0x107f729b0, {{130.0, 949.3}, {149.7, 44.0}}, label: 'Watch Glute bridge on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5020963776.861>
+                                        Image, 0x107f72ad0, {{132.0, 965.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5020968384.1237>
+                                        StaticText, 0x107f72bf0, {{130.0, 949.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5020963344.1238>
+                                      Button, 0x107f72d10, {{130.0, 997.3}, {134.7, 44.0}}, identifier: 'demo-animation-bridge', label: 'Show Glute bridge animation' <AX element pid: 12929, elementOrHash.elementID: 5021576416.862>
+                                        Image, 0x107f72e30, {{132.0, 1012.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5020965056.1239>
+                                        StaticText, 0x107f72f50, {{130.0, 997.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5020965488.1240>
+                                      Button, 0x107f73070, {{21.5, 1057.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: McGill curl-up', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5021581376.863>
+                                        Image, 0x107f73190, {{22.0, 1058.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4824822656.1241>
+                                        StaticText, 0x107f732b0, {{33.0, 1107.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5021579248.1242>
+                                      StaticText, 0x107f733d0, {{130.0, 1058.3}, {120.0, 24.0}}, label: 'McGill curl-up' <AX element pid: 12929, elementOrHash.elementID: 5021582272.864>
+                                      Button, 0x107f734f0, {{130.0, 1086.3}, {149.7, 44.0}}, label: 'Watch McGill curl-up on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021585696.865>
+                                        Image, 0x107f73610, {{132.0, 1102.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021583808.1243>
+                                        StaticText, 0x107c4fab0, {{130.0, 1086.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021585264.1244>
+                                      Button, 0x107f73730, {{130.0, 1134.3}, {134.7, 44.0}}, identifier: 'demo-animation-curlup', label: 'Show McGill curl-up animation' <AX element pid: 12929, elementOrHash.elementID: 5021588128.866>
+                                        Image, 0x107e6f420, {{132.0, 1149.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5021586592.1245>
+                                        StaticText, 0x107e6f540, {{130.0, 1134.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5021587696.1246>
+                                      Button, 0x107e6f7b0, {{21.5, 1194.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Side plank', value: photo <AX element pid: 12929, elementOrHash.elementID: 5021592608.867>
+                                        Image, 0x107e6f8d0, {{22.0, 1195.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4570663168.1247>
+                                        StaticText, 0x107c4fbd0, {{33.0, 1236.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5021591392.1248>
+                                      StaticText, 0x107e6f9f0, {{130.0, 1195.3}, {91.0, 24.0}}, label: 'Side plank' <AX element pid: 12929, elementOrHash.elementID: 5021593504.868>
+                                      Button, 0x107e6fb10, {{130.0, 1223.3}, {149.7, 44.0}}, label: 'Watch Side plank on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021596688.869>
+                                        Image, 0x107e6fc30, {{132.0, 1239.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021594800.1249>
+                                        StaticText, 0x107e6fd50, {{130.0, 1223.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021596256.1250>
+                                      Button, 0x107d3b300, {{130.0, 1271.3}, {134.7, 44.0}}, identifier: 'demo-animation-sideplank', label: 'Show Side plank animation' <AX element pid: 12929, elementOrHash.elementID: 5021599328.870>
+                                        Image, 0x107d3bd00, {{132.0, 1286.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5021597584.1251>
+                                        StaticText, 0x107e6fe70, {{130.0, 1271.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5021598016.1252>
+                                      Button, 0x107e6ff90, {{21.5, 1331.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Bird dog', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5021605312.871>
+                                        Image, 0x107e700b0, {{22.0, 1332.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4569582384.1253>
+                                        StaticText, 0x107e701d0, {{33.0, 1381.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5021603184.1254>
+                                      StaticText, 0x107e702f0, {{130.0, 1332.3}, {73.3, 24.0}}, label: 'Bird dog' <AX element pid: 12929, elementOrHash.elementID: 5021606208.872>
+                                      Button, 0x107e70410, {{130.0, 1360.3}, {149.7, 44.0}}, label: 'Watch Bird dog on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021609712.873>
+                                        Image, 0x107e70530, {{132.0, 1376.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021607824.1255>
+                                        StaticText, 0x107e70650, {{130.0, 1360.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021609280.1256>
+                                      Button, 0x107e70770, {{130.0, 1408.3}, {134.7, 44.0}}, identifier: 'demo-animation-birddog', label: 'Show Bird dog animation' <AX element pid: 12929, elementOrHash.elementID: 5021612352.874>
+                                        Image, 0x107e70890, {{132.0, 1423.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5021610608.1257>
+                                        StaticText, 0x107e709b0, {{130.0, 1408.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5021611040.1258>
+                                      Button, 0x107e70ad0, {{21.5, 1468.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: 90/90 hip switches', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5021616640.875>
+                                        Image, 0x107e70bf0, {{22.0, 1469.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4569349168.1259>
+                                        StaticText, 0x107e70d10, {{33.0, 1518.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5021614864.1260>
+                                      StaticText, 0x107e70e30, {{130.0, 1469.3}, {167.0, 24.0}}, label: '90/90 hip switches' <AX element pid: 12929, elementOrHash.elementID: 5021617536.876>
+                                      Button, 0x107e70f50, {{130.0, 1497.3}, {149.7, 44.0}}, label: 'Watch 90/90 hip switches on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021621040.877>
+                                        Image, 0x107e71070, {{132.0, 1513.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021619152.1261>
+                                        StaticText, 0x107e71190, {{130.0, 1497.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021620608.1262>
+                                      Button, 0x107e712b0, {{130.0, 1545.3}, {134.7, 44.0}}, identifier: 'demo-animation-hip9090', label: 'Show 90/90 hip switches animation' <AX element pid: 12929, elementOrHash.elementID: 5021623680.878>
+                                        Image, 0x107e713d0, {{132.0, 1560.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5021621936.1263>
+                                        StaticText, 0x107e714f0, {{130.0, 1545.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5021622368.1264>
+                                      Button, 0x107e71610, {{21.5, 1605.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Deep squat hold', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5021628928.879>
+                                        Image, 0x107e71730, {{22.0, 1606.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4824878816.1265>
+                                        StaticText, 0x107e71850, {{33.0, 1655.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5021626800.1266>
+                                      StaticText, 0x107e71970, {{130.0, 1606.3}, {141.0, 24.0}}, label: 'Deep squat hold' <AX element pid: 12929, elementOrHash.elementID: 5021629824.880>
+                                      Button, 0x107e71a90, {{130.0, 1634.3}, {149.7, 44.0}}, label: 'Watch Deep squat hold on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102390352.881>
+                                        Image, 0x107e71bb0, {{132.0, 1650.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102388464.1267>
+                                        StaticText, 0x107e71cd0, {{130.0, 1634.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102389920.1268>
+                                      Button, 0x107e71df0, {{130.0, 1682.3}, {134.7, 44.0}}, identifier: 'demo-animation-squathold', label: 'Show Deep squat hold animation' <AX element pid: 12929, elementOrHash.elementID: 5102392992.882>
+                                        Image, 0x107e71f10, {{132.0, 1697.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102391248.1269>
+                                        StaticText, 0x107c4fcf0, {{130.0, 1682.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102391680.1270>
+                                      StaticText, 0x107c50030, {{22.0, 1754.3}, {215.0, 25.3}}, label: 'Gym warm-up and cooldown' <AX element pid: 12929, elementOrHash.elementID: 5102395504.883>
+                                      Button, 0x107c50150, {{21.5, 1797.2}, {97.0, 65.3}}, label: 'Enlarge demonstration: Rower technique', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102399888.884>
+                                        Image, 0x107c4ba40, {{22.0, 1797.7}, {96.0, 64.3}} <AX element pid: 12929, elementOrHash.elementID: 4826407840.1271>
+                                        StaticText, 0x107c4bb60, {{33.0, 1839.2}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102397760.1272>
+                                      StaticText, 0x107c4bc80, {{130.0, 1797.7}, {148.3, 24.0}}, label: 'Rower technique' <AX element pid: 12929, elementOrHash.elementID: 5102400784.885>
+                                      Button, 0x107c4bda0, {{130.0, 1825.7}, {149.7, 44.0}}, label: 'Watch Rower technique on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102403104.886>
+                                        Image, 0x107c4bec0, {{132.0, 1841.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 4826346320.1273>
+                                        StaticText, 0x107c4bfe0, {{130.0, 1825.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102402000.1274>
+                                      Button, 0x107e6f660, {{130.0, 1873.7}, {134.7, 44.0}}, identifier: 'demo-animation-rower', label: 'Show Rower technique animation' <AX element pid: 12929, elementOrHash.elementID: 5102404864.887>
+                                        Image, 0x107d3b9b0, {{132.0, 1889.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102404000.1275>
+                                        StaticText, 0x107d3c3e0, {{130.0, 1873.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102404432.1276>
+                                      Button, 0x107d3c070, {{21.5, 1934.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Dowel hinge', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5102408096.888>
+                                        Image, 0x107d3c730, {{22.0, 1934.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4825174624.1277>
+                                        StaticText, 0x107d3cdf0, {{33.0, 1984.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5102408752.1278>
+                                      StaticText, 0x107d3ca90, {{130.0, 1934.7}, {106.0, 24.0}}, label: 'Dowel hinge' <AX element pid: 12929, elementOrHash.elementID: 5102411344.889>
+                                      Button, 0x107d3d4b0, {{130.0, 1962.7}, {149.7, 44.0}}, label: 'Watch Dowel hinge on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102414848.890>
+                                        Image, 0x107d3d150, {{132.0, 1978.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102412960.1279>
+                                        StaticText, 0x107d3d810, {{130.0, 1962.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102414416.1280>
+                                      Button, 0x107d3df50, {{130.0, 2010.7}, {134.7, 44.0}}, identifier: 'demo-animation-dowelhinge', label: 'Show Dowel hinge animation' <AX element pid: 12929, elementOrHash.elementID: 5102417488.891>
+                                        Image, 0x107d3dbb0, {{132.0, 2026.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102415744.1281>
+                                        StaticText, 0x107d3e2d0, {{130.0, 2010.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102416176.1282>
+                                      Button, 0x107d3e650, {{21.5, 2071.2}, {97.0, 65.3}}, label: 'Enlarge demonstration: Goblet squat', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102422736.892>
+                                        Image, 0x107f73850, {{22.0, 2071.7}, {96.0, 64.3}} <AX element pid: 12929, elementOrHash.elementID: 4825214624.1283>
+                                        StaticText, 0x107f73970, {{33.0, 2113.2}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102420608.1284>
+                                      StaticText, 0x107f73a90, {{130.0, 2071.7}, {111.3, 24.0}}, label: 'Goblet squat' <AX element pid: 12929, elementOrHash.elementID: 5102423632.893>
+                                      Button, 0x107f73bb0, {{130.0, 2099.7}, {149.7, 44.0}}, label: 'Watch Goblet squat on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102427136.894>
+                                        Image, 0x107f73cd0, {{132.0, 2115.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102425248.1285>
+                                        StaticText, 0x107f73df0, {{130.0, 2099.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102426704.1286>
+                                      Button, 0x107f73f10, {{130.0, 2147.7}, {134.7, 44.0}}, identifier: 'demo-animation-goblet', label: 'Show Goblet squat animation' <AX element pid: 12929, elementOrHash.elementID: 5102429776.895>
+                                        Image, 0x107f74030, {{132.0, 2163.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102428032.1287>
+                                        StaticText, 0x107e72030, {{130.0, 2147.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102428464.1288>
+                                      Button, 0x107e72150, {{21.5, 2208.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: Push-up', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102434368.896>
+                                        Image, 0x107d3ed60, {{22.0, 2208.7}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4825150592.1289>
+                                        StaticText, 0x107d3e9c0, {{33.0, 2249.6}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102432592.1290>
+                                      StaticText, 0x107e72270, {{130.0, 2208.7}, {73.7, 24.0}}, label: 'Push-up' <AX element pid: 12929, elementOrHash.elementID: 5102435264.897>
+                                      Button, 0x107e72390, {{130.0, 2236.7}, {149.7, 44.0}}, label: 'Watch Push-up on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102438768.898>
+                                        Image, 0x107e724b0, {{132.0, 2252.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102436880.1291>
+                                        StaticText, 0x107e725d0, {{130.0, 2236.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102438336.1292>
+                                      Button, 0x107e726f0, {{130.0, 2284.7}, {134.7, 44.0}}, identifier: 'demo-animation-pushup', label: 'Show Push-up animation' <AX element pid: 12929, elementOrHash.elementID: 5102441408.899>
+                                        Image, 0x107e72810, {{132.0, 2300.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102439664.1293>
+                                        StaticText, 0x107e72930, {{130.0, 2284.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102440096.1294>
+                                      Button, 0x107e72a50, {{21.5, 2345.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Dead hang', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5102446656.900>
+                                        Image, 0x107e72b70, {{22.0, 2345.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4824983024.1295>
+                                        StaticText, 0x107e72c90, {{33.0, 2395.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5102444528.1296>
+                                      StaticText, 0x107e72db0, {{130.0, 2345.7}, {92.0, 24.0}}, label: 'Dead hang' <AX element pid: 12929, elementOrHash.elementID: 5102447552.901>
+                                      Button, 0x107e72ed0, {{130.0, 2373.7}, {149.7, 44.0}}, label: 'Watch Dead hang on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102449520.902>
+                                        Image, 0x107e72ff0, {{132.0, 2389.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 4826419504.1297>
+                                        StaticText, 0x107e73110, {{130.0, 2373.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 4826419936.1298>
+                                      Button, 0x107e73230, {{130.0, 2421.7}, {134.7, 44.0}}, identifier: 'demo-animation-hang', label: 'Show Dead hang animation' <AX element pid: 12929, elementOrHash.elementID: 5102451280.903>
+                                        Image, 0x107e73350, {{132.0, 2437.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102450416.1299>
+                                        StaticText, 0x107d3f430, {{130.0, 2421.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102450848.1300>
+                                      Button, 0x107d3f0d0, {{21.5, 2482.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Couch stretch', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5102452976.904>
+                                        Image, 0x107d3f790, {{22.0, 2482.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4825090464.1301>
+                                        StaticText, 0x107d3fb00, {{33.0, 2532.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5102454816.1302>
+                                      StaticText, 0x107e73470, {{130.0, 2482.7}, {123.7, 24.0}}, label: 'Couch stretch' <AX element pid: 12929, elementOrHash.elementID: 5102457408.905>
+                                      Button, 0x107e73590, {{130.0, 2510.7}, {149.7, 44.0}}, label: 'Watch Couch stretch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102461376.906>
+                                        Image, 0x107e736b0, {{132.0, 2526.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102459488.1303>
+                                        StaticText, 0x107e737d0, {{130.0, 2510.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102460944.1304>
+                                      Button, 0x107e738f0, {{130.0, 2558.7}, {134.7, 44.0}}, identifier: 'demo-animation-couch', label: 'Show Couch stretch animation' <AX element pid: 12929, elementOrHash.elementID: 5102464016.907>
+                                        Image, 0x107e73a10, {{132.0, 2574.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102462272.1305>
+                                        StaticText, 0x107e73b30, {{130.0, 2558.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102462704.1306>
+                                      StaticText, 0x107d40210, {{22.0, 2630.7}, {86.7, 25.3}}, label: 'Block 1 lifts' <AX element pid: 12929, elementOrHash.elementID: 5102466688.908>
+                                      Button, 0x107c4fe10, {{21.5, 2673.5}, {97.0, 145.0}}, label: 'Enlarge demonstration: Trap-bar deadlift', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102470304.909>
+                                        Image, 0x107c4c100, {{22.0, 2674.0}, {96.0, 144.0}} <AX element pid: 12929, elementOrHash.elementID: 4570710288.1307>
+                                        StaticText, 0x107c4c220, {{33.0, 2795.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102468528.1308>
+                                      StaticText, 0x107e73c50, {{130.0, 2674.0}, {149.3, 24.0}}, label: 'Trap-bar deadlift' <AX element pid: 12929, elementOrHash.elementID: 5102471200.910>
+                                      Button, 0x107e73d70, {{130.0, 2702.0}, {149.7, 44.0}}, label: 'Watch Trap-bar deadlift on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102473600.911>
+                                        Image, 0x107c4c340, {{132.0, 2717.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021008496.1309>
+                                        StaticText, 0x107c4c460, {{130.0, 2702.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102473168.1310>
+                                      Button, 0x107c4c580, {{130.0, 2750.0}, {134.7, 44.0}}, identifier: 'demo-animation-tbdl', label: 'Show Trap-bar deadlift animation' <AX element pid: 12929, elementOrHash.elementID: 5102476240.912>
+                                        Image, 0x107c4ad80, {{132.0, 2765.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102474496.1311>
+                                        StaticText, 0x107c4aea0, {{130.0, 2750.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102474928.1312>
+                                      Button, 0x107f74150, {{21.5, 2834.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: DB bench press', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102481024.913>
+                                        Image, 0x107f74270, {{22.0, 2835.0}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4570738032.1313>
+                                        StaticText, 0x107c4afc0, {{33.0, 2875.9}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102479248.1314>
+                                      StaticText, 0x107c4b0e0, {{130.0, 2834.9}, {136.0, 24.0}}, label: 'DB bench press' <AX element pid: 12929, elementOrHash.elementID: 5102481920.914>
+                                      Button, 0x107e73e90, {{130.0, 2863.0}, {149.7, 44.0}}, label: 'Watch DB bench press on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102485424.915>
+                                        Image, 0x107f74390, {{132.0, 2878.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102483536.1315>
+                                        StaticText, 0x107c4b200, {{130.0, 2863.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102484992.1316>
+                                      Button, 0x107c4b320, {{130.0, 2911.0}, {134.7, 44.0}}, identifier: 'demo-animation-dbbench', label: 'Show DB bench press animation' <AX element pid: 12929, elementOrHash.elementID: 5102488064.916>
+                                        Image, 0x107c4b440, {{132.0, 2926.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102486320.1317>
+                                        StaticText, 0x107c4b560, {{130.0, 2911.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102486752.1318>
+                                      Button, 0x107c4b680, {{21.5, 2971.5}, {97.0, 145.0}}, label: 'Enlarge demonstration: Band-assisted pull-up', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102492848.917>
+                                        Image, 0x107c47870, {{22.0, 2972.0}, {96.0, 144.0}} <AX element pid: 12929, elementOrHash.elementID: 5017475456.1319>
+                                        StaticText, 0x107c47990, {{33.0, 3093.2}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102491072.1320>
+                                      StaticText, 0x107c47ab0, {{130.0, 2971.9}, {193.0, 24.0}}, label: 'Band-assisted pull-up' <AX element pid: 12929, elementOrHash.elementID: 5102493744.918>
+                                      Button, 0x107c47bd0, {{130.0, 3000.0}, {149.7, 44.0}}, label: 'Watch Band-assisted pull-up on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102497248.919>
+                                        Image, 0x107e73fb0, {{132.0, 3015.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102495360.1321>
+                                        StaticText, 0x107e740d0, {{130.0, 3000.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102496816.1322>
+                                      Button, 0x107e741f0, {{130.0, 3048.0}, {134.7, 44.0}}, identifier: 'demo-animation-bandpullup', label: 'Show Band-assisted pull-up animation' <AX element pid: 12929, elementOrHash.elementID: 5102499888.920>
+                                        Image, 0x107e74310, {{132.0, 3063.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102498144.1323>
+                                        StaticText, 0x107d40900, {{130.0, 3048.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102498576.1324>
+                                      Button, 0x107c47cf0, {{21.5, 3132.5}, {97.0, 64.3}}, label: 'Enlarge demonstration: Lat pulldown', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102504672.921>
+                                        Image, 0x107c47e10, {{22.0, 3133.0}, {96.0, 63.3}} <AX element pid: 12929, elementOrHash.elementID: 5017496976.1325>
+                                        StaticText, 0x107c47f30, {{33.0, 3173.8}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102502896.1326>
+                                      StaticText, 0x107c48050, {{130.0, 3132.9}, {113.0, 24.0}}, label: 'Lat pulldown' <AX element pid: 12929, elementOrHash.elementID: 5102505568.922>
+                                      Button, 0x107c48170, {{130.0, 3161.0}, {149.7, 44.0}}, label: 'Watch Lat pulldown on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102507888.923>
+                                        Image, 0x107c48290, {{132.0, 3176.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021013664.1327>
+                                        StaticText, 0x107c483b0, {{130.0, 3161.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102506784.1328>
+                                      Button, 0x107e74430, {{130.0, 3209.0}, {134.7, 44.0}}, identifier: 'demo-animation-pulldown', label: 'Show Lat pulldown animation' <AX element pid: 12929, elementOrHash.elementID: 5102509648.924>
+                                        Image, 0x107e74550, {{132.0, 3224.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102508784.1329>
+                                        StaticText, 0x107e74670, {{130.0, 3209.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102509216.1330>
+                                      Button, 0x107e74790, {{21.5, 3269.5}, {97.0, 64.3}}, label: 'Enlarge demonstration: Pull-up / chin-up', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102512880.925>
+                                        Image, 0x107e748b0, {{22.0, 3270.0}, {96.0, 63.3}} <AX element pid: 12929, elementOrHash.elementID: 5017523760.1331>
+                                        StaticText, 0x107e749d0, {{33.0, 3310.8}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102513536.1332>
+                                      StaticText, 0x107e74af0, {{130.0, 3269.9}, {147.0, 24.0}}, label: 'Pull-up / chin-up' <AX element pid: 12929, elementOrHash.elementID: 5102516128.926>
+                                      Button, 0x107d40590, {{130.0, 3298.0}, {149.7, 44.0}}, label: 'Watch Pull-up / chin-up on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102518096.927>
+                                        Image, 0x107d3fe80, {{132.0, 3313.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021017200.1333>
+                                        StaticText, 0x107d40c80, {{130.0, 3298.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021017632.1334>
+                                      Button, 0x107d41000, {{130.0, 3346.0}, {134.7, 44.0}}, identifier: 'demo-animation-pullup', label: 'Show Pull-up / chin-up animation' <AX element pid: 12929, elementOrHash.elementID: 5102519856.928>
+                                        Image, 0x107d41370, {{132.0, 3361.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102518992.1335>
+                                        StaticText, 0x107e74c10, {{130.0, 3346.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102519424.1336>
+                                      Button, 0x107e74d30, {{21.5, 3406.5}, {97.0, 65.0}}, label: 'Enlarge demonstration: Goblet squat', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102523696.929>
+                                        Image, 0x107e74e50, {{22.0, 3407.0}, {96.0, 64.0}} <AX element pid: 12929, elementOrHash.elementID: 5017533200.1337>
+                                        StaticText, 0x107c484d0, {{33.0, 3448.4}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102524352.1338>
+                                      StaticText, 0x107c485f0, {{130.0, 3406.9}, {111.3, 24.0}}, label: 'Goblet squat' <AX element pid: 12929, elementOrHash.elementID: 5102526944.930>
+                                      Button, 0x107f744b0, {{130.0, 3435.0}, {149.7, 44.0}}, label: 'Watch Goblet squat on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102529696.931>
+                                        Image, 0x107f745d0, {{132.0, 3450.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021022720.1339>
+                                        StaticText, 0x107f746f0, {{130.0, 3435.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021021328.1340>
+                                      Button, 0x107f74810, {{130.0, 3483.0}, {134.7, 44.0}}, identifier: 'demo-animation-goblet', label: 'Show Goblet squat animation' <AX element pid: 12929, elementOrHash.elementID: 5102531456.932>
+                                        Image, 0x107f74930, {{132.0, 3498.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102530592.1341>
+                                        StaticText, 0x107f74a50, {{130.0, 3483.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102531024.1342>
+                                      Button, 0x107f74b70, {{21.5, 3543.5}, {97.0, 64.3}}, label: 'Enlarge demonstration: Farmer carry', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102535296.933>
+                                        Image, 0x107f74c90, {{22.0, 3544.0}, {96.0, 63.3}} <AX element pid: 12929, elementOrHash.elementID: 5017539216.1343>
+                                        StaticText, 0x107f74db0, {{33.0, 3584.8}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102535952.1344>
+                                      StaticText, 0x107f74ed0, {{130.0, 3543.9}, {113.7, 24.0}}, label: 'Farmer carry' <AX element pid: 12929, elementOrHash.elementID: 5102538544.934>
+                                      Button, 0x107f74ff0, {{130.0, 3572.0}, {149.7, 44.0}}, label: 'Watch Farmer carry on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102541408.935>
+                                        Image, 0x107f75110, {{132.0, 3587.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021029312.1345>
+                                        StaticText, 0x107f75230, {{130.0, 3572.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102540976.1346>
+                                      Button, 0x107f75350, {{130.0, 3620.0}, {134.7, 44.0}}, identifier: 'demo-animation-farmer', label: 'Show Farmer carry animation' <AX element pid: 12929, elementOrHash.elementID: 5102544048.936>
+                                        Image, 0x107f75470, {{132.0, 3635.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102542304.1347>
+                                        StaticText, 0x107f75590, {{130.0, 3620.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102542736.1348>
+                                      Button, 0x107f756b0, {{21.5, 3680.5}, {97.0, 64.3}}, label: 'Enlarge demonstration: DB curl', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102549488.937>
+                                        Image, 0x107f757d0, {{22.0, 3681.0}, {96.0, 63.3}} <AX element pid: 12929, elementOrHash.elementID: 5017551536.1349>
+                                        StaticText, 0x107f758f0, {{33.0, 3721.8}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102547360.1350>
+                                      StaticText, 0x107f75a10, {{130.0, 3680.9}, {62.7, 24.0}}, label: 'DB curl' <AX element pid: 12929, elementOrHash.elementID: 5102550384.938>
+                                      Button, 0x107f75b30, {{130.0, 3709.0}, {149.7, 44.0}}, label: 'Watch DB curl on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102552784.939>
+                                        Image, 0x107f75c50, {{132.0, 3724.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021037088.1351>
+                                        StaticText, 0x107f75d70, {{130.0, 3709.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102552352.1352>
+                                      Button, 0x107f75e90, {{130.0, 3757.0}, {134.7, 44.0}}, identifier: 'demo-animation-dbcurl', label: 'Show DB curl animation' <AX element pid: 12929, elementOrHash.elementID: 5102555424.940>
+                                        Image, 0x107f75fb0, {{132.0, 3772.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102553680.1353>
+                                        StaticText, 0x107f760d0, {{130.0, 3757.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102554112.1354>
+                                      Button, 0x107f761f0, {{21.5, 3817.5}, {97.0, 64.3}}, label: 'Enlarge demonstration: Lateral raise', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102560256.941>
+                                        Image, 0x107f76310, {{22.0, 3818.0}, {96.0, 63.3}} <AX element pid: 12929, elementOrHash.elementID: 4826460784.1355>
+                                        StaticText, 0x107f76430, {{33.0, 3858.8}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102558128.1356>
+                                      StaticText, 0x107f76550, {{130.0, 3817.9}, {110.3, 24.0}}, label: 'Lateral raise' <AX element pid: 12929, elementOrHash.elementID: 5102561152.942>
+                                      Button, 0x107f76670, {{130.0, 3846.0}, {149.7, 44.0}}, label: 'Watch Lateral raise on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102563552.943>
+                                        Image, 0x107f76790, {{132.0, 3861.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021043344.1357>
+                                        StaticText, 0x107f768b0, {{130.0, 3846.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102563120.1358>
+                                      Button, 0x107f769d0, {{130.0, 3894.0}, {134.7, 44.0}}, identifier: 'demo-animation-latraise', label: 'Show Lateral raise animation' <AX element pid: 12929, elementOrHash.elementID: 5102566192.944>
+                                        Image, 0x107f76af0, {{132.0, 3909.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102564448.1359>
+                                        StaticText, 0x107f76c10, {{130.0, 3894.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102564880.1360>
+                                      StaticText, 0x107c48710, {{22.0, 3965.9}, {90.0, 25.3}}, label: 'Block 2 lifts' <AX element pid: 12929, elementOrHash.elementID: 5102465984.945>
+                                      Button, 0x107f76d30, {{21.5, 4008.8}, {97.0, 144.7}}, label: 'Enlarge demonstration: Trap-bar deadlift', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102572240.946>
+                                        Image, 0x107f76e50, {{22.0, 4009.3}, {96.0, 143.7}} <AX element pid: 12929, elementOrHash.elementID: 5017577408.1361>
+                                        StaticText, 0x107f76f70, {{33.0, 4130.5}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102570112.1362>
+                                      StaticText, 0x107f77090, {{130.0, 4009.2}, {149.3, 24.0}}, label: 'Trap-bar deadlift' <AX element pid: 12929, elementOrHash.elementID: 5102573136.947>
+                                      Button, 0x107f771b0, {{130.0, 4037.3}, {149.7, 44.0}}, label: 'Watch Trap-bar deadlift on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102575536.948>
+                                        Image, 0x107f772d0, {{132.0, 4053.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021049600.1363>
+                                        StaticText, 0x107f773f0, {{130.0, 4037.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102575104.1364>
+                                      Button, 0x107d416f0, {{130.0, 4085.3}, {134.7, 44.0}}, identifier: 'demo-animation-tbdl', label: 'Show Trap-bar deadlift animation' <AX element pid: 12929, elementOrHash.elementID: 5102578176.949>
+                                        Image, 0x107f77510, {{132.0, 4100.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102576432.1365>
+                                        StaticText, 0x107f77630, {{130.0, 4085.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102576864.1366>
+                                      Button, 0x107f77750, {{21.5, 4169.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Incline DB press', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102583008.950>
+                                        Image, 0x107f77870, {{22.0, 4170.0}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4569037872.1367>
+                                        StaticText, 0x107f77990, {{33.0, 4211.1}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102580880.1368>
+                                      StaticText, 0x107f77ab0, {{130.0, 4170.1}, {140.0, 24.0}}, label: 'Incline DB press' <AX element pid: 12929, elementOrHash.elementID: 5102583904.951>
+                                      Button, 0x107c48830, {{130.0, 4198.0}, {149.7, 44.0}}, label: 'Watch Incline DB press on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102586304.952>
+                                        Image, 0x107c48950, {{132.0, 4214.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021057024.1369>
+                                        StaticText, 0x107c48a70, {{130.0, 4198.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102585872.1370>
+                                      Button, 0x107c48b90, {{130.0, 4246.0}, {134.7, 44.0}}, identifier: 'demo-animation-inclinedb', label: 'Show Incline DB press animation' <AX element pid: 12929, elementOrHash.elementID: 5102588944.953>
+                                        Image, 0x107c48cb0, {{132.0, 4261.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102587200.1371>
+                                        StaticText, 0x107c48dd0, {{130.0, 4246.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102587632.1372>
+                                      Button, 0x107c48ef0, {{21.5, 4306.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Chest-supported row', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102593776.954>
+                                        Image, 0x107c49010, {{22.0, 4307.0}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4569621072.1373>
+                                        StaticText, 0x107c49130, {{33.0, 4348.1}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102591648.1374>
+                                      StaticText, 0x107e74f70, {{130.0, 4307.1}, {187.3, 24.0}}, label: 'Chest-supported row' <AX element pid: 12929, elementOrHash.elementID: 5102594672.955>
+                                      Button, 0x107e75090, {{130.0, 4335.0}, {149.7, 44.0}}, label: 'Watch Chest-supported row on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102597072.956>
+                                        Image, 0x107e751b0, {{132.0, 4351.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021063744.1375>
+                                        StaticText, 0x107e752d0, {{130.0, 4335.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102596640.1376>
+                                      Button, 0x107e753f0, {{130.0, 4383.0}, {134.7, 44.0}}, identifier: 'demo-animation-csrow', label: 'Show Chest-supported row animation' <AX element pid: 12929, elementOrHash.elementID: 5102599712.957>
+                                        Image, 0x107e75510, {{132.0, 4398.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102597968.1377>
+                                        StaticText, 0x107e75630, {{130.0, 4383.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102598400.1378>
+                                      Button, 0x107e75750, {{21.5, 4443.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Barbell row', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102604544.958>
+                                        Image, 0x107e75870, {{22.0, 4444.0}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4569638560.1379>
+                                        StaticText, 0x107c49250, {{33.0, 4485.1}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102602416.1380>
+                                      StaticText, 0x107e75990, {{130.0, 4444.1}, {99.0, 24.0}}, label: 'Barbell row' <AX element pid: 12929, elementOrHash.elementID: 5102605440.959>
+                                      Button, 0x107f77bd0, {{130.0, 4472.0}, {149.7, 44.0}}, label: 'Watch Barbell row on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102607760.960>
+                                        Image, 0x107c49370, {{132.0, 4488.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021071712.1381>
+                                        StaticText, 0x107c49490, {{130.0, 4472.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102606656.1382>
+                                      Button, 0x107c495b0, {{130.0, 4520.0}, {134.7, 44.0}}, identifier: 'demo-animation-bbrow', label: 'Show Barbell row animation' <AX element pid: 12929, elementOrHash.elementID: 5102609520.961>
+                                        Image, 0x107c496d0, {{132.0, 4535.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102608656.1383>
+                                        StaticText, 0x107f77cf0, {{130.0, 4520.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102609088.1384>
+                                      Button, 0x107f77e10, {{21.5, 4580.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Front squat', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102615664.962>
+                                        Image, 0x107f77f30, {{22.0, 4581.0}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4569658016.1385>
+                                        StaticText, 0x107f78050, {{33.0, 4622.1}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102613536.1386>
+                                      StaticText, 0x107f78170, {{130.0, 4581.1}, {101.3, 24.0}}, label: 'Front squat' <AX element pid: 12929, elementOrHash.elementID: 5102616560.963>
+                                      Button, 0x107f78290, {{130.0, 4609.0}, {149.7, 44.0}}, label: 'Watch Front squat on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102618960.964>
+                                        Image, 0x107c497f0, {{132.0, 4625.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021077616.1387>
+                                        StaticText, 0x107d41a90, {{130.0, 4609.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102618528.1388>
+                                      Button, 0x107d41de0, {{130.0, 4657.0}, {134.7, 44.0}}, identifier: 'demo-animation-frontsquat', label: 'Show Front squat animation' <AX element pid: 12929, elementOrHash.elementID: 5102621600.965>
+                                        Image, 0x107f783b0, {{132.0, 4672.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102619856.1389>
+                                        StaticText, 0x107d42140, {{130.0, 4657.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102620288.1390>
+                                      Button, 0x107d424c0, {{21.5, 4717.5}, {97.0, 73.0}}, label: 'Enlarge demonstration: Suitcase carry', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5102625776.966>
+                                        Image, 0x107d42830, {{22.0, 4718.0}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4826506368.1391>
+                                        StaticText, 0x107d42b90, {{33.0, 4767.5}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5102624000.1392>
+                                      StaticText, 0x107d42ef0, {{130.0, 4718.1}, {127.0, 24.0}}, label: 'Suitcase carry' <AX element pid: 12929, elementOrHash.elementID: 5102626672.967>
+                                      Button, 0x107d43240, {{130.0, 4746.0}, {149.7, 44.0}}, label: 'Watch Suitcase carry on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102630176.968>
+                                        Image, 0x107d435c0, {{132.0, 4762.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102628288.1393>
+                                        StaticText, 0x107d43920, {{130.0, 4746.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102629744.1394>
+                                      Button, 0x107d43c80, {{130.0, 4794.0}, {134.7, 44.0}}, identifier: 'demo-animation-suitcase', label: 'Show Suitcase carry animation' <AX element pid: 12929, elementOrHash.elementID: 5102632816.969>
+                                        Image, 0x107d43fe0, {{132.0, 4809.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102631072.1395>
+                                        StaticText, 0x107d44330, {{130.0, 4794.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102631504.1396>
+                                      Button, 0x107d44e30, {{21.5, 4854.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Hammer curl', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102637600.970>
+                                        Image, 0x107d451b0, {{22.0, 4855.0}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4824916368.1397>
+                                        StaticText, 0x107d45500, {{33.0, 4896.1}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102635824.1398>
+                                      StaticText, 0x107d45860, {{130.0, 4855.1}, {112.7, 24.0}}, label: 'Hammer curl' <AX element pid: 12929, elementOrHash.elementID: 5102638496.971>
+                                      Button, 0x107d45bd0, {{130.0, 4883.0}, {149.7, 44.0}}, label: 'Watch Hammer curl on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102642000.972>
+                                        Image, 0x107d45f40, {{132.0, 4899.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102640112.1399>
+                                        StaticText, 0x107d462a0, {{130.0, 4883.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102641568.1400>
+                                      Button, 0x107d46600, {{130.0, 4931.0}, {134.7, 44.0}}, identifier: 'demo-animation-hammer', label: 'Show Hammer curl animation' <AX element pid: 12929, elementOrHash.elementID: 5102644640.973>
+                                        Image, 0x107d47110, {{132.0, 4946.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102642896.1401>
+                                        StaticText, 0x107d47490, {{130.0, 4931.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102643328.1402>
+                                      Button, 0x107f784d0, {{21.5, 4991.5}, {97.0, 73.0}}, label: 'Enlarge demonstration: Cable lateral raise', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5102649424.974>
+                                        Image, 0x107d47800, {{22.0, 4992.0}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4824945312.1403>
+                                        StaticText, 0x107d47b70, {{33.0, 5041.5}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5102647648.1404>
+                                      StaticText, 0x107d47ef0, {{130.0, 4992.1}, {157.0, 24.0}}, label: 'Cable lateral raise' <AX element pid: 12929, elementOrHash.elementID: 5102650320.975>
+                                      Button, 0x107d48290, {{130.0, 5020.0}, {149.7, 44.0}}, label: 'Watch Cable lateral raise on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102653824.976>
+                                        Image, 0x107d48630, {{132.0, 5036.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102651936.1405>
+                                        StaticText, 0x107d489b0, {{130.0, 5020.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102653392.1406>
+                                      Button, 0x107d48d00, {{130.0, 5068.0}, {134.7, 44.0}}, identifier: 'demo-animation-cablelat', label: 'Show Cable lateral raise animation' <AX element pid: 12929, elementOrHash.elementID: 5102656464.977>
+                                        Image, 0x107d49070, {{132.0, 5083.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102654720.1407>
+                                        StaticText, 0x107e75ab0, {{130.0, 5068.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102655152.1408>
+                                      StaticText, 0x107e75bd0, {{22.0, 5140.1}, {188.3, 25.3}}, label: 'Block 3 lifts, and Stage 4' <AX element pid: 12929, elementOrHash.elementID: 5102658432.978>
+                                      Button, 0x107e75cf0, {{21.5, 5182.8}, {97.0, 145.0}}, label: 'Enlarge demonstration: Trap-bar deadlift', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102662352.979>
+                                        Image, 0x107f785f0, {{22.0, 5183.3}, {96.0, 144.0}} <AX element pid: 12929, elementOrHash.elementID: 4569665344.1409>
+                                        StaticText, 0x107f78710, {{33.0, 5304.7}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102660576.1410>
+                                      StaticText, 0x107c49910, {{130.0, 5183.5}, {149.3, 24.0}}, label: 'Trap-bar deadlift' <AX element pid: 12929, elementOrHash.elementID: 5102663248.980>
+                                      Button, 0x107c49a30, {{130.0, 5211.3}, {149.7, 44.0}}, label: 'Watch Trap-bar deadlift on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102666752.981>
+                                        Image, 0x107c49b50, {{132.0, 5227.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102664864.1411>
+                                        StaticText, 0x107c49c70, {{130.0, 5211.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102666320.1412>
+                                      Button, 0x107c49d90, {{130.0, 5259.3}, {134.7, 44.0}}, identifier: 'demo-animation-tbdl', label: 'Show Trap-bar deadlift animation' <AX element pid: 12929, elementOrHash.elementID: 5102669392.982>
+                                        Image, 0x107c49eb0, {{132.0, 5275.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102667648.1413>
+                                        StaticText, 0x107c49fd0, {{130.0, 5259.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102668080.1414>
+                                      Button, 0x107c4a0f0, {{21.5, 5343.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Landmine press', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5102674176.983>
+                                        Image, 0x107c4a210, {{22.0, 5344.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4825046880.1415>
+                                        StaticText, 0x107c4a330, {{33.0, 5393.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5102672400.1416>
+                                      StaticText, 0x107c4a450, {{130.0, 5344.4}, {140.0, 24.0}}, label: 'Landmine press' <AX element pid: 12929, elementOrHash.elementID: 5102675072.984>
+                                      Button, 0x107d493f0, {{130.0, 5372.3}, {149.7, 44.0}}, label: 'Watch Landmine press on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102678576.985>
+                                        Image, 0x107d49770, {{132.0, 5388.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102676688.1417>
+                                        StaticText, 0x107d49ac0, {{130.0, 5372.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102678144.1418>
+                                      Button, 0x107d49e20, {{130.0, 5420.3}, {134.7, 44.0}}, identifier: 'demo-animation-landmine', label: 'Show Landmine press animation' <AX element pid: 12929, elementOrHash.elementID: 5102681216.986>
+                                        Image, 0x107d4a1b0, {{132.0, 5435.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102679472.1419>
+                                        StaticText, 0x107d4a520, {{130.0, 5420.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102679904.1420>
+                                      Button, 0x107d4a880, {{21.5, 5480.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: DB overhead press', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102686000.987>
+                                        Image, 0x107d4abc0, {{22.0, 5481.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5017628992.1421>
+                                        StaticText, 0x107c4a570, {{33.0, 5522.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102684224.1422>
+                                      StaticText, 0x107e75e10, {{130.0, 5481.4}, {163.3, 24.0}}, label: 'DB overhead press' <AX element pid: 12929, elementOrHash.elementID: 5102686896.988>
+                                      Button, 0x107c4a690, {{130.0, 5509.3}, {149.7, 44.0}}, label: 'Watch DB overhead press on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102690400.989>
+                                        Image, 0x107c4a7b0, {{132.0, 5525.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102688512.1423>
+                                        StaticText, 0x107e75f30, {{130.0, 5509.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102689968.1424>
+                                      Button, 0x107d4af30, {{130.0, 5557.3}, {134.7, 44.0}}, identifier: 'demo-animation-dbohp', label: 'Show DB overhead press animation' <AX element pid: 12929, elementOrHash.elementID: 5102693040.990>
+                                        Image, 0x107d4b280, {{132.0, 5572.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102691296.1425>
+                                        StaticText, 0x107d4b5d0, {{130.0, 5557.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102691728.1426>
+                                      Button, 0x107c4a8d0, {{21.5, 5617.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Pull-up / chin-up', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102697824.991>
+                                        Image, 0x107c4a9f0, {{22.0, 5618.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4825242016.1427>
+                                        StaticText, 0x107c504e0, {{33.0, 5659.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102696048.1428>
+                                      StaticText, 0x107c50600, {{130.0, 5618.4}, {147.0, 24.0}}, label: 'Pull-up / chin-up' <AX element pid: 12929, elementOrHash.elementID: 5102698720.992>
+                                      Button, 0x107c50720, {{130.0, 5646.3}, {149.7, 44.0}}, label: 'Watch Pull-up / chin-up on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102702224.993>
+                                        Image, 0x107c50840, {{132.0, 5662.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102700336.1429>
+                                        StaticText, 0x107c50960, {{130.0, 5646.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102701792.1430>
+                                      Button, 0x107c50a80, {{130.0, 5694.3}, {134.7, 44.0}}, identifier: 'demo-animation-pullup', label: 'Show Pull-up / chin-up animation' <AX element pid: 12929, elementOrHash.elementID: 5102704864.994>
+                                        Image, 0x107c50ba0, {{132.0, 5709.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102703120.1431>
+                                        StaticText, 0x107c50cc0, {{130.0, 5694.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102703552.1432>
+                                      Button, 0x107d4b920, {{21.5, 5754.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Back squat', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102709648.995>
+                                        Image, 0x107d4bc80, {{22.0, 5755.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4825247632.1433>
+                                        StaticText, 0x107d4bfe0, {{33.0, 5796.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102707872.1434>
+                                      StaticText, 0x107d4c360, {{130.0, 5755.4}, {97.7, 24.0}}, label: 'Back squat' <AX element pid: 12929, elementOrHash.elementID: 5102710544.996>
+                                      Button, 0x107c50de0, {{130.0, 5783.3}, {149.7, 44.0}}, label: 'Watch Back squat on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102714048.997>
+                                        Image, 0x107c50f00, {{132.0, 5799.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102712160.1435>
+                                        StaticText, 0x107c51020, {{130.0, 5783.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102713616.1436>
+                                      Button, 0x107c51140, {{130.0, 5831.3}, {134.7, 44.0}}, identifier: 'demo-animation-backsquat', label: 'Show Back squat animation' <AX element pid: 12929, elementOrHash.elementID: 5102716688.998>
+                                        Image, 0x107c51260, {{132.0, 5846.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102714944.1437>
+                                        StaticText, 0x107c51380, {{130.0, 5831.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102715376.1438>
+                                      Button, 0x107c514a0, {{21.5, 5891.8}, {97.0, 145.0}}, label: 'Enlarge demonstration: Bulgarian split squat', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102721328.999>
+                                        Image, 0x107c515c0, {{22.0, 5892.3}, {96.0, 144.0}} <AX element pid: 12929, elementOrHash.elementID: 4825279056.1439>
+                                        StaticText, 0x107c516e0, {{33.0, 6013.6}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102719552.1440>
+                                      StaticText, 0x107d4c6f0, {{130.0, 5892.4}, {179.7, 24.0}}, label: 'Bulgarian split squat' <AX element pid: 12929, elementOrHash.elementID: 5102722224.1000>
+                                      Button, 0x107d4ca50, {{130.0, 5920.3}, {149.7, 44.0}}, label: 'Watch Bulgarian split squat on YouTube' <AX element pid: 12929, elementOrHash.elementID: 4824818944.1001>
+                                        Image, 0x107d4cdf0, {{132.0, 5936.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5099613824.1441>
+                                        StaticText, 0x107d4d140, {{130.0, 5920.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5021886640.1442>
+                                      Button, 0x107d4d4d0, {{130.0, 5968.3}, {134.7, 44.0}}, identifier: 'demo-animation-bss', label: 'Show Bulgarian split squat animation' <AX element pid: 12929, elementOrHash.elementID: 5021897712.1002>
+                                        Image, 0x107d4d850, {{132.0, 5983.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5021910000.1443>
+                                        StaticText, 0x107d4dba0, {{130.0, 5968.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5021729024.1444>
+                                      Button, 0x107d4df40, {{21.5, 6052.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Sled push', value: photo <AX element pid: 12929, elementOrHash.elementID: 5021905360.1003>
+                                        Image, 0x107d4e2c0, {{22.0, 6053.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4826202320.1445>
+                                        StaticText, 0x107d4e610, {{33.0, 6094.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5021926512.1446>
+                                      StaticText, 0x107d4e970, {{130.0, 6053.3}, {85.7, 24.0}}, label: 'Sled push' <AX element pid: 12929, elementOrHash.elementID: 5021918704.1004>
+                                      Button, 0x107d4ecf0, {{130.0, 6081.3}, {149.7, 44.0}}, label: 'Watch Sled push on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5020175920.1005>
+                                        Image, 0x107d4f050, {{132.0, 6097.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 4569630304.1447>
+                                        StaticText, 0x107d4f3a0, {{130.0, 6081.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5019558416.1448>
+                                      Button, 0x107d4f700, {{130.0, 6129.3}, {134.7, 44.0}}, identifier: 'demo-animation-sled', label: 'Show Sled push animation' <AX element pid: 12929, elementOrHash.elementID: 5020269936.1006>
+                                        Image, 0x107d4fa80, {{132.0, 6144.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5019622480.1449>
+                                        StaticText, 0x107d4fe00, {{130.0, 6129.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100412000.1450>
+                                      Button, 0x107e76050, {{21.5, 6189.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: EZ-bar curl', value: photo <AX element pid: 12929, elementOrHash.elementID: 5020261520.1007>
+                                        Image, 0x107c51800, {{22.0, 6190.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4825309024.1451>
+                                        StaticText, 0x107c51920, {{33.0, 6231.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5100454112.1452>
+                                      StaticText, 0x107c51a40, {{130.0, 6190.3}, {98.0, 24.0}}, label: 'EZ-bar curl' <AX element pid: 12929, elementOrHash.elementID: 5020254000.1008>
+                                      Button, 0x107f78830, {{130.0, 6218.3}, {149.7, 44.0}}, label: 'Watch EZ-bar curl on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5020240736.1009>
+                                        Image, 0x107e76170, {{132.0, 6234.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5020247152.1453>
+                                        StaticText, 0x107d50170, {{130.0, 6218.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5020240304.1454>
+                                      Button, 0x107d504e0, {{130.0, 6266.3}, {134.7, 44.0}}, identifier: 'demo-animation-ezcurl', label: 'Show EZ-bar curl animation' <AX element pid: 12929, elementOrHash.elementID: 5100406656.1010>
+                                        Image, 0x107d50840, {{132.0, 6281.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5020234784.1455>
+                                        StaticText, 0x107d50ba0, {{130.0, 6266.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100348640.1456>
+                                      Button, 0x107d50f00, {{21.5, 6326.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Y-raise', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5100468128.1011>
+                                        Image, 0x107d51280, {{22.0, 6327.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4569692400.1457>
+                                        StaticText, 0x107d51600, {{33.0, 6376.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5100466352.1458>
+                                      StaticText, 0x107d51990, {{130.0, 6327.3}, {62.3, 24.0}}, label: 'Y-raise' <AX element pid: 12929, elementOrHash.elementID: 5100469024.1012>
+                                      Button, 0x107d51ce0, {{130.0, 6355.3}, {149.7, 44.0}}, label: 'Watch Y-raise on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100471456.1013>
+                                        Image, 0x107d52070, {{132.0, 6371.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5100469920.1459>
+                                        StaticText, 0x107e76290, {{130.0, 6355.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100471024.1460>
+                                      Button, 0x107e763b0, {{130.0, 6403.3}, {134.7, 44.0}}, identifier: 'demo-animation-yraise', label: 'Show Y-raise animation' <AX element pid: 12929, elementOrHash.elementID: 5100473888.1014>
+                                        Image, 0x107e764d0, {{132.0, 6418.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100472352.1461>
+                                        StaticText, 0x107f78950, {{130.0, 6403.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100473456.1462>
+                                      Button, 0x107c51b60, {{21.5, 6463.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: DB RDL', value: photo <AX element pid: 12929, elementOrHash.elementID: 5100479392.1015>
+                                        Image, 0x107c51c80, {{22.0, 6464.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5019576240.1463>
+                                        StaticText, 0x107c51da0, {{33.0, 6505.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5100477264.1464>
+                                      StaticText, 0x107d523e0, {{130.0, 6464.3}, {65.0, 24.0}}, label: 'DB RDL' <AX element pid: 12929, elementOrHash.elementID: 5100480288.1016>
+                                      Button, 0x107d52750, {{130.0, 6492.3}, {149.7, 44.0}}, label: 'Watch DB RDL on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100483712.1017>
+                                        Image, 0x107d52a90, {{132.0, 6508.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5100481824.1465>
+                                        StaticText, 0x107d52e00, {{130.0, 6492.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100483280.1466>
+                                      Button, 0x107d53170, {{130.0, 6540.3}, {134.7, 44.0}}, identifier: 'demo-animation-rdl', label: 'Show DB RDL animation' <AX element pid: 12929, elementOrHash.elementID: 5100486144.1018>
+                                        Image, 0x107d534e0, {{132.0, 6555.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100484608.1467>
+                                        StaticText, 0x107c51ec0, {{130.0, 6540.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100485712.1468>
+                                      StaticText, 0x107f78a70, {{22.0, 6612.3}, {68.7, 25.3}}, label: 'Run days' <AX element pid: 12929, elementOrHash.elementID: 5100487712.1019>
+                                      Button, 0x107f78b90, {{21.5, 6655.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Leg swings', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5100492208.1020>
+                                        Image, 0x107f78cb0, {{22.0, 6655.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4826123072.1469>
+                                        StaticText, 0x107f78dd0, {{33.0, 6705.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5100490080.1470>
+                                      StaticText, 0x107f78ef0, {{130.0, 6655.6}, {98.7, 24.0}}, label: 'Leg swings' <AX element pid: 12929, elementOrHash.elementID: 5100493104.1021>
+                                      Button, 0x107f79010, {{130.0, 6683.7}, {149.7, 44.0}}, label: 'Watch Leg swings on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100496528.1022>
+                                        Image, 0x107f79130, {{132.0, 6699.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5100494640.1471>
+                                        StaticText, 0x107f79250, {{130.0, 6683.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100496096.1472>
+                                      Button, 0x107c51fe0, {{130.0, 6731.7}, {134.7, 44.0}}, identifier: 'demo-animation-legswing', label: 'Show Leg swings animation' <AX element pid: 12929, elementOrHash.elementID: 5100498960.1023>
+                                        Image, 0x107c52100, {{132.0, 6747.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100497424.1473>
+                                        StaticText, 0x107c52220, {{130.0, 6731.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100498528.1474>
+                                      Button, 0x107c52340, {{21.5, 6792.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Ankle rocks', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5100503920.1024>
+                                        Image, 0x107c52460, {{22.0, 6792.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4826089168.1475>
+                                        StaticText, 0x107c52580, {{33.0, 6842.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5100501792.1476>
+                                      StaticText, 0x107c526a0, {{130.0, 6792.6}, {103.3, 24.0}}, label: 'Ankle rocks' <AX element pid: 12929, elementOrHash.elementID: 5100504816.1025>
+                                      Button, 0x107c527c0, {{130.0, 6820.7}, {149.7, 44.0}}, label: 'Watch Ankle rocks on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100507488.1026>
+                                        Image, 0x107c528e0, {{132.0, 6836.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5020273424.1477>
+                                        StaticText, 0x107c52a00, {{130.0, 6820.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100507056.1478>
+                                      Button, 0x107c52b20, {{130.0, 6868.7}, {134.7, 44.0}}, identifier: 'demo-animation-anklerock', label: 'Show Ankle rocks animation' <AX element pid: 12929, elementOrHash.elementID: 5100509920.1027>
+                                        Image, 0x107c52c40, {{132.0, 6884.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100508384.1479>
+                                        StaticText, 0x107c52d60, {{130.0, 6868.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100509488.1480>
+                                      Button, 0x107d53840, {{21.5, 6929.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: Straight-knee calf raise', value: photo <AX element pid: 12929, elementOrHash.elementID: 5100514656.1028>
+                                        Image, 0x107d53b90, {{22.0, 6929.7}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5019585280.1481>
+                                        StaticText, 0x107c52e80, {{33.0, 6970.6}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5100512528.1482>
+                                      StaticText, 0x107c52fa0, {{130.0, 6929.6}, {207.7, 24.0}}, label: 'Straight-knee calf raise' <AX element pid: 12929, elementOrHash.elementID: 5100515552.1029>
+                                      Button, 0x107f79370, {{130.0, 6957.7}, {149.7, 44.0}}, label: 'Watch Straight-knee calf raise on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100518976.1030>
+                                        Image, 0x107f79490, {{132.0, 6973.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5100517088.1483>
+                                        StaticText, 0x107f795b0, {{130.0, 6957.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100518544.1484>
+                                      Button, 0x107f796d0, {{130.0, 7005.7}, {134.7, 44.0}}, identifier: 'demo-animation-calfraise', label: 'Show Straight-knee calf raise animation' <AX element pid: 12929, elementOrHash.elementID: 5100521408.1031>
+                                        Image, 0x107d53ef0, {{132.0, 7021.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100519872.1485>
+                                        StaticText, 0x107d54250, {{130.0, 7005.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100520976.1486>
+                                      Button, 0x107d545e0, {{21.5, 7066.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: Bent-knee calf raise', value: photo <AX element pid: 12929, elementOrHash.elementID: 5100526144.1032>
+                                        Image, 0x107d54930, {{22.0, 7066.7}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4825326224.1487>
+                                        StaticText, 0x107d54cb0, {{33.0, 7107.6}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5100524016.1488>
+                                      StaticText, 0x107d55030, {{130.0, 7066.6}, {177.7, 24.0}}, label: 'Bent-knee calf raise' <AX element pid: 12929, elementOrHash.elementID: 5100527040.1033>
+                                      Button, 0x107c530c0, {{130.0, 7094.7}, {149.7, 44.0}}, label: 'Watch Bent-knee calf raise on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100530464.1034>
+                                        Image, 0x107c531e0, {{132.0, 7110.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5100528576.1489>
+                                        StaticText, 0x107c53300, {{130.0, 7094.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100530032.1490>
+                                      Button, 0x107e765f0, {{130.0, 7142.7}, {134.7, 44.0}}, identifier: 'demo-animation-soleus', label: 'Show Bent-knee calf raise animation' <AX element pid: 12929, elementOrHash.elementID: 5100532896.1035>
+                                        Image, 0x107f797f0, {{132.0, 7158.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100531360.1491>
+                                        StaticText, 0x107f79910, {{130.0, 7142.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100532464.1492>
+                                      Button, 0x107f79a30, {{21.5, 7203.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Tibialis raise', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5100537632.1036>
+                                        Image, 0x107f79b50, {{22.0, 7203.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5019611648.1493>
+                                        StaticText, 0x107f79c70, {{33.0, 7253.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5100535504.1494>
+                                      StaticText, 0x107f79d90, {{130.0, 7203.6}, {110.7, 24.0}}, label: 'Tibialis raise' <AX element pid: 12929, elementOrHash.elementID: 5100538528.1037>
+                                      Button, 0x107c53420, {{130.0, 7231.7}, {149.7, 44.0}}, label: 'Watch Tibialis raise on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100540848.1038>
+                                        Image, 0x107c53540, {{132.0, 7247.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 4569677152.1495>
+                                        StaticText, 0x107c53660, {{130.0, 7231.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100540416.1496>
+                                      Button, 0x107f79eb0, {{130.0, 7279.7}, {134.7, 44.0}}, identifier: 'demo-animation-tibraise', label: 'Show Tibialis raise animation' <AX element pid: 12929, elementOrHash.elementID: 5100543280.1039>
+                                        Image, 0x107f79fd0, {{132.0, 7295.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100541744.1497>
+                                        StaticText, 0x107f7a0f0, {{130.0, 7279.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100542848.1498>
+                                      Button, 0x107f7a210, {{21.5, 7340.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Heel and toe walks', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5100548016.1040>
+                                        Image, 0x107e76710, {{22.0, 7340.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5019639776.1499>
+                                        StaticText, 0x107d55390, {{33.0, 7390.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5100545888.1500>
+                                      StaticText, 0x107d556e0, {{130.0, 7340.6}, {163.0, 24.0}}, label: 'Heel and toe walks' <AX element pid: 12929, elementOrHash.elementID: 5100548912.1041>
+                                      Button, 0x107d55a60, {{130.0, 7368.7}, {149.7, 44.0}}, label: 'Watch Heel and toe walks on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5018142912.1042>
+                                        Image, 0x107e76830, {{132.0, 7384.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101544800.1501>
+                                        StaticText, 0x107e76950, {{130.0, 7368.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 4570644128.1502>
+                                      Button, 0x107f7a330, {{130.0, 7416.7}, {134.7, 44.0}}, identifier: 'demo-animation-toeheel', label: 'Show Heel and toe walks animation' <AX element pid: 12929, elementOrHash.elementID: 5101531920.1043>
+                                        Image, 0x107c53780, {{132.0, 7432.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 4570717248.1503>
+                                        StaticText, 0x107c538a0, {{130.0, 7416.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 4570610224.1504>
+                                      StaticText, 0x107c539c0, {{22.0, 7488.6}, {71.7, 25.3}}, label: 'Thursday' <AX element pid: 12929, elementOrHash.elementID: 5018160208.1044>
+                                      Button, 0x107c53ae0, {{21.5, 7531.5}, {97.0, 73.0}}, label: 'Enlarge demonstration: Kettlebell swing', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5101548192.1045>
+                                        Image, 0x107c53c00, {{22.0, 7532.0}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5019647664.1505>
+                                        StaticText, 0x107d55db0, {{33.0, 7581.3}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5101546416.1506>
+                                      StaticText, 0x107d56100, {{130.0, 7532.0}, {140.0, 24.0}}, label: 'Kettlebell swing' <AX element pid: 12929, elementOrHash.elementID: 5101549088.1046>
+                                      Button, 0x107d56470, {{130.0, 7560.0}, {149.7, 44.0}}, label: 'Watch Kettlebell swing on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101551520.1047>
+                                        Image, 0x107d567c0, {{132.0, 7575.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101549984.1507>
+                                        StaticText, 0x107d56b40, {{130.0, 7560.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101551088.1508>
+                                      Button, 0x107d56ed0, {{130.0, 7608.0}, {134.7, 44.0}}, identifier: 'demo-animation-kbswing', label: 'Show Kettlebell swing animation' <AX element pid: 12929, elementOrHash.elementID: 5101553952.1048>
+                                        Image, 0x107e76a70, {{132.0, 7623.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101552416.1509>
+                                        StaticText, 0x107e76b90, {{130.0, 7608.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101553520.1510>
+                                      Button, 0x107e76cb0, {{21.5, 7668.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Broad jump', value: photo <AX element pid: 12929, elementOrHash.elementID: 5101557728.1049>
+                                        Image, 0x107e76dd0, {{22.0, 7669.0}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4825356464.1511>
+                                        StaticText, 0x107e76ef0, {{33.0, 7709.9}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5101555952.1512>
+                                      StaticText, 0x107e77010, {{130.0, 7669.0}, {100.3, 24.0}}, label: 'Broad jump' <AX element pid: 12929, elementOrHash.elementID: 5101558624.1050>
+                                      Button, 0x107e77130, {{130.0, 7697.0}, {149.7, 44.0}}, label: 'Watch Broad jump on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101561408.1051>
+                                        Image, 0x107e77250, {{132.0, 7712.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101559520.1513>
+                                        StaticText, 0x107e77370, {{130.0, 7697.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101560976.1514>
+                                      Button, 0x107e77490, {{130.0, 7745.0}, {134.7, 44.0}}, identifier: 'demo-animation-broadjump', label: 'Show Broad jump animation' <AX element pid: 12929, elementOrHash.elementID: 5101563840.1052>
+                                        Image, 0x107e775b0, {{132.0, 7760.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101562304.1515>
+                                        StaticText, 0x107e776d0, {{130.0, 7745.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101563408.1516>
+                                      Button, 0x107e777f0, {{21.5, 7805.5}, {97.0, 73.0}}, label: 'Enlarge demonstration: Lateral bound', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5101568272.1053>
+                                        Image, 0x107e77910, {{22.0, 7806.0}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5017667952.1517>
+                                        StaticText, 0x107d57240, {{33.0, 7855.3}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5101566144.1518>
+                                      StaticText, 0x107d575e0, {{130.0, 7806.0}, {121.7, 24.0}}, label: 'Lateral bound' <AX element pid: 12929, elementOrHash.elementID: 5101569168.1054>
+                                      Button, 0x107d57930, {{130.0, 7834.0}, {149.7, 44.0}}, label: 'Watch Lateral bound on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101572592.1055>
+                                        Image, 0x107d57c80, {{132.0, 7849.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101570704.1519>
+                                        StaticText, 0x107d57ff0, {{130.0, 7834.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101572160.1520>
+                                      Button, 0x107e77a30, {{130.0, 7882.0}, {134.7, 44.0}}, identifier: 'demo-animation-latbound', label: 'Show Lateral bound animation' <AX element pid: 12929, elementOrHash.elementID: 5101575024.1056>
+                                        Image, 0x107e77b50, {{132.0, 7897.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101573488.1521>
+                                        StaticText, 0x107e77c70, {{130.0, 7882.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101574592.1522>
+                                      Button, 0x107f7a450, {{21.5, 7942.5}, {97.0, 65.3}}, label: 'Enlarge demonstration: Rower technique', value: photo <AX element pid: 12929, elementOrHash.elementID: 5101579760.1057>
+                                        Image, 0x107f7a570, {{22.0, 7943.0}, {96.0, 64.3}} <AX element pid: 12929, elementOrHash.elementID: 4825379808.1523>
+                                        StaticText, 0x107f7a690, {{33.0, 7984.5}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5101577632.1524>
+                                      StaticText, 0x107f7a7b0, {{130.0, 7943.0}, {148.3, 24.0}}, label: 'Rower technique' <AX element pid: 12929, elementOrHash.elementID: 5101580656.1058>
+                                      Button, 0x107f7a8d0, {{130.0, 7971.0}, {149.7, 44.0}}, label: 'Watch Rower technique on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101584080.1059>
+                                        Image, 0x107f7a9f0, {{132.0, 7986.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101582192.1525>
+                                        StaticText, 0x107f7ab10, {{130.0, 7971.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101583648.1526>
+                                      Button, 0x107e77d90, {{130.0, 8019.0}, {134.7, 44.0}}, identifier: 'demo-animation-rower', label: 'Show Rower technique animation' <AX element pid: 12929, elementOrHash.elementID: 5101586512.1060>
+                                        Image, 0x107e77eb0, {{132.0, 8034.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101584976.1527>
+                                        StaticText, 0x107d58380, {{130.0, 8019.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101586080.1528>
+                                      Button, 0x107d58720, {{21.5, 8079.5}, {97.0, 65.3}}, label: 'Enlarge demonstration: Stair climber', value: photo <AX element pid: 12929, elementOrHash.elementID: 5101591248.1061>
+                                        Image, 0x107d58a80, {{22.0, 8080.0}, {96.0, 64.3}} <AX element pid: 12929, elementOrHash.elementID: 4825407360.1529>
+                                        StaticText, 0x107d58e00, {{33.0, 8121.5}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5101589120.1530>
+                                      StaticText, 0x107c53d20, {{130.0, 8080.0}, {113.0, 24.0}}, label: 'Stair climber' <AX element pid: 12929, elementOrHash.elementID: 5101592144.1062>
+                                      Button, 0x107c53e40, {{130.0, 8108.0}, {149.7, 44.0}}, label: 'Watch Stair climber on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101595568.1063>
+                                        Image, 0x107f7ac30, {{132.0, 8123.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101593680.1531>
+                                        StaticText, 0x107f7ad50, {{130.0, 8108.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101595136.1532>
+                                      Button, 0x107f7ae70, {{130.0, 8156.0}, {134.7, 44.0}}, identifier: 'demo-animation-stairclimber', label: 'Show Stair climber animation' <AX element pid: 12929, elementOrHash.elementID: 5101598000.1064>
+                                        Image, 0x107f7af90, {{132.0, 8171.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101596464.1533>
+                                        StaticText, 0x107e77fd0, {{130.0, 8156.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101597568.1534>
+                                      Button, 0x107c53f60, {{21.5, 8216.5}, {97.0, 73.0}}, label: 'Enlarge demonstration: Air bike technique', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5101601264.1065>
+                                        Image, 0x107e780f0, {{22.0, 8217.0}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4826537136.1535>
+                                        StaticText, 0x107d59180, {{33.0, 8266.3}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5101600832.1536>
+                                      StaticText, 0x107e78210, {{130.0, 8217.0}, {159.0, 24.0}}, label: 'Air bike technique' <AX element pid: 12929, elementOrHash.elementID: 5101603856.1066>
+                                      Button, 0x107d594e0, {{130.0, 8245.0}, {149.7, 44.0}}, label: 'Watch Air bike technique on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101607360.1067>
+                                        Image, 0x107d59850, {{132.0, 8260.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101605472.1537>
+                                        StaticText, 0x107d59bb0, {{130.0, 8245.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101606928.1538>
+                                      Button, 0x107d59f20, {{130.0, 8293.0}, {134.7, 44.0}}, identifier: 'demo-animation-airbike', label: 'Show Air bike technique animation' <AX element pid: 12929, elementOrHash.elementID: 5101610000.1068>
+                                        Image, 0x107d5a2c0, {{132.0, 8308.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101608256.1539>
+                                        StaticText, 0x107d5a620, {{130.0, 8293.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101608688.1540>
+                                      Button, 0x107d5b100, {{21.5, 8353.5}, {97.0, 73.0}}, label: 'Enlarge demonstration: SkiErg technique', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5101615296.1069>
+                                        Image, 0x107d5b480, {{22.0, 8354.0}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4825413392.1541>
+                                        StaticText, 0x107e78330, {{33.0, 8403.3}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5101613168.1542>
+                                      StaticText, 0x107d5b7d0, {{130.0, 8354.0}, {150.0, 24.0}}, label: 'SkiErg technique' <AX element pid: 12929, elementOrHash.elementID: 5101616192.1070>
+                                      Button, 0x107e78450, {{130.0, 8382.0}, {149.7, 44.0}}, label: 'Watch SkiErg technique on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101619696.1071>
+                                        Image, 0x107e78570, {{132.0, 8397.7}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101617808.1543>
+                                        StaticText, 0x107e78690, {{130.0, 8382.0}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101619264.1544>
+                                      Button, 0x107f7b0b0, {{130.0, 8430.0}, {134.7, 44.0}}, identifier: 'demo-animation-skierg', label: 'Show SkiErg technique animation' <AX element pid: 12929, elementOrHash.elementID: 5101622336.1072>
+                                        Image, 0x107f7b1d0, {{132.0, 8445.3}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101620592.1545>
+                                        StaticText, 0x107f7b2f0, {{130.0, 8430.0}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101621024.1546>
+                                      StaticText, 0x107f7b410, {{22.0, 8502.0}, {72.7, 25.3}}, label: 'Hike days' <AX element pid: 12929, elementOrHash.elementID: 5101624304.1073>
+                                      Button, 0x107f7b530, {{21.5, 8544.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Standing cat–cow', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5101628080.1074>
+                                        Image, 0x107f7b650, {{22.0, 8545.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4825425648.1547>
+                                        StaticText, 0x107f7b770, {{33.0, 8594.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5101626304.1548>
+                                      StaticText, 0x107f7b890, {{130.0, 8545.3}, {157.0, 24.0}}, label: 'Standing cat–cow' <AX element pid: 12929, elementOrHash.elementID: 5101628976.1075>
+                                      Button, 0x107f7b9b0, {{130.0, 8573.3}, {149.7, 44.0}}, label: 'Watch Standing cat–cow on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101632480.1076>
+                                        Image, 0x107f7bad0, {{132.0, 8589.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101630592.1549>
+                                        StaticText, 0x107f7bbf0, {{130.0, 8573.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101632048.1550>
+                                      Button, 0x107f7bd10, {{130.0, 8621.3}, {134.7, 44.0}}, identifier: 'demo-animation-catcow', label: 'Show Standing cat–cow animation' <AX element pid: 12929, elementOrHash.elementID: 5101635120.1077>
+                                        Image, 0x107f7be30, {{132.0, 8636.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101633376.1551>
+                                        StaticText, 0x107f7bf50, {{130.0, 8621.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101633808.1552>
+                                      Button, 0x107f7c070, {{21.5, 8681.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Down dog → lunge twist', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5101640416.1078>
+                                        Image, 0x107f7c190, {{22.0, 8682.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5017688192.1553>
+                                        StaticText, 0x107f7c2b0, {{33.0, 8731.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5101638288.1554>
+                                      StaticText, 0x107f7c3d0, {{130.0, 8682.3}, {212.0, 24.0}}, label: 'Down dog → lunge twist' <AX element pid: 12929, elementOrHash.elementID: 5101641312.1079>
+                                      Button, 0x107f7c4f0, {{130.0, 8710.3}, {149.7, 44.0}}, label: 'Watch Down dog → lunge twist on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101644816.1080>
+                                        Image, 0x107f7c610, {{132.0, 8726.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101642928.1555>
+                                        StaticText, 0x107f7c730, {{130.0, 8710.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101644384.1556>
+                                      Button, 0x107f7c850, {{130.0, 8758.3}, {134.7, 44.0}}, identifier: 'demo-animation-wgs', label: 'Show Down dog → lunge twist animation' <AX element pid: 12929, elementOrHash.elementID: 5101647456.1081>
+                                        Image, 0x107f7c970, {{132.0, 8773.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101645712.1557>
+                                        StaticText, 0x107f7ca90, {{130.0, 8758.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101646144.1558>
+                                      Button, 0x107f7cbb0, {{21.5, 8818.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Leg swings', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5101652096.1082>
+                                        Image, 0x107f7ccd0, {{22.0, 8819.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 4825440496.1559>
+                                        StaticText, 0x107f7cdf0, {{33.0, 8868.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5101650320.1560>
+                                      StaticText, 0x107f7cf10, {{130.0, 8819.3}, {98.7, 24.0}}, label: 'Leg swings' <AX element pid: 12929, elementOrHash.elementID: 5101652992.1083>
+                                      Button, 0x107f7d030, {{130.0, 8847.3}, {149.7, 44.0}}, label: 'Watch Leg swings on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101656496.1084>
+                                        Image, 0x107d5bb50, {{132.0, 8863.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101654608.1561>
+                                        StaticText, 0x107c54080, {{130.0, 8847.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101656064.1562>
+                                      Button, 0x107c541a0, {{130.0, 8895.3}, {134.7, 44.0}}, identifier: 'demo-animation-legswing', label: 'Show Leg swings animation' <AX element pid: 12929, elementOrHash.elementID: 5101659136.1085>
+                                        Image, 0x107d5bea0, {{132.0, 8910.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101657392.1563>
+                                        StaticText, 0x107e787b0, {{130.0, 8895.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101657824.1564>
+                                      Button, 0x107e788d0, {{21.5, 8955.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Hip circles', value: photo <AX element pid: 12929, elementOrHash.elementID: 5101664432.1086>
+                                        Image, 0x107d5c200, {{22.0, 8956.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5017739760.1565>
+                                        StaticText, 0x107d5c580, {{33.0, 8997.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5101662304.1566>
+                                      StaticText, 0x107d5c8e0, {{130.0, 8956.3}, {92.3, 24.0}}, label: 'Hip circles' <AX element pid: 12929, elementOrHash.elementID: 5101665328.1087>
+                                      Button, 0x107d5cc30, {{130.0, 8984.3}, {149.7, 44.0}}, label: 'Watch Hip circles on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101668832.1088>
+                                        Image, 0x107f7d150, {{132.0, 9000.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101666944.1567>
+                                        StaticText, 0x107f7d270, {{130.0, 8984.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101668400.1568>
+                                      Button, 0x107f7d390, {{130.0, 9032.3}, {134.7, 44.0}}, identifier: 'demo-animation-hipcircle', label: 'Show Hip circles animation' <AX element pid: 12929, elementOrHash.elementID: 5101671472.1089>
+                                        Image, 0x107f7d4b0, {{132.0, 9047.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5101669728.1569>
+                                        StaticText, 0x107e789f0, {{130.0, 9032.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5101670160.1570>
+                                      Button, 0x107f7d5d0, {{21.5, 9092.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Ankle rocks', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5101676112.1090>
+                                        Image, 0x107f7d6f0, {{22.0, 9093.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5019734192.1571>
+                                        StaticText, 0x107f7d810, {{33.0, 9142.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5101674336.1572>
+                                      StaticText, 0x107f7d930, {{130.0, 9093.3}, {103.3, 24.0}}, label: 'Ankle rocks' <AX element pid: 12929, elementOrHash.elementID: 5101677008.1091>
+                                      Button, 0x107f7da50, {{130.0, 9121.3}, {149.7, 44.0}}, label: 'Watch Ankle rocks on YouTube' <AX element pid: 12929, elementOrHash.elementID: 4826305552.1092>
+                                        Image, 0x107f7db70, {{132.0, 9137.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5017730528.1573>
+                                        StaticText, 0x107f7dc90, {{130.0, 9121.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 4569301728.1574>
+                                      Button, 0x107e78b10, {{130.0, 9169.3}, {134.7, 44.0}}, identifier: 'demo-animation-anklerock', label: 'Show Ankle rocks animation' <AX element pid: 12929, elementOrHash.elementID: 5021937088.1093>
+                                        Image, 0x107c542c0, {{132.0, 9184.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 4825361568.1575>
+                                        StaticText, 0x107c543e0, {{130.0, 9169.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 4824989088.1576>
+                                      Button, 0x107c54500, {{21.5, 9229.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Bodyweight squat', value: photo <AX element pid: 12929, elementOrHash.elementID: 5021978640.1094>
+                                        Image, 0x107d5cf90, {{22.0, 9230.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5019759312.1577>
+                                        StaticText, 0x107d5d300, {{33.0, 9271.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 4825265424.1578>
+                                      StaticText, 0x107c54620, {{130.0, 9230.3}, {158.3, 24.0}}, label: 'Bodyweight squat' <AX element pid: 12929, elementOrHash.elementID: 5021944272.1095>
+                                      Button, 0x107c54740, {{130.0, 9258.3}, {149.7, 44.0}}, label: 'Watch Bodyweight squat on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5022444544.1096>
+                                        Image, 0x107e78c30, {{132.0, 9274.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021992368.1579>
+                                        StaticText, 0x107d5d680, {{130.0, 9258.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5022444112.1580>
+                                      Button, 0x107c54860, {{130.0, 9306.3}, {134.7, 44.0}}, identifier: 'demo-animation-bwsquat', label: 'Show Bodyweight squat animation' <AX element pid: 12929, elementOrHash.elementID: 5099646576.1097>
+                                        Image, 0x107e78d50, {{132.0, 9321.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5022290576.1581>
+                                        StaticText, 0x107e78e70, {{130.0, 9306.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5099646144.1582>
+                                      Button, 0x107e78f90, {{21.5, 9366.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Reverse lunge', value: photo <AX element pid: 12929, elementOrHash.elementID: 5099815200.1098>
+                                        Image, 0x107e790b0, {{22.0, 9367.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 4825461664.1583>
+                                        StaticText, 0x107e791d0, {{33.0, 9408.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5099813424.1584>
+                                      StaticText, 0x107e792f0, {{130.0, 9367.3}, {123.3, 24.0}}, label: 'Reverse lunge' <AX element pid: 12929, elementOrHash.elementID: 5099816096.1099>
+                                      Button, 0x107d5d9e0, {{130.0, 9395.3}, {149.7, 44.0}}, label: 'Watch Reverse lunge on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5099818096.1100>
+                                        Image, 0x107d5dd50, {{132.0, 9411.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5022000768.1585>
+                                        StaticText, 0x107d5e0a0, {{130.0, 9395.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5099817664.1586>
+                                      Button, 0x107d5e410, {{130.0, 9443.3}, {134.7, 44.0}}, identifier: 'demo-animation-revlunge', label: 'Show Reverse lunge animation' <AX element pid: 12929, elementOrHash.elementID: 5099820528.1101>
+                                        Image, 0x107d5e770, {{132.0, 9458.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5099818992.1587>
+                                        StaticText, 0x107d5eae0, {{130.0, 9443.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5099820096.1588>
+                                      Button, 0x107d5ee40, {{21.5, 9503.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Pogo hops', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5099824304.1102>
+                                        Image, 0x107d5f1e0, {{22.0, 9504.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5017766768.1589>
+                                        StaticText, 0x107d5f550, {{33.0, 9553.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5099822528.1590>
+                                      StaticText, 0x107d5f8d0, {{130.0, 9504.3}, {91.7, 24.0}}, label: 'Pogo hops' <AX element pid: 12929, elementOrHash.elementID: 5099825200.1103>
+                                      Button, 0x107d5fc40, {{130.0, 9532.3}, {149.7, 44.0}}, label: 'Watch Pogo hops on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5099827200.1104>
+                                        Image, 0x107d5ffb0, {{132.0, 9548.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5022007328.1591>
+                                        StaticText, 0x107d60330, {{130.0, 9532.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5099826768.1592>
+                                      Button, 0x107d606a0, {{130.0, 9580.3}, {134.7, 44.0}}, identifier: 'demo-animation-pogo', label: 'Show Pogo hops animation' <AX element pid: 12929, elementOrHash.elementID: 5099829632.1105>
+                                        Image, 0x107d60a10, {{132.0, 9595.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5099828096.1593>
+                                        StaticText, 0x107d60d70, {{130.0, 9580.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5099829200.1594>
+                                      Button, 0x107d610e0, {{21.5, 9640.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Calf stretch on a step', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5099833408.1106>
+                                        Image, 0x107d61450, {{22.0, 9641.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5017794992.1595>
+                                        StaticText, 0x107d617b0, {{33.0, 9690.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5099831632.1596>
+                                      StaticText, 0x107d61b00, {{130.0, 9641.3}, {186.7, 24.0}}, label: 'Calf stretch on a step' <AX element pid: 12929, elementOrHash.elementID: 5099834304.1107>
+                                      Button, 0x107d61e80, {{130.0, 9669.3}, {149.7, 44.0}}, label: 'Watch Calf stretch on a step on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5099836304.1108>
+                                        Image, 0x107d621e0, {{132.0, 9685.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5022015408.1597>
+                                        StaticText, 0x107d62580, {{130.0, 9669.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5099835872.1598>
+                                      Button, 0x107d62910, {{130.0, 9717.3}, {134.7, 44.0}}, identifier: 'demo-animation-calfstretch', label: 'Show Calf stretch on a step animation' <AX element pid: 12929, elementOrHash.elementID: 5099838736.1109>
+                                        Image, 0x107d62c80, {{132.0, 9732.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5099837200.1599>
+                                        StaticText, 0x107d62ff0, {{130.0, 9717.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5099838304.1600>
+                                      Button, 0x107d63340, {{21.5, 9777.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Hip-flexor stretch', value: photo <AX element pid: 12929, elementOrHash.elementID: 5099843408.1110>
+                                        Image, 0x107d636c0, {{22.0, 9778.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5019785920.1601>
+                                        StaticText, 0x107f7ddb0, {{33.0, 9819.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5099841632.1602>
+                                      StaticText, 0x107f7ded0, {{130.0, 9778.3}, {156.3, 24.0}}, label: 'Hip-flexor stretch' <AX element pid: 12929, elementOrHash.elementID: 5099844304.1111>
+                                      Button, 0x107f7dff0, {{130.0, 9806.3}, {149.7, 44.0}}, label: 'Watch Hip-flexor stretch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100550880.1112>
+                                        Image, 0x107f7e110, {{132.0, 9822.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5020277184.1603>
+                                        StaticText, 0x107f7e230, {{130.0, 9806.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100550448.1604>
+                                      Button, 0x107f7e350, {{130.0, 9854.3}, {134.7, 44.0}}, identifier: 'demo-animation-hipflexor', label: 'Show Hip-flexor stretch animation' <AX element pid: 12929, elementOrHash.elementID: 5100553312.1113>
+                                        Image, 0x107f7e470, {{132.0, 9869.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100551776.1605>
+                                        StaticText, 0x107f7e590, {{130.0, 9854.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100552880.1606>
+                                      Button, 0x107f7e6b0, {{21.5, 9914.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Child’s pose', value: photo <AX element pid: 12929, elementOrHash.elementID: 4826191712.1114>
+                                        Image, 0x107f7e7d0, {{22.0, 9915.3}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5019801552.1607>
+                                        StaticText, 0x107f7e8f0, {{33.0, 9956.3}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 4826191280.1608>
+                                      StaticText, 0x107f7ea10, {{130.0, 9915.3}, {103.3, 24.0}}, label: 'Child’s pose' <AX element pid: 12929, elementOrHash.elementID: 4826455104.1115>
+                                      Button, 0x107f7eb30, {{130.0, 9943.3}, {149.7, 44.0}}, label: 'Watch Child’s pose on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102728000.1116>
+                                        Image, 0x107f7ec50, {{132.0, 9959.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102726112.1609>
+                                        StaticText, 0x107d63a00, {{130.0, 9943.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102727568.1610>
+                                      Button, 0x107f7ed70, {{130.0, 9991.3}, {134.7, 44.0}}, identifier: 'demo-animation-childpose', label: 'Show Child’s pose animation' <AX element pid: 12929, elementOrHash.elementID: 5102730640.1117>
+                                        Image, 0x107e79410, {{132.0, 10006.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102728896.1611>
+                                        StaticText, 0x107d63d70, {{130.0, 9991.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102729328.1612>
+                                      Button, 0x107d640c0, {{21.5, 10051.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Legs up the wall', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5102735168.1118>
+                                        Image, 0x107d64420, {{22.0, 10052.3}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5019828880.1613>
+                                        StaticText, 0x107d647b0, {{33.0, 10101.7}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5102733040.1614>
+                                      StaticText, 0x107e79530, {{130.0, 10052.3}, {141.0, 24.0}}, label: 'Legs up the wall' <AX element pid: 12929, elementOrHash.elementID: 5102736064.1119>
+                                      Button, 0x107e79650, {{130.0, 10080.3}, {149.7, 44.0}}, label: 'Watch Legs up the wall on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102738464.1120>
+                                        Image, 0x107e79770, {{132.0, 10096.0}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021083296.1615>
+                                        StaticText, 0x107e79890, {{130.0, 10080.3}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102738032.1616>
+                                      Button, 0x107e799b0, {{130.0, 10128.3}, {134.7, 44.0}}, identifier: 'demo-animation-legsupwall', label: 'Show Legs up the wall animation' <AX element pid: 12929, elementOrHash.elementID: 5102741104.1121>
+                                        Image, 0x107f7ee90, {{132.0, 10143.7}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102739360.1617>
+                                        StaticText, 0x107f7efb0, {{130.0, 10128.3}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102739792.1618>
+                                      StaticText, 0x107f7f0d0, {{22.0, 10200.3}, {161.7, 25.3}}, label: 'Swaps and back care' <AX element pid: 12929, elementOrHash.elementID: 5102743072.1122>
+                                      Button, 0x107f7f1f0, {{21.5, 10243.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: Push-up', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102746688.1123>
+                                        Image, 0x107f7f310, {{22.0, 10243.7}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5019859152.1619>
+                                        StaticText, 0x107f7f430, {{33.0, 10284.6}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102744912.1620>
+                                      StaticText, 0x107c54980, {{130.0, 10243.6}, {73.7, 24.0}}, label: 'Push-up' <AX element pid: 12929, elementOrHash.elementID: 5102747584.1124>
+                                      Button, 0x107c54aa0, {{130.0, 10271.7}, {149.7, 44.0}}, label: 'Watch Push-up on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102749904.1125>
+                                        Image, 0x107e79ad0, {{132.0, 10287.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 4826362816.1621>
+                                        StaticText, 0x107e79bf0, {{130.0, 10271.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102748800.1622>
+                                      Button, 0x107e79d10, {{130.0, 10319.7}, {134.7, 44.0}}, identifier: 'demo-animation-pushup', label: 'Show Push-up animation' <AX element pid: 12929, elementOrHash.elementID: 5102751664.1126>
+                                        Image, 0x107e79e30, {{132.0, 10335.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102750800.1623>
+                                        StaticText, 0x107e79f50, {{130.0, 10319.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102751232.1624>
+                                      Button, 0x107e7a070, {{21.5, 10380.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: Split squat', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102754896.1127>
+                                        Image, 0x107e7a190, {{22.0, 10380.7}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5019886432.1625>
+                                        StaticText, 0x107e7a2b0, {{33.0, 10421.6}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102755552.1626>
+                                      StaticText, 0x107e7a3d0, {{130.0, 10380.6}, {94.3, 24.0}}, label: 'Split squat' <AX element pid: 12929, elementOrHash.elementID: 5102758144.1128>
+                                      Button, 0x107e7a4f0, {{130.0, 10408.7}, {149.7, 44.0}}, label: 'Watch Split squat on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102760464.1129>
+                                        Image, 0x107e7a610, {{132.0, 10424.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5021088528.1627>
+                                        StaticText, 0x107e7a730, {{130.0, 10408.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102759360.1628>
+                                      Button, 0x107e7a850, {{130.0, 10456.7}, {134.7, 44.0}}, identifier: 'demo-animation-splitsquat', label: 'Show Split squat animation' <AX element pid: 12929, elementOrHash.elementID: 5102762224.1130>
+                                        Image, 0x107e7a970, {{132.0, 10472.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102761360.1629>
+                                        StaticText, 0x107e7aa90, {{130.0, 10456.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102761792.1630>
+                                      Button, 0x107e7abb0, {{21.5, 10517.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: Single-leg glute bridge', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102765760.1131>
+                                        Image, 0x107e7acd0, {{22.0, 10517.7}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5017828192.1631>
+                                        StaticText, 0x107e7adf0, {{33.0, 10558.6}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102766416.1632>
+                                      StaticText, 0x107e7af10, {{130.0, 10517.6}, {198.7, 24.0}}, label: 'Single-leg glute bridge' <AX element pid: 12929, elementOrHash.elementID: 5102769008.1132>
+                                      Button, 0x107e7b030, {{130.0, 10545.7}, {149.7, 44.0}}, label: 'Watch Single-leg glute bridge on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102772976.1133>
+                                        Image, 0x107e7b150, {{132.0, 10561.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102771088.1633>
+                                        StaticText, 0x107e7b270, {{130.0, 10545.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102772544.1634>
+                                      Button, 0x107e7b390, {{130.0, 10593.7}, {134.7, 44.0}}, identifier: 'demo-animation-slbridge', label: 'Show Single-leg glute bridge animation' <AX element pid: 12929, elementOrHash.elementID: 5102775616.1134>
+                                        Image, 0x107e7b4b0, {{132.0, 10609.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102773872.1635>
+                                        StaticText, 0x107d64b00, {{130.0, 10593.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102774304.1636>
+                                      Button, 0x107e7b5d0, {{21.5, 10654.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: Table row', value: photo <AX element pid: 12929, elementOrHash.elementID: 5102780400.1135>
+                                        Image, 0x107e7b6f0, {{22.0, 10654.7}, {96.0, 63.7}} <AX element pid: 12929, elementOrHash.elementID: 5017842976.1637>
+                                        StaticText, 0x107f7f550, {{33.0, 10695.6}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5102778624.1638>
+                                      StaticText, 0x107d64e80, {{130.0, 10654.6}, {85.7, 24.0}}, label: 'Table row' <AX element pid: 12929, elementOrHash.elementID: 5017730960.1136>
+                                      Button, 0x107d651d0, {{130.0, 10682.7}, {149.7, 44.0}}, label: 'Watch Table row on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100557312.1137>
+                                        Image, 0x107d65530, {{132.0, 10698.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5100555776.1639>
+                                        StaticText, 0x107d65880, {{130.0, 10682.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100556880.1640>
+                                      Button, 0x107d65bc0, {{130.0, 10730.7}, {134.7, 44.0}}, identifier: 'demo-animation-tablerow', label: 'Show Table row animation' <AX element pid: 12929, elementOrHash.elementID: 5100560064.1138>
+                                        Image, 0x107d65f30, {{132.0, 10746.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100558208.1641>
+                                        StaticText, 0x107d662a0, {{130.0, 10730.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100559632.1642>
+                                      Button, 0x107d665f0, {{21.5, 10791.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Towel row', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5101680672.1139>
+                                        Image, 0x107d66950, {{22.0, 10791.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5019913136.1643>
+                                        StaticText, 0x107f7f670, {{33.0, 10841.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5017762352.1644>
+                                      StaticText, 0x107f7f790, {{130.0, 10791.6}, {88.3, 24.0}}, label: 'Towel row' <AX element pid: 12929, elementOrHash.elementID: 5101681568.1140>
+                                      Button, 0x107f7f8b0, {{130.0, 10819.7}, {149.7, 44.0}}, label: 'Watch Towel row on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101683968.1141>
+                                        Image, 0x107f7f9d0, {{132.0, 10835.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5017461824.1645>
+                                        StaticText, 0x107f7faf0, {{130.0, 10819.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5101683536.1646>
+                                      Button, 0x107f7fc10, {{130.0, 10867.7}, {134.7, 44.0}}, identifier: 'demo-animation-towelrow', label: 'Show Towel row animation' <AX element pid: 12929, elementOrHash.elementID: 5100564272.1142>
+                                        Image, 0x107e7b810, {{132.0, 10883.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100562496.1647>
+                                        StaticText, 0x107e7b930, {{130.0, 10867.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5100563840.1648>
+                                      Button, 0x107e7ba50, {{21.5, 10928.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Suitcase carry', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5102783264.1143>
+                                        Image, 0x107e7bb70, {{22.0, 10928.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5019927424.1649>
+                                        StaticText, 0x107e7bc90, {{33.0, 10978.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5020638464.1650>
+                                      StaticText, 0x107e7bdb0, {{130.0, 10928.6}, {127.0, 24.0}}, label: 'Suitcase carry' <AX element pid: 12929, elementOrHash.elementID: 5102784160.1144>
+                                      Button, 0x107e7bed0, {{130.0, 10956.7}, {149.7, 44.0}}, label: 'Watch Suitcase carry on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102787664.1145>
+                                        Image, 0x107e7bff0, {{132.0, 10972.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5102785776.1651>
+                                        StaticText, 0x107e7c110, {{130.0, 10956.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5102787232.1652>
+                                      Button, 0x107e7c230, {{130.0, 11004.7}, {134.7, 44.0}}, identifier: 'demo-animation-suitcase', label: 'Show Suitcase carry animation' <AX element pid: 12929, elementOrHash.elementID: 5102790304.1146>
+                                        Image, 0x107e7c350, {{132.0, 11020.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102788560.1653>
+                                        StaticText, 0x107e7c470, {{130.0, 11004.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102788992.1654>
+                                      Button, 0x107e7c590, {{21.5, 11065.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Standing back extension', value: illustration <AX element pid: 12929, elementOrHash.elementID: 5100568720.1147>
+                                        Image, 0x107e7c6b0, {{22.0, 11065.7}, {96.0, 72.0}} <AX element pid: 12929, elementOrHash.elementID: 5019955328.1655>
+                                        StaticText, 0x107e7c7d0, {{33.0, 11115.0}, {61.7, 15.7}}, label: 'Illustration' <AX element pid: 12929, elementOrHash.elementID: 5099846208.1656>
+                                      StaticText, 0x107e7c8f0, {{130.0, 11065.6}, {216.3, 24.0}}, label: 'Standing back extension' <AX element pid: 12929, elementOrHash.elementID: 5017544960.1148>
+                                      Button, 0x107e7ca10, {{130.0, 11093.7}, {149.7, 44.0}}, label: 'Watch Standing back extension on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5099847536.1149>
+                                        Image, 0x107e7cb30, {{132.0, 11109.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5101684400.1657>
+                                        StaticText, 0x107e7cc50, {{130.0, 11093.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5099847104.1658>
+                                      Button, 0x107e7cd70, {{130.0, 11141.7}, {134.7, 44.0}}, identifier: 'demo-animation-backext', label: 'Show Standing back extension animation' <AX element pid: 12929, elementOrHash.elementID: 5102792944.1150>
+                                        Image, 0x107e7ce90, {{132.0, 11157.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5102791200.1659>
+                                        StaticText, 0x107e7cfb0, {{130.0, 11141.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5102791632.1660>
+                                      Button, 0x107e7d0d0, {{21.5, 11202.2}, {97.0, 55.0}}, label: 'Enlarge demonstration: Pallof press', value: photo <AX element pid: 12929, elementOrHash.elementID: 5099849856.1151>
+                                        Image, 0x107e7d1f0, {{22.0, 11202.7}, {96.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 5017832720.1661>
+                                        StaticText, 0x107d66ca0, {{33.0, 11234.0}, {33.7, 15.7}}, label: 'Photo' <AX element pid: 12929, elementOrHash.elementID: 5099850464.1662>
+                                      StaticText, 0x107d67000, {{130.0, 11202.6}, {103.0, 24.0}}, label: 'Pallof press' <AX element pid: 12929, elementOrHash.elementID: 5019739088.1152>
+                                      Button, 0x107d67350, {{130.0, 11230.7}, {149.7, 44.0}}, label: 'Watch Pallof press on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100571344.1153>
+                                        Image, 0x107d676d0, {{132.0, 11246.3}, {17.3, 13.7}}, identifier: 'play.rectangle.fill', label: 'Slideshow' <AX element pid: 12929, elementOrHash.elementID: 5100569616.1663>
+                                        StaticText, 0x107d67a30, {{130.0, 11230.7}, {149.7, 44.0}}, label: 'Watch on YouTube' <AX element pid: 12929, elementOrHash.elementID: 5100570912.1664>
+                                      Button, 0x107d67da0, {{130.0, 11278.7}, {134.7, 44.0}}, identifier: 'demo-animation-pallof', label: 'Show Pallof press animation' <AX element pid: 12929, elementOrHash.elementID: 5099853488.1154>
+                                        Image, 0x107d68100, {{132.0, 11294.0}, {18.0, 14.0}}, identifier: 'camera.fill', label: 'Camera' <AX element pid: 12929, elementOrHash.elementID: 5100572240.1665>
+                                        StaticText, 0x107d68470, {{130.0, 11278.7}, {134.7, 44.0}}, label: 'Show animation' <AX element pid: 12929, elementOrHash.elementID: 5099853056.1666>
+                                      StaticText, 0x107e7d310, {{22.0, 11340.6}, {355.0, 67.0}}, label: 'Photos: from the free-exercise-db project's image set; copyright belongs to their original owners. Tags on each animation say whether it is a photo or an illustration drawn for this plan.' <AX element pid: 12929, elementOrHash.elementID: 5100572672.1155>
+                                      StaticText, 0x107e7d430, {{22.0, 11417.6}, {346.0, 50.3}}, label: 'Your daily yoga and follow-along routines are listed below. Videos belong to their creators; this page only links to them.' <AX element pid: 12929, elementOrHash.elementID: 5100573984.1156>
+                                      StaticText, 0x107e7d550, {{22.0, 11508.0}, {108.7, 30.0}}, label: 'Where to go' <AX element pid: 12929, elementOrHash.elementID: 5100574768.1157>
+                                      StaticText, 0x107e7d670, {{37.7, 11552.0}, {332.3, 76.7}}, label: 'Runs and vest walks: cleared park paths and paved trails. Cities usually clear main paths within a day or two of heavy snow; ravine and woodland trails often wait much longer.' <AX element pid: 12929, elementOrHash.elementID: 5102793376.1158>
+                                      StaticText, 0x107e7d790, {{37.7, 11636.6}, {330.7, 57.3}}, label: 'Hikes close to home: local woods, parks and river valleys. Most ravine trails aren’t maintained: microspikes.' <AX element pid: 12929, elementOrHash.elementID: 5102795264.1159>
+                                      StaticText, 0x107e7d8b0, {{37.7, 11702.0}, {308.3, 57.3}}, label: 'Snowshoeing close to home: golf-course snow loops of 1–2.5 km, usually from December, and city parks.' <AX element pid: 12929, elementOrHash.elementID: 5102797152.1160>
+                                      StaticText, 0x107e7d9d0, {{37.7, 11767.3}, {337.7, 57.3}}, label: 'Within an hour: larger conservation areas and trail networks (16+ km); winter-experienced hikers only for the exposed ones.' <AX element pid: 12929, elementOrHash.elementID: 5100577328.1161>
+                                      StaticText, 0x107e7daf0, {{37.7, 11832.6}, {342.3, 57.3}}, label: 'XC skiing and snowshoeing, with rentals: Nordic centres near you usually groom 25+ km and rent skis and snowshoes.' <AX element pid: 12929, elementOrHash.elementID: 5100578544.1162>
+                                      StaticText, 0x107e7dc10, {{37.7, 11898.0}, {340.0, 57.3}}, label: 'Skating dates: outdoor rinks and skating trails (bring skates or rent them). Late November to March.' <AX element pid: 12929, elementOrHash.elementID: 5100580432.1163>
+                                      StaticText, 0x107e7dd30, {{37.7, 11963.3}, {331.3, 57.3}}, label: 'Stair intervals: a long public staircase (about 100 steps), a stadium or a bridge stair. Skip them when icy.' <AX element pid: 12929, elementOrHash.elementID: 5100582320.1164>
+                                      StaticText, 0x107e7de50, {{37.7, 12028.6}, {339.0, 57.3}}, label: 'Group hikes: local hiking clubs often welcome non-members, including winter ski and snowshoe trips.' <AX element pid: 12929, elementOrHash.elementID: 5101684832.1165>
+                                      StaticText, 0x107e7df70, {{22.0, 12126.0}, {25.3, 30.0}}, label: 'Kit' <AX element pid: 12929, elementOrHash.elementID: 5017503632.1166>
+                                      StaticText, 0x107e7e090, {{37.7, 12170.0}, {341.7, 57.3}}, label: 'Buy first: microspikes, such as Kahtoola MICROspikes. Ice is the one winter hazard that can end a season.' <AX element pid: 12929, elementOrHash.elementID: 5101688304.1167>
+                                      StaticText, 0x107e7e1b0, {{37.7, 12235.3}, {327.3, 38.3}}, label: 'Optional: trekking poles, and a doorway pull-up bar for bad-weather days.' <AX element pid: 12929, elementOrHash.elementID: 5101690192.1168>
+                                      StaticText, 0x107e7e2d0, {{37.7, 12281.6}, {335.3, 38.3}}, label: 'Rent before you buy: snowshoes and XC skis (most ski centres rent them).' <AX element pid: 12929, elementOrHash.elementID: 5101692080.1169>
+                                      StaticText, 0x107e7e3f0, {{37.7, 12328.0}, {328.7, 57.3}}, label: 'Layers: base, mid, shell. Start a little cold, bring water and snacks, carry a headlamp on short days.' <AX element pid: 12929, elementOrHash.elementID: 5101693968.1170>
+                                      StaticText, 0x107e7e510, {{22.0, 12425.3}, {260.7, 30.0}}, label: 'Follow-along videos, in order' <AX element pid: 12929, elementOrHash.elementID: 5099854384.1171>
+                                      StaticText, 0x107e7e630, {{22.0, 12473.3}, {195.3, 20.7}}, label: 'The 10, weekly form check' <AX element pid: 12929, elementOrHash.elementID: 5099856720.1172>
+                                      Button, 0x107f7fd30, {{346.0, 12473.3}, {34.0, 18.0}}, label: 'Open The 10, weekly form check' <AX element pid: 12929, elementOrHash.elementID: 5099859040.1173>
+                                      StaticText, 0x107e7e750, {{22.0, 12496.0}, {303.3, 36.0}}, label: 'McGill Big 3 Core Routine (3.5 min, guided). Do it along with the video once a week.' <AX element pid: 12929, elementOrHash.elementID: 5099857152.1174>
+                                      StaticText, 0x107e7e870, {{22.0, 12548.3}, {130.7, 20.7}}, label: 'The 10, technique' <AX element pid: 12929, elementOrHash.elementID: 5099859936.1175>
+                                      Button, 0x107e7e990, {{346.0, 12548.3}, {34.0, 18.0}}, label: 'Open The 10, technique' <AX element pid: 12929, elementOrHash.elementID: 5022038240.1176>
+                                      StaticText, 0x107d687d0, {{22.0, 12571.0}, {240.3, 18.0}}, label: 'The Big 3, Stronglife Physiotherapy' <AX element pid: 12929, elementOrHash.elementID: 5099860848.1177>
+                                      StaticText, 0x107e7eab0, {{22.0, 12605.3}, {143.0, 20.7}}, label: 'Pre-hike or pre-run' <AX element pid: 12929, elementOrHash.elementID: 5099863088.1178>
+                                      Button, 0x107d68b60, {{346.0, 12605.3}, {34.0, 18.0}}, label: 'Open Pre-hike or pre-run' <AX element pid: 12929, elementOrHash.elementID: 5099864624.1179>
+                                      StaticText, 0x107d68ef0, {{22.0, 12628.0}, {275.0, 36.0}}, label: '10-Min Snowboard Yoga (SNOGA), by a physical therapist.' <AX element pid: 12929, elementOrHash.elementID: 5100584208.1180>
+                                      StaticText, 0x107e7ebd0, {{22.0, 12680.3}, {152.0, 20.7}}, label: 'Pre-hike, alternative' <AX element pid: 12929, elementOrHash.elementID: 5099865872.1181>
+                                      Button, 0x107d69260, {{346.0, 12680.3}, {34.0, 18.0}}, label: 'Open Pre-hike, alternative' <AX element pid: 12929, elementOrHash.elementID: 5099868192.1182>
+                                      StaticText, 0x107d695b0, {{22.0, 12703.0}, {259.7, 18.0}}, label: '10-Minute Mobility Workout for Hikers' <AX element pid: 12929, elementOrHash.elementID: 5099866304.1183>
+                                      StaticText, 0x107d69950, {{22.0, 12737.3}, {71.7, 20.7}}, label: 'Post-hike' <AX element pid: 12929, elementOrHash.elementID: 5099869088.1184>
+                                      Button, 0x107d69cb0, {{346.0, 12737.3}, {34.0, 18.0}}, label: 'Open Post-hike' <AX element pid: 12929, elementOrHash.elementID: 5020750784.1185>
+                                      StaticText, 0x107d6a030, {{22.0, 12760.0}, {256.3, 36.0}}, label: '12 Minute Post-Hike Yoga Flow, Yoga with Amanda' <AX element pid: 12929, elementOrHash.elementID: 5099870000.1186>
+                                      StaticText, 0x107d6a3a0, {{22.0, 12812.3}, {108.0, 20.7}}, label: 'Yoga evening 1' <AX element pid: 12929, elementOrHash.elementID: 5021100656.1187>
+                                      Button, 0x107d6a700, {{346.0, 12812.3}, {34.0, 18.0}}, label: 'Open Yoga evening 1' <AX element pid: 12929, elementOrHash.elementID: 5021112576.1188>
+                                      StaticText, 0x107d6aa80, {{22.0, 12835.0}, {310.7, 18.0}}, label: 'Yoga For Lower Back Pain, Yoga With Adriene' <AX element pid: 12929, elementOrHash.elementID: 5021094096.1189>
+                                      StaticText, 0x107d6add0, {{22.0, 12869.3}, {111.3, 20.7}}, label: 'Yoga evening 2' <AX element pid: 12929, elementOrHash.elementID: 5102800176.1190>
+                                      Button, 0x107d6b130, {{346.0, 12869.3}, {34.0, 18.0}}, label: 'Open Yoga evening 2' <AX element pid: 12929, elementOrHash.elementID: 5021119552.1191>
+                                      StaticText, 0x107d6b490, {{22.0, 12892.0}, {287.7, 36.0}}, label: 'Yoga For Tight Hamstrings & Lower Back, Yoga With Adriene' <AX element pid: 12929, elementOrHash.elementID: 5102800608.1192>
+                                      StaticText, 0x107d6b800, {{22.0, 12944.3}, {111.0, 20.7}}, label: 'Yoga evening 3' <AX element pid: 12929, elementOrHash.elementID: 5102802176.1193>
+                                      Button, 0x107d6bb70, {{346.0, 12944.3}, {34.0, 18.0}}, label: 'Open Yoga evening 3' <AX element pid: 12929, elementOrHash.elementID: 5102804496.1194>
+                                      StaticText, 0x107d6bed0, {{22.0, 12967.0}, {265.3, 18.0}}, label: 'Yoga For Back Pain, Yoga With Adriene' <AX element pid: 12929, elementOrHash.elementID: 5102802608.1195>
+                                      StaticText, 0x107d6c240, {{22.0, 13001.3}, {111.7, 20.7}}, label: 'Yoga evening 4' <AX element pid: 12929, elementOrHash.elementID: 5102805392.1196>
+                                      Button, 0x107d6c5d0, {{346.0, 13001.3}, {34.0, 18.0}}, label: 'Open Yoga evening 4' <AX element pid: 12929, elementOrHash.elementID: 5102808192.1197>
+                                      StaticText, 0x107d6c950, {{22.0, 13024.0}, {291.3, 18.0}}, label: '10 Minute Daily Hip Flexor Mobility Routine' <AX element pid: 12929, elementOrHash.elementID: 5102806304.1198>
+                                      StaticText, 0x107f7fe50, {{22.0, 13058.3}, {111.0, 20.7}}, label: 'Busy-day swap' <AX element pid: 12929, elementOrHash.elementID: 5102809088.1199>
+                                      Button, 0x107f7ff70, {{346.0, 13058.3}, {34.0, 18.0}}, label: 'Open Busy-day swap' <AX element pid: 12929, elementOrHash.elementID: 5102811888.1200>
+                                      StaticText, 0x107f80090, {{22.0, 13081.0}, {243.0, 36.0}}, label: '5 Minute Morning Mobility Routine, Tom Merrick' <AX element pid: 12929, elementOrHash.elementID: 5102810000.1201>
+                                      StaticText, 0x107f801b0, {{22.0, 13133.3}, {157.0, 20.7}}, label: 'If you ride this winter' <AX element pid: 12929, elementOrHash.elementID: 5102812784.1202>
+                                      Button, 0x107f802d0, {{346.0, 13133.3}, {34.0, 18.0}}, label: 'Open If you ride this winter' <AX element pid: 12929, elementOrHash.elementID: 5102815584.1203>
+                                      StaticText, 0x107f803f0, {{22.0, 13156.0}, {292.7, 18.0}}, label: '9 Minute Beginner Yoga For Snowboarders' <AX element pid: 12929, elementOrHash.elementID: 5102813696.1204>
+                                      StaticText, 0x107f80510, {{22.0, 13222.0}, {45.0, 30.0}}, label: 'Apps' <AX element pid: 12929, elementOrHash.elementID: 5102817344.1205>
+                                      StaticText, 0x107f80630, {{37.7, 13266.0}, {331.0, 57.3}}, label: 'Hevy or Strong: one routine per gym day per block, same 5 lifts, same order. Test one phone-free session first.' <AX element pid: 12929, elementOrHash.elementID: 5102819904.1206>
+                                      StaticText, 0x107f80750, {{37.7, 13331.3}, {337.7, 57.3}}, label: 'Apple Watch Custom Workouts: save the run/walk and the Thursday intervals once; the watch taps you through every switch.' <AX element pid: 12929, elementOrHash.elementID: 5102821792.1207>
+                                      StaticText, 0x107f80870, {{37.7, 13396.6}, {329.0, 57.3}}, label: 'This page: the card for today, the swaps, the check-in. The timers here work too, but the watch is better on the move.' <AX element pid: 12929, elementOrHash.elementID: 5102823680.1208>
+                                      StaticText, 0x107f809c0, {{22.0, 13494.0}, {305.3, 30.0}}, label: 'If you add snowboarding or skiing' <AX element pid: 12929, elementOrHash.elementID: 5102824112.1209>
+                                      StaticText, 0x107c54bc0, {{37.7, 13538.0}, {327.3, 57.3}}, label: '1 riding day a week: it replaces the non-hike weekend day. Pre-hike flow at the base; no intervals the day before you ride.' <AX element pid: 12929, elementOrHash.elementID: 5102826672.1210>
+                                      StaticText, 0x107c54ce0, {{37.7, 13603.3}, {335.7, 76.7}}, label: '2 riding days a week: riding replaces the non-hike weekend day and Thursday’s intervals. Keep the Tuesday run/walk and all three gym sessions.' <AX element pid: 12929, elementOrHash.elementID: 5102828560.1211>
+                                      StaticText, 0x107c54f40, {{37.7, 13688.0}, {322.7, 38.3}}, label: 'Trip weeks: an easy week. The 10 every morning, Easy Strength at 1 × 5, no intervals.' <AX element pid: 12929, elementOrHash.elementID: 5102830448.1212>
+                                    Other, 0x107c55060, {{369.0, 116.0}, {30.0, 423.0}}, label: 'Vertical scroll bar, 33 pages', value: 0% <AX element pid: 12929, elementOrHash.elementID: 5021880784.836>
+                                      Other, 0x107c55180, {{396.0, 119.0}, {3.0, 36.0}} <AX element pid: 12929, elementOrHash.elementID: 5021881248.1213>
+                                    Other, 0x107c552a0, {{369.0, 116.0}, {30.0, 423.0}}, label: 'Vertical scroll bar, 33 pages', value: 0% <AX element pid: 12929, elementOrHash.elementID: 5021880784.836>
+                                      Other, 0x107e7ecf0, {{396.0, 119.0}, {3.0, 36.0}} <AX element pid: 12929, elementOrHash.elementID: 5021881248.1213>
+                          Other, 0x107e7ee10, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4468049056.456>
+                            Other, 0x107e7ef30, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4570192032.459>
+              Other, 0x107e7f050, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 12929, elementOrHash.elementID: 4468522000.10>
+                Other, 0x107e7f170, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4463943040.12>
+                  TabBar, 0x107e7f290, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar' <AX element pid: 12929, elementOrHash.elementID: 4468554080.15>
+                    Other, 0x107e7f3b0, {{21.0, 791.0}, {360.0, 62.0}} <AX element pid: 12929, elementOrHash.elementID: 4468255440.18>
+                      Other, 0x107e7f4d0, {{21.0, 791.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4467282464.21>
+                      Other, 0x107e7f5f0, {{21.0, 791.0}, {360.0, 62.0}} <AX element pid: 12929, elementOrHash.elementID: 4468555904.22>
+                        Button, 0x107e7f710, {{25.0, 795.0}, {74.0, 54.0}}, identifier: 'sun.max', label: 'Today' <AX element pid: 12929, elementOrHash.elementID: 4505252864.27>
+                          Image, 0x107e7f830, {{48.0, 800.0}, {29.0, 29.3}}, identifier: 'sun.max.fill', label: 'brightness higher' <AX element pid: 12929, elementOrHash.elementID: 4464995824.38>
+                        Button, 0x107e7f950, {{93.1, 795.0}, {74.0, 54.0}}, identifier: 'calendar', label: 'Week' <AX element pid: 12929, elementOrHash.elementID: 4488491520.28>
+                          Image, 0x107e7fa70, {{116.1, 802.3}, {29.0, 25.0}}, identifier: 'calendar', label: 'calendar' <AX element pid: 12929, elementOrHash.elementID: 4463811536.39>
+                        Button, 0x107e7fb90, {{161.2, 795.0}, {77.0, 54.0}}, identifier: 'map', label: '12 weeks' <AX element pid: 12929, elementOrHash.elementID: 4522146816.29>
+                          Image, 0x107e7fcb0, {{185.2, 801.7}, {29.7, 26.3}}, identifier: 'map.fill', label: 'show map' <AX element pid: 12929, elementOrHash.elementID: 4468522928.40>
+                        Button, 0x107e7fdd0, {{232.3, 795.0}, {76.7, 54.0}}, identifier: 'checklist', label: 'Check-in' <AX element pid: 12929, elementOrHash.elementID: 4505241088.30>
+                          Image, 0x107e7fef0, {{254.3, 801.3}, {32.0, 27.3}}, identifier: 'checklist', label: 'checklist' <AX element pid: 12929, elementOrHash.elementID: 4464972672.41>
+                        Button, 0x107e80010, {{303.0, 795.0}, {74.0, 54.0}}, identifier: 'ellipsis.circle', label: 'More', Selected <AX element pid: 12929, elementOrHash.elementID: 4505442816.31>
+                          Image, 0x107e80130, {{326.0, 801.3}, {27.3, 27.3}}, identifier: 'ellipsis.circle.fill', label: 'More' <AX element pid: 12929, elementOrHash.elementID: 4465081952.42>
+                      Other, 0x107e80250, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4468569984.23>
+                        Other, 0x107e80370, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4463876592.32>
+                          Other, 0x107e80490, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4468557344.43>
+                          Other, 0x107e805b0, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4463913120.44>
+                            Other, 0x107e806d0, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4463932368.49>
+                              Other, 0x107e807f0, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4463934448.53>
+                                Other, 0x107e80910, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4463938544.57>
+                              Other, 0x107e80a30, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4463913584.54>
+                            Other, 0x107e80b50, {{303.0, 795.0}, {74.0, 54.0}} <AX element pid: 12929, elementOrHash.elementID: 4463829840.50>
+                Other, 0x107e80c70, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 12929, elementOrHash.elementID: 4468123264.13>
+                  Other, 0x107e80d90, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 12929, elementOrHash.elementID: 4467293248.16>
+                    Other, 0x107e80eb0, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 12929, elementOrHash.elementID: 4467295200.19>
+                      Other, 0x107e80fd0, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 12929, elementOrHash.elementID: 4467297744.24>
+                        Other, 0x107e810f0, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 12929, elementOrHash.elementID: 4467299680.33>
+                          Other, 0x107e81210, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 12929, elementOrHash.elementID: 4467298976.45>
+                      Other, 0x107e81330, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 12929, elementOrHash.elementID: 4467303296.25>
+                        Other, 0x107e81450, {{0.0, 791.0}, {402.0, 83.0}} <AX element pid: 12929, elementOrHash.elementID: 4467309760.34>
+  Window, 0x107e81570, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4509473280.1820>
+    Other, 0x107e81690, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 5101903952.1822>
+      Other, 0x107e817b0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 5100632672.1824>
+      Other, 0x107e818d0, {{0.0, 539.0}, {402.0, 335.0}} <AX element pid: 12929, elementOrHash.elementID: 5101908032.1825>
+        Other, 0x107e819f0, {{0.0, 539.0}, {402.0, 335.0}}, identifier: 'inputView' <AX element pid: 12929, elementOrHash.elementID: 5020705360.1827>
+  Window, 0x107e81b10, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 4518243328.1821>
+    Other, 0x107e81c30, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 12929, elementOrHash.elementID: 5101863520.1823>
+      Other, 0x107e81d50, {{0.0, 539.0}, {402.0, 335.0}} <AX element pid: 12929, elementOrHash.elementID: 5101864800.1826>
+        Other, 0x107e81e70, {{0.0, 539.0}, {402.0, 44.0}}, identifier: 'SystemInputAssistantView' <AX element pid: 12929, elementOrHash.elementID: 4463814848.1828>
+          Other, 0x107e81f90, {{0.0, 539.0}, {402.0, 44.0}} <AX element pid: 12929, elementOrHash.elementID: 4464010368.1832>
+            Other, 0x107e820b0, {{0.0, 539.0}, {402.0, 44.0}}, identifier: 'CenterPageView' <AX element pid: 12929, elementOrHash.elementID: 5102895632.1837>
+              Other, 0x107e821d0, {{0.0, -61.0}, {402.0, 1244.0}} <AX element pid: 12929, elementOrHash.elementID: 5020355248.1842>
+                ScrollView, 0x107e822f0, {{0.0, 539.0}, {402.0, 44.0}} <AX element pid: 12929, elementOrHash.elementID: 4518651904.1845>
+              Other, 0x107e82410, {{0.0, 539.0}, {402.0, 44.0}} <AX element pid: 12929, elementOrHash.elementID: 5100588800.1843>
+                Other, 0x107e82530, {{0.0, 539.0}, {402.0, 44.0}}, label: 'Typing Predictions' <AX element pid: 12929, elementOrHash.elementID: 5102889232.1846>
+                  Other, 0x107e82650, {{0.0, 539.0}, {402.0, 44.0}} <AX element pid: 12929, elementOrHash.elementID: 5102896112.1884>
+                    Other, 0x107e82770, {{0.0, 539.0}, {402.0, 44.0}} <AX element pid: 12929, elementOrHash.elementID: 5101876960.1885>
+                      Other, 0x107e82890, {{0.0, 539.0}, {134.0, 44.0}} <AX element pid: 12929, elementOrHash.elementID: 5102973568.1886>
+                      Other, 0x107e829b0, {{134.0, 539.0}, {134.0, 44.0}} <AX element pid: 12929, elementOrHash.elementID: 5100069024.1887>
+                      Other, 0x107e82ad0, {{268.0, 539.0}, {134.0, 44.0}} <AX element pid: 12929, elementOrHash.elementID: 5100108704.1888>
+        Other, 0x107e82bf0, {{0.0, 539.0}, {402.0, 335.0}} <AX element pid: 12929, elementOrHash.elementID: 5099978752.1829>
+          Other, 0x107e82d10, {{0.0, 539.0}, {402.0, 335.0}} <AX element pid: 12929, elementOrHash.elementID: 5102990256.1833>
+            Other, 0x107e82e30, {{0.0, 539.0}, {402.0, 335.0}} <AX element pid: 12929, elementOrHash.elementID: 5100587168.1838>
+        Other, 0x107e82f50, {{0.0, 583.0}, {402.0, 233.0}} <AX element pid: 12929, elementOrHash.elementID: 5101901984.1830>
+          Keyboard, 0x107e83070, {{0.0, 583.0}, {402.0, 233.0}} <AX element pid: 12929, elementOrHash.elementID: 5102945296.1834>
+            Other, 0x107e83190, {{0.0, 583.0}, {402.0, 233.0}} <AX element pid: 12929, elementOrHash.elementID: 5102880944.1839>
+              Other, 0x107e832b0, {{0.0, 583.0}, {402.0, 233.0}}, identifier: 'UIKeyboardLayoutStar Preview' <AX element pid: 12929, elementOrHash.elementID: 4518316032.1844>
+                Key, 0x107e833d0, {{0.0, 583.0}, {0.0, 0.0}}, label: 'Padding-Left' <AX element pid: 12929, elementOrHash.elementID: 105553221428528.1847>
+                Key, 0x107e834f0, {{4.7, 590.0}, {39.3, 54.0}}, label: 'q' <AX element pid: 12929, elementOrHash.elementID: 105553221405024.1848>
+                Key, 0x107e83610, {{44.0, 590.0}, {39.7, 54.0}}, label: 'w' <AX element pid: 12929, elementOrHash.elementID: 105553221406464.1849>
+                Key, 0x107e83730, {{83.7, 590.0}, {39.3, 54.0}}, label: 'e' <AX element pid: 12929, elementOrHash.elementID: 105553221406784.1850>
+                Key, 0x107e83850, {{123.0, 590.0}, {39.7, 54.0}}, label: 'r' <AX element pid: 12929, elementOrHash.elementID: 105553221403424.1851>
+                Key, 0x107e83970, {{162.7, 590.0}, {39.3, 54.0}}, label: 't' <AX element pid: 12929, elementOrHash.elementID: 105553221407984.1852>
+                Key, 0x107e83a90, {{202.0, 590.0}, {39.7, 54.0}}, label: 'y' <AX element pid: 12929, elementOrHash.elementID: 105553221418384.1853>
+                Key, 0x107e83bb0, {{241.7, 590.0}, {39.3, 54.0}}, label: 'u' <AX element pid: 12929, elementOrHash.elementID: 105553221418544.1854>
+                Key, 0x107e83cd0, {{281.0, 590.0}, {39.7, 54.0}}, label: 'i' <AX element pid: 12929, elementOrHash.elementID: 105553221418704.1855>
+                Key, 0x107e83df0, {{320.7, 590.0}, {39.3, 54.0}}, label: 'o' <AX element pid: 12929, elementOrHash.elementID: 105553221418864.1856>
+                Key, 0x107e83f10, {{360.0, 590.0}, {39.7, 54.0}}, label: 'p' <AX element pid: 12929, elementOrHash.elementID: 105553221417504.1857>
+                Key, 0x107e84030, {{0.0, 583.0}, {0.0, 0.0}}, label: 'Padding-Right' <AX element pid: 12929, elementOrHash.elementID: 105553221417664.1858>
+                Key, 0x107e84150, {{0.0, 583.0}, {0.0, 0.0}}, label: 'Padding-Left' <AX element pid: 12929, elementOrHash.elementID: 105553221417824.1859>
+                Key, 0x107e84270, {{24.3, 644.0}, {39.3, 54.0}}, label: 'a' <AX element pid: 12929, elementOrHash.elementID: 105553221417984.1860>
+                Key, 0x107f80ae0, {{63.7, 644.0}, {39.7, 54.0}}, label: 's' <AX element pid: 12929, elementOrHash.elementID: 105553221418144.1861>
+                Key, 0x107f80c00, {{103.3, 644.0}, {39.3, 54.0}}, label: 'd' <AX element pid: 12929, elementOrHash.elementID: 105553221416704.1862>
+                Key, 0x107f80d20, {{142.7, 644.0}, {39.7, 54.0}}, label: 'f' <AX element pid: 12929, elementOrHash.elementID: 105553221416864.1863>
+                Key, 0x107f80e40, {{182.3, 644.0}, {39.3, 54.0}}, label: 'g' <AX element pid: 12929, elementOrHash.elementID: 105553221417024.1864>
+                Key, 0x107f80f60, {{221.7, 644.0}, {39.7, 54.0}}, label: 'h' <AX element pid: 12929, elementOrHash.elementID: 105553221417184.1865>
+                Key, 0x107f81080, {{261.3, 644.0}, {39.3, 54.0}}, label: 'j' <AX element pid: 12929, elementOrHash.elementID: 105553221417344.1866>
+                Key, 0x107f811a0, {{300.7, 644.0}, {39.7, 54.0}}, label: 'k' <AX element pid: 12929, elementOrHash.elementID: 105553221416064.1867>
+                Key, 0x107f812c0, {{340.3, 644.0}, {39.3, 54.0}}, label: 'l' <AX element pid: 12929, elementOrHash.elementID: 105553221416224.1868>
+                Key, 0x107f813e0, {{0.0, 583.0}, {0.0, 0.0}}, label: 'Padding-Right' <AX element pid: 12929, elementOrHash.elementID: 105553221416384.1869>
+                Button, 0x107f81500, {{4.7, 698.0}, {51.3, 54.0}}, identifier: 'shift', label: 'shift' <AX element pid: 12929, elementOrHash.elementID: 105553221416544.1870>
+                Key, 0x107f81620, {{0.0, 583.0}, {0.0, 0.0}}, label: 'Padding-Left' <AX element pid: 12929, elementOrHash.elementID: 105553221415264.1871>
+                Key, 0x107f81740, {{63.7, 698.0}, {39.7, 54.0}}, label: 'z' <AX element pid: 12929, elementOrHash.elementID: 105553221415424.1872>
+                Key, 0x107f81860, {{103.3, 698.0}, {39.3, 54.0}}, label: 'x' <AX element pid: 12929, elementOrHash.elementID: 105553221415584.1873>
+                Key, 0x107f81ad0, {{142.7, 698.0}, {39.7, 54.0}}, label: 'c' <AX element pid: 12929, elementOrHash.elementID: 105553221415744.1874>
+                Key, 0x107f81bf0, {{182.3, 698.0}, {39.3, 54.0}}, label: 'v' <AX element pid: 12929, elementOrHash.elementID: 105553221415904.1875>
+                Key, 0x107f81d10, {{221.7, 698.0}, {39.7, 54.0}}, label: 'b' <AX element pid: 12929, elementOrHash.elementID: 105553221407104.1876>
+                Key, 0x107d6ccc0, {{261.3, 698.0}, {39.3, 54.0}}, label: 'n' <AX element pid: 12929, elementOrHash.elementID: 105553221406064.1877>
+                Key, 0x107c553c0, {{300.7, 698.0}, {39.7, 54.0}}, label: 'm' <AX element pid: 12929, elementOrHash.elementID: 105553221413904.1878>
+                Key, 0x107e84390, {{0.0, 583.0}, {0.0, 0.0}}, label: 'Padding-Right' <AX element pid: 12929, elementOrHash.elementID: 105553221414704.1879>
+                Key, 0x107e844b0, {{348.0, 698.0}, {51.7, 54.0}}, identifier: 'delete', label: 'delete' <AX element pid: 12929, elementOrHash.elementID: 105553221405104.1880>
+                Key, 0x107e845d0, {{4.7, 752.0}, {98.7, 54.0}}, identifier: 'more', label: 'numbers' <AX element pid: 12929, elementOrHash.elementID: 105553221413664.1881>
+                Key, 0x107e846f0, {{103.3, 752.0}, {197.3, 54.0}}, identifier: 'space', label: ' ' <AX element pid: 12929, elementOrHash.elementID: 105553221414144.1882>
+                Button, 0x107e84810, {{300.7, 752.0}, {99.0, 54.0}}, identifier: 'Return', label: 'return' <AX element pid: 12929, elementOrHash.elementID: 105553221405904.1883>
+        Other, 0x107e84b30, {{0.0, 583.0}, {402.0, 291.0}} <AX element pid: 12929, elementOrHash.elementID: 5100731104.1831>
+          Button, 0x107e84c50, {{8.5, 805.7}, {68.1, 68.7}}, label: 'Emoji' <AX element pid: 12929, elementOrHash.elementID: 5101990432.1835>
+            StaticText, 0x107e84d70, {{8.5, 805.7}, {0.0, 0.0}} <AX element pid: 12929, elementOrHash.elementID: 5100052512.1840>
+          Button, 0x107c554e0, {{325.4, 805.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate' <AX element pid: 12929, elementOrHash.elementID: 5100740640.1836>
+            StaticText, 0x107d6d020, {{325.4, 805.4}, {0.0, 0.0}} <AX element pid: 12929, elementOrHash.elementID: 5100743200.1841>
+          Button, 0x107d6d3b0, {{325.4, 805.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate' <AX element pid: 12929, elementOrHash.elementID: 5100740640.1836>
+            StaticText, 0x107d6d700, {{325.4, 805.4}, {0.0, 0.0}} <AX element pid: 12929, elementOrHash.elementID: 5100743200.1841>

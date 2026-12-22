@@ -1,0 +1,418 @@
+accessibility tree of Today (61 controls checked)
+Optional(Attributes: Application, 0x107f992d0, pid: 45763, label: 'Earn the View'
+Element subtree:
+ →Application, 0x107f992d0, pid: 45763, label: 'Earn the View'
+    Window (Main), 0x107f993f0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x107f997b0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x107f998d0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x107f99510, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x107f99630, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x107f999f0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x107f99b10, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x107f99c30, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x107f99d50, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x107f99e70, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x107f99f90, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x107f9a0b0, {{0.0, 0.0}, {402.0, 874.0}}
+                            NavigationBar, 0x107f9a1d0, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Today'
+                              StaticText, 0x107f9a2f0, {{200.3, 83.3}, {1.0, 1.3}}, label: 'Today'
+                                Other, 0x107f9a410, {{200.3, 83.3}, {1.0, 1.3}}
+                                  Other, 0x107f9a530, {{0.0, 0.0}, {0.0, 0.0}}
+                            Other, 0x107f9a650, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x107f9a770, {{0.0, 0.0}, {402.0, 874.0}}
+                                Other, 0x107f9a890, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x107f9a9b0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    ScrollView, 0x107f9aad0, {{0.0, 0.0}, {402.0, 874.0}}
+                                      Other, 0x107f9abf0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x107f9ad10, {{0.0, 0.0}, {402.0, 170.8}}
+                                        Other, 0x107f9ae30, {{0.0, 726.2}, {402.0, 147.8}}
+                                      Other, 0x107f9af50, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x107f9b070, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Image, 0x107f9b190, {{-120.0, 731.0}, {642.0, 286.0}}, identifier: 'AdditionalDimmingOverlay'
+                                          Other, 0x107f9b2b0, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x107f9b3d0, {{0.0, 726.2}, {402.0, 147.8}}
+                                          Other, 0x107f9b4f0, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x107f9b610, {{0.0, 726.2}, {402.0, 147.8}}
+                                            Other, 0x107f9b730, {{0.0, 726.2}, {402.0, 147.8}}
+                                      Other, 0x107f9b850, {{0.0, 116.0}, {402.0, 6531.0}}
+                                        Other, 0x107f9b970, {{0.0, 116.0}, {402.0, 322.0}}
+                                          Other, 0x107f9ba90, {{0.0, 387.3}, {402.0, 50.7}}
+                                          StaticText, 0x107f9bbb0, {{16.0, 137.0}, {187.0, 18.0}}, identifier: 'band-kicker', label: 'Week 1 of 12, Block 1: Rebuild'
+                                          Button, 0x107f9bcd0, {{243.0, 124.0}, {44.0, 44.0}}, identifier: 'day-prev', label: 'Previous day'
+                                          Button, 0x107f9bdf0, {{287.0, 124.0}, {55.0, 44.0}}, identifier: 'day-today', label: 'Today', Disabled
+                                          Button, 0x107f9bf10, {{342.0, 124.0}, {44.0, 44.0}}, identifier: 'day-next', label: 'Next day'
+                                          StaticText, 0x107f9c030, {{16.0, 176.0}, {226.3, 96.0}}, identifier: 'screen-today', label: 'Today, Monday, December 21'
+                                          Button, 0x107f9c150, {{16.0, 280.0}, {339.7, 45.0}}, label: 'Heavy Monday. Hard sets, clean reps. Stop 1–2 short, never at failure.', value: collapsed
+                                          Other, 0x107f9c270, {{16.0, 333.0}, {90.0, 41.0}}, identifier: 'today-count', label: '0 of 17 items done'
+                                            StaticText, 0x107f9c390, {{16.0, 333.0}, {17.0, 41.0}}, label: '0'
+                                            StaticText, 0x107f9c4b0, {{41.0, 352.0}, {65.0, 18.0}}, label: 'of 17 done'
+                                        Other, 0x107f9c5d0, {{10.0, 442.0}, {382.0, 2438.0}}, label: 'The 10, 0 of 9 done'
+                                          Image, 0x107f9c6f0, {{30.3, 491.7}, {19.7, 27.0}}, identifier: 'figure.cooldown', label: 'figure.cooldown'
+                                          StaticText, 0x107f9c810, {{66.0, 477.0}, {68.7, 36.0}}, label: 'The 10'
+                                          StaticText, 0x107f9c930, {{66.0, 515.0}, {61.3, 18.0}}, label: '10–15 min'
+                                          Other, 0x107f9ca50, {{325.0, 455.0}, {54.0, 54.0}}, label: '0 of 9 done'
+                                            StaticText, 0x107f9cb70, {{342.5, 473.0}, {19.0, 18.0}}, label: '0/9'
+                                          Button, 0x107f9cc90, {{329.3, 508.0}, {45.7, 44.0}}, identifier: 'tickall-ten', label: 'Tick all'
+                                          Button, 0x107f9cdb0, {{26.0, 564.0}, {120.7, 18.0}}, identifier: 'why-session-ten', label: 'Why this session', value: collapsed
+                                            Image, 0x107f9ced0, {{28.0, 568.0}, {6.0, 10.0}}, identifier: 'chevron.right', label: 'Forward'
+                                            StaticText, 0x107f9cff0, {{38.7, 564.0}, {108.0, 18.0}}, label: 'Why this session'
+                                          StaticText, 0x107f9d110, {{26.0, 608.0}, {141.7, 24.0}}, label: '90/90 breathing'
+                                          StaticText, 0x107f9d230, {{26.0, 636.0}, {117.3, 26.7}}, label: '5 slow breaths'
+                                          Button, 0x107f9d350, {{326.0, 608.0}, {56.0, 56.0}}, identifier: 'tick-ten:br', label: '90/90 breathing, 5 slow breaths', value: not done
+                                            Image, 0x107f9d470, {{326.0, 608.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107f9d590, {{25.5, 671.5}, {97.0, 73.0}}, label: 'Enlarge demonstration: 90/90 breathing', value: illustration
+                                            Image, 0x107f9d6b0, {{26.0, 672.0}, {96.0, 72.0}}
+                                            StaticText, 0x107f9d7d0, {{37.0, 721.4}, {61.7, 15.7}}, label: 'Illustration'
+                                          StaticText, 0x107f9d8f0, {{134.0, 672.0}, {227.0, 41.7}}, label: 'On your back, feet on a wall. Ribs down, long exhale.'
+                                          Button, 0x107f9da10, {{26.0, 752.0}, {147.3, 44.0}}, identifier: 'more-ten:br', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107f9db30, {{28.0, 771.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107f9dc50, {{26.0, 752.0}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107f9dd70, {{26.0, 825.0}, {92.7, 24.0}}, label: 'Cat–camel'
+                                          StaticText, 0x107f9de90, {{26.0, 853.0}, {125.7, 26.7}}, label: '6–8 slow cycles'
+                                          Button, 0x107f9dfb0, {{326.0, 825.0}, {56.0, 56.0}}, identifier: 'tick-ten:cc', label: 'Cat–camel, 6–8 slow cycles', value: not done
+                                            Image, 0x107f9e0d0, {{326.0, 825.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107f9e1f0, {{25.5, 888.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Cat–camel', value: photo
+                                            Image, 0x107f9e310, {{26.0, 889.0}, {96.0, 63.7}}
+                                            StaticText, 0x107f9e430, {{37.0, 930.0}, {33.7, 15.7}}, label: 'Photo'
+                                          StaticText, 0x107f9e550, {{134.0, 889.0}, {208.7, 19.3}}, label: 'Gentle. No forcing at the ends.'
+                                          Button, 0x107f9e670, {{26.0, 960.7}, {147.3, 44.0}}, identifier: 'more-ten:cc', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107f9e790, {{28.0, 980.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107f9e8b0, {{26.0, 960.7}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107f9e9d0, {{26.0, 1033.6}, {280.0, 50.0}}, label: 'Half-kneeling hip-flexor stretch with a reach'
+                                          StaticText, 0x107f9eaf0, {{26.0, 1087.6}, {162.3, 26.7}}, label: '2 × 30–45 s per side'
+                                          Button, 0x107f9ec10, {{326.0, 1033.7}, {56.0, 56.0}}, identifier: 'tick-ten:hf', label: 'Half-kneeling hip-flexor stretch with a reach, 2 × 30–45 s per side', value: not done
+                                            Image, 0x107f9ed30, {{326.0, 1033.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107f9ee50, {{25.5, 1121.8}, {97.0, 64.7}}, label: 'Enlarge demonstration: Hip-flexor stretch', value: photo
+                                            Image, 0x107f9ef70, {{26.0, 1122.3}, {96.0, 63.7}}
+                                            StaticText, 0x107f9f090, {{37.0, 1163.3}, {33.7, 15.7}}, label: 'Photo'
+                                          StaticText, 0x107f9f1b0, {{134.0, 1122.3}, {241.0, 63.7}}, label: 'Tuck your pelvis before you shift forward. Reach the same-side arm overhead.'
+                                          Button, 0x107f9f2d0, {{26.0, 1194.0}, {84.7, 44.0}}, identifier: 'timer-ten:hf', label: 'Start a 45 second timer'
+                                            Image, 0x107f9f3f0, {{43.3, 1209.3}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer'
+                                            StaticText, 0x107f9f510, {{26.0, 1194.0}, {84.7, 44.0}}, label: '45 s'
+                                          Button, 0x107f9f630, {{26.0, 1246.0}, {147.3, 44.0}}, identifier: 'more-ten:hf', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107f9f750, {{28.0, 1265.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107f9f870, {{26.0, 1246.0}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107f9f990, {{26.0, 1319.0}, {107.0, 24.0}}, label: 'Glute bridge'
+                                          StaticText, 0x107f9fab0, {{26.0, 1347.0}, {235.7, 26.7}}, label: '2 × 10, 2 s squeeze at the top'
+                                          Button, 0x107f9fd20, {{326.0, 1319.0}, {56.0, 56.0}}, identifier: 'tick-ten:gb', label: 'Glute bridge, 2 × 10, 2 s squeeze at the top', value: not done
+                                            Image, 0x107c504e0, {{326.0, 1319.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107c85b70, {{25.5, 1382.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: Glute bridge', value: photo
+                                            Image, 0x107c8d890, {{26.0, 1383.0}, {96.0, 63.7}}
+                                            StaticText, 0x107de4ac0, {{37.0, 1423.9}, {33.7, 15.7}}, label: 'Photo'
+                                          StaticText, 0x107de6640, {{134.0, 1383.0}, {221.7, 41.7}}, label: 'Finish with your glutes, not your low back.'
+                                          Button, 0x107de6760, {{26.0, 1454.7}, {147.3, 44.0}}, identifier: 'more-ten:gb', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107de6880, {{28.0, 1474.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107de69a0, {{26.0, 1454.7}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107eb1350, {{26.0, 1527.6}, {120.0, 24.0}}, label: 'McGill curl-up'
+                                          StaticText, 0x107eb0f30, {{26.0, 1555.6}, {150.7, 26.7}}, label: '5, 3, 1 × 10 s holds'
+                                          Button, 0x107eb0b10, {{326.0, 1527.7}, {56.0, 56.0}}, identifier: 'tick-ten:cu', label: 'McGill curl-up, 5, 3, 1 × 10 s holds', value: not done
+                                            Image, 0x107eb06f0, {{326.0, 1527.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107de6ac0, {{25.5, 1591.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: McGill curl-up', value: illustration
+                                            Image, 0x107de6be0, {{26.0, 1591.7}, {96.0, 72.0}}
+                                            StaticText, 0x107de6d00, {{37.0, 1640.9}, {61.7, 15.7}}, label: 'Illustration'
+                                          StaticText, 0x107de6e20, {{134.0, 1591.6}, {237.3, 63.7}}, label: 'Hands under your low back, one knee bent. Head and shoulders lift as one unit.'
+                                          Button, 0x107de6f40, {{26.0, 1671.7}, {82.0, 44.0}}, identifier: 'timer-ten:cu', label: 'Start a 10 second timer'
+                                            Image, 0x107de7060, {{43.3, 1686.7}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer'
+                                            StaticText, 0x107de7180, {{26.0, 1671.7}, {82.0, 44.0}}, label: '10 s'
+                                          Button, 0x107de72a0, {{26.0, 1723.7}, {147.3, 44.0}}, identifier: 'more-ten:cu', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107de73c0, {{28.0, 1743.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107de74e0, {{26.0, 1723.7}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107de7600, {{26.0, 1796.6}, {91.0, 24.0}}, label: 'Side plank'
+                                          StaticText, 0x107de7720, {{26.0, 1824.6}, {172.3, 26.7}}, label: '5, 3, 1 × 10 s per side'
+                                          Button, 0x107de7840, {{326.0, 1796.7}, {56.0, 56.0}}, identifier: 'tick-ten:sp', label: 'Side plank, 5, 3, 1 × 10 s per side', value: not done
+                                            Image, 0x107de7960, {{326.0, 1796.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107de7a80, {{25.5, 1860.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: Side plank', value: photo
+                                            Image, 0x107de7ba0, {{26.0, 1860.7}, {96.0, 63.7}}
+                                            StaticText, 0x107de7cc0, {{37.0, 1901.6}, {33.7, 15.7}}, label: 'Photo'
+                                          StaticText, 0x107de7de0, {{134.0, 1860.6}, {219.3, 41.7}}, label: 'Knees, then feet. A straight line from ear to knee or ankle.'
+                                          Button, 0x107de8120, {{26.0, 1932.3}, {82.0, 44.0}}, identifier: 'timer-ten:sp', label: 'Start a 10 second timer'
+                                            Image, 0x107de8240, {{43.3, 1947.3}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer'
+                                            StaticText, 0x107de8360, {{26.0, 1932.3}, {82.0, 44.0}}, label: '10 s'
+                                          Button, 0x107de8480, {{26.0, 1984.3}, {147.3, 44.0}}, identifier: 'more-ten:sp', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107de85a0, {{28.0, 2003.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107de86c0, {{26.0, 1984.3}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107de87e0, {{26.0, 2057.2}, {73.3, 24.0}}, label: 'Bird dog'
+                                          StaticText, 0x107de8900, {{26.0, 2085.2}, {172.3, 26.7}}, label: '5, 3, 1 × 10 s per side'
+                                          Button, 0x107de8a20, {{326.0, 2057.3}, {56.0, 56.0}}, identifier: 'tick-ten:bd', label: 'Bird dog, 5, 3, 1 × 10 s per side', value: not done
+                                            Image, 0x107de8b40, {{326.0, 2057.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107de8c60, {{25.5, 2120.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Bird dog', value: illustration
+                                            Image, 0x107de8d80, {{26.0, 2121.3}, {96.0, 72.0}}
+                                            StaticText, 0x107de8ea0, {{37.0, 2170.6}, {61.7, 15.7}}, label: 'Illustration'
+                                          StaticText, 0x107de8fc0, {{134.0, 2121.2}, {231.0, 41.7}}, label: 'Push out through your heel. Keep your hips level.'
+                                          Button, 0x107de90e0, {{26.0, 2201.3}, {82.0, 44.0}}, identifier: 'timer-ten:bd', label: 'Start a 10 second timer'
+                                            Image, 0x107de9200, {{43.3, 2216.3}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer'
+                                            StaticText, 0x107de9320, {{26.0, 2201.3}, {82.0, 44.0}}, label: '10 s'
+                                          Button, 0x107de9440, {{26.0, 2253.3}, {147.3, 44.0}}, identifier: 'more-ten:bd', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107de9560, {{28.0, 2272.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107de9680, {{26.0, 2253.3}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107de97a0, {{26.0, 2326.2}, {167.0, 24.0}}, label: '90/90 hip switches'
+                                          StaticText, 0x107de98c0, {{26.0, 2354.2}, {80.0, 26.7}}, label: '5 per side'
+                                          Button, 0x107de99e0, {{326.0, 2326.3}, {56.0, 56.0}}, identifier: 'tick-ten:hs', label: '90/90 hip switches, 5 per side', value: not done
+                                            Image, 0x107de9b00, {{326.0, 2326.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107de9c20, {{25.5, 2389.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: 90/90 hip switches', value: illustration
+                                            Image, 0x107de9d40, {{26.0, 2390.3}, {96.0, 72.0}}
+                                            StaticText, 0x107de9e60, {{37.0, 2439.6}, {61.7, 15.7}}, label: 'Illustration'
+                                          StaticText, 0x107de9f80, {{134.0, 2390.2}, {68.3, 19.3}}, label: 'Spine tall.'
+                                          Button, 0x107dea0a0, {{26.0, 2470.3}, {147.3, 44.0}}, identifier: 'more-ten:hs', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107dea1c0, {{28.0, 2489.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107dea2e0, {{26.0, 2470.3}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107dea400, {{26.0, 2543.3}, {141.0, 24.0}}, label: 'Deep squat hold'
+                                          StaticText, 0x107dea520, {{26.0, 2571.3}, {64.7, 26.7}}, label: '30–60 s'
+                                          Button, 0x107dea640, {{326.0, 2543.3}, {56.0, 56.0}}, identifier: 'tick-ten:sq', label: 'Deep squat hold, 30–60 s', value: not done
+                                            Image, 0x107dea760, {{326.0, 2543.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107dea880, {{25.5, 2606.8}, {97.0, 73.0}}, label: 'Enlarge demonstration: Deep squat hold', value: illustration
+                                            Image, 0x107dea9a0, {{26.0, 2607.3}, {96.0, 72.0}}
+                                            StaticText, 0x107deaac0, {{37.0, 2656.6}, {61.7, 15.7}}, label: 'Illustration'
+                                          StaticText, 0x107deabe0, {{134.0, 2607.3}, {225.7, 41.7}}, label: 'Heels down. Hold a door frame if you need to.'
+                                          Button, 0x107dead00, {{26.0, 2687.3}, {85.3, 44.0}}, identifier: 'timer-ten:sq', label: 'Start a 60 second timer'
+                                            Image, 0x107deae20, {{43.3, 2702.3}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer'
+                                            StaticText, 0x107deaf40, {{26.0, 2687.3}, {85.3, 44.0}}, label: '1:00'
+                                          Button, 0x107c8d9b0, {{26.0, 2739.3}, {147.3, 44.0}}, identifier: 'more-ten:sq', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107c8dad0, {{28.0, 2758.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107eb02d0, {{26.0, 2739.3}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107c8dbf0, {{26.0, 2809.3}, {328.7, 54.7}}, label: 'To progress: add a rep to each hold (6, 4, 2) rather than holding longer. Weekly form check: McGill Big 3 follow-along.'
+                                            Link, 0x107c8dd10, {{26.0, 2828.1}, {328.7, 35.6}}, identifier: 'https://www.youtube.com/watch?v=Z08vWq0H_tE', label: 'McGill Big 3 follow-along'
+                                          Other, 0x107c8de30, {{10.0, 442.0}, {3.0, 2438.0}}
+                                        Other, 0x107c8df50, {{10.0, 2896.0}, {382.0, 2977.7}}, label: 'Gym: Heavy Monday, 0 of 8 done'
+                                          Image, 0x107c8e070, {{25.3, 2946.0}, {29.7, 17.0}}, identifier: 'dumbbell.fill', label: 'dumbbell.fill'
+                                          StaticText, 0x107c8e190, {{66.0, 2911.9}, {215.3, 36.0}}, label: 'Gym: Heavy Monday'
+                                          StaticText, 0x107c8e2b0, {{66.0, 2949.9}, {85.0, 18.0}}, label: 'about 42 min'
+                                          Other, 0x107c8e3d0, {{66.0, 2970.0}, {161.0, 27.0}}, identifier: 'safety-chip-back', label: 'Back check: not checked'
+                                            Image, 0x107c8e4f0, {{75.3, 2975.0}, {17.0, 17.0}}, identifier: 'questionmark.circle', label: 'questionmark.circle'
+                                            StaticText, 0x107c8e610, {{97.7, 2974.4}, {121.3, 18.0}}, label: 'Back: not checked'
+                                          Other, 0x107eb1770, {{325.0, 2927.3}, {54.0, 54.0}}, label: '0 of 8 done'
+                                            StaticText, 0x107eb1890, {{342.3, 2945.4}, {19.3, 18.0}}, label: '0/8'
+                                          StaticText, 0x107eb19b0, {{26.0, 3008.9}, {345.0, 41.7}}, label: 'Same five lifts, same order, in pairs with 60–90 s rest. Press, pull and squat: 3 sets of 6–8 with your working weight, each set ending with 1–2 good reps left. When all three sets hit 8, add 5 lb. The deadlift stays 2 × 5 with 4 or more reps left. Tripwire morning (resting HR up 5+ or under 6 h sleep)? Do it all as 2 × 5, like Friday.'
+                                          Button, 0x107eb1d90, {{26.0, 3050.7}, {93.3, 44.0}}, identifier: 'rules-gym', label: 'Read the rules', value: collapsed
+                                          Button, 0x107c8e730, {{26.0, 3106.7}, {120.7, 18.0}}, identifier: 'why-session-gym', label: 'Why this session', value: collapsed
+                                            Image, 0x107f9fbd0, {{28.0, 3110.7}, {6.0, 10.0}}, identifier: 'chevron.right', label: 'Forward'
+                                            StaticText, 0x107f9fe40, {{38.7, 3106.6}, {108.0, 18.0}}, label: 'Why this session'
+                                          Button, 0x107f9ff60, {{26.0, 3136.7}, {169.7, 44.0}}, identifier: 'swap-menu-gym', label: 'Can’t do it today?'
+                                            Button, 0x107fa0080, {{26.0, 3136.7}, {169.7, 44.0}}
+                                          StaticText, 0x107fa01a0, {{26.0, 3206.6}, {81.3, 24.0}}, label: 'Warm-up'
+                                          StaticText, 0x107fa02c0, {{26.0, 3234.6}, {45.0, 26.7}}, label: '6 min'
+                                          Button, 0x107fa03e0, {{326.0, 3206.7}, {56.0, 56.0}}, identifier: 'tick-gym:wu', label: 'Warm-up, 6 min', value: not done
+                                            Image, 0x107fa0500, {{326.0, 3206.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107fa0620, {{25.5, 3270.2}, {97.0, 65.0}}, label: 'Enlarge demonstration: Rower technique', value: photo
+                                            Image, 0x107fa0740, {{26.0, 3270.7}, {96.0, 64.0}}
+                                            StaticText, 0x107fa0860, {{37.0, 3312.2}, {33.7, 15.7}}, label: 'Photo'
+                                          StaticText, 0x107fa0980, {{134.0, 3270.6}, {236.7, 63.7}}, label: '3 min easy on the rower or bike, then 5 dowel hinges, 5 goblet squats and 5 push-ups. This week add hinge Stage 0: dowel hinge × 10 and glute bridge × 12. The dowel stays on your head, upper back and tailbone.'
+                                          Button, 0x107deb060, {{26.0, 3342.7}, {88.0, 44.0}}, identifier: 'timer-gym:wu', label: 'Start a 180 second timer'
+                                            Image, 0x107deb180, {{43.3, 3358.0}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer'
+                                            StaticText, 0x107deb2a0, {{26.0, 3342.7}, {88.0, 44.0}}, label: '3:00'
+                                          Button, 0x107deb3c0, {{26.0, 3394.7}, {147.3, 44.0}}, identifier: 'more-gym:wu', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107deb4e0, {{28.0, 3414.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107deb600, {{26.0, 3394.7}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107deb720, {{34.0, 3469.8}, {16.3, 26.7}}, label: 'A1'
+                                          StaticText, 0x107deb840, {{66.3, 3471.8}, {158.7, 50.0}}, label: 'Trap-bar deadlift, high handles'
+                                          StaticText, 0x107deb960, {{26.0, 3525.8}, {39.3, 26.7}}, label: '2 × 5'
+                                          Button, 0x107deba80, {{326.0, 3467.7}, {56.0, 56.0}}, identifier: 'tick-gym:a1', label: 'A1, Trap-bar deadlift, high handles, 2 × 5', value: not done
+                                            Image, 0x107debba0, {{326.0, 3467.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107debcc0, {{25.5, 3559.8}, {97.0, 145.0}}, label: 'Enlarge demonstration: Trap-bar deadlift', value: photo
+                                            Image, 0x107c8e850, {{26.0, 3560.3}, {96.0, 144.0}}
+                                            StaticText, 0x107c8e970, {{37.0, 3681.8}, {33.7, 15.7}}, label: 'Photo'
+                                          StaticText, 0x107c8ea90, {{134.0, 3560.5}, {242.0, 63.7}}, label: 'Easy Strength loads. Move on when 2 × 5 feels crisp and your back is fine the next morning.'
+                                          Button, 0x107c8ebb0, {{26.0, 3712.3}, {48.0, 48.0}}, identifier: 'weight-minus-h1', label: 'Lighter by 5 lb'
+                                          Button, 0x107c8ecd0, {{74.0, 3712.3}, {72.0, 48.0}}, identifier: 'weight-h1', label: 'Weight', value: not set
+                                            StaticText, 0x107debde0, {{105.3, 3714.1}, {9.3, 29.0}}, label: '–'
+                                            StaticText, 0x107debf00, {{104.8, 3743.1}, {10.3, 15.7}}, label: 'lb'
+                                          Button, 0x107dec020, {{146.0, 3712.3}, {48.0, 48.0}}, identifier: 'weight-plus-h1', label: 'Heavier by 5 lb'
+                                          Button, 0x107dec140, {{206.0, 3714.3}, {91.0, 44.0}}, identifier: 'easy-h1', label: 'Felt easy', value: off
+                                            Image, 0x107dec260, {{208.7, 3726.3}, {20.0, 20.0}}, identifier: 'square', label: 'Square'
+                                            StaticText, 0x107dec380, {{206.0, 3714.3}, {91.0, 44.0}}, label: 'Felt easy'
+                                          Button, 0x107dec4a0, {{26.0, 3768.3}, {147.3, 44.0}}, identifier: 'more-gym:a1', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107dec5c0, {{28.0, 3788.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107dec6e0, {{26.0, 3768.3}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107dec950, {{34.0, 3843.4}, {19.7, 26.7}}, label: 'A2'
+                                          StaticText, 0x107deca70, {{69.7, 3845.4}, {136.0, 24.0}}, label: 'DB bench press'
+                                          StaticText, 0x107decb90, {{26.0, 3876.1}, {169.3, 26.7}}, label: '3 × 6–8, 1–2 reps left'
+                                          Button, 0x107deccb0, {{326.0, 3841.3}, {56.0, 56.0}}, identifier: 'tick-gym:a2', label: 'A2, DB bench press, 3 × 6–8, 1–2 reps left', value: not done
+                                            Image, 0x107decdd0, {{326.0, 3841.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107decef0, {{25.5, 3910.2}, {97.0, 64.7}}, label: 'Enlarge demonstration: DB bench press', value: photo
+                                            Image, 0x107ded010, {{26.0, 3910.7}, {96.0, 63.7}}
+                                            StaticText, 0x107eb1eb0, {{37.0, 3951.7}, {33.7, 15.7}}, label: 'Photo'
+                                          Button, 0x107c8edf0, {{26.0, 3982.3}, {48.0, 48.0}}, identifier: 'weight-minus-b1push', label: 'Lighter by 5 lb'
+                                          Button, 0x107ded130, {{74.0, 3982.3}, {72.0, 48.0}}, identifier: 'weight-b1push', label: 'Weight', value: not set
+                                            StaticText, 0x107ded250, {{105.3, 3984.0}, {9.3, 29.0}}, label: '–'
+                                            StaticText, 0x107ded370, {{104.8, 4013.0}, {10.3, 15.7}}, label: 'lb'
+                                          Button, 0x107ded490, {{146.0, 3982.3}, {48.0, 48.0}}, identifier: 'weight-plus-b1push', label: 'Heavier by 5 lb'
+                                          Button, 0x107ded5b0, {{206.0, 3984.3}, {123.3, 44.0}}, identifier: 'easy-b1push', label: 'All 3 sets hit 8', value: off
+                                            Image, 0x107ded6d0, {{208.7, 3996.3}, {20.0, 20.0}}, identifier: 'square', label: 'Square'
+                                            StaticText, 0x107ded7f0, {{206.0, 3984.3}, {123.3, 44.0}}, label: 'All 3 sets hit 8'
+                                          Button, 0x107ded910, {{26.0, 4038.3}, {147.3, 44.0}}, identifier: 'more-gym:a2', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107deda30, {{28.0, 4057.7}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107dedb50, {{26.0, 4038.3}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107dedc70, {{34.0, 4113.4}, {16.3, 26.7}}, label: 'B1'
+                                          StaticText, 0x107dedd90, {{66.3, 4115.4}, {240.7, 76.0}}, label: 'Pull-ups (band-assisted, or lat pulldown until you get 5 clean reps)'
+                                          StaticText, 0x107dedeb0, {{26.0, 4195.4}, {169.3, 26.7}}, label: '3 × 6–8, 1–2 reps left'
+                                          Button, 0x107dedfd0, {{326.0, 4111.3}, {56.0, 56.0}}, identifier: 'tick-gym:b1', label: 'B1, Pull-ups (band-assisted, or lat pulldown until you get 5 clean reps), 3 × 6–8, 1–2 reps left', value: not done
+                                            Image, 0x107dee0f0, {{326.0, 4111.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107dee210, {{25.5, 4229.5}, {97.0, 145.0}}, label: 'Enlarge demonstration: Band-assisted pull-up', value: photo
+                                            Image, 0x107dee330, {{26.0, 4230.0}, {96.0, 144.0}}
+                                            StaticText, 0x107dee450, {{37.0, 4351.3}, {33.7, 15.7}}, label: 'Photo'
+                                          StaticText, 0x107dee570, {{134.0, 4230.0}, {240.3, 41.7}}, label: 'Fewer than 6 with 1–2 left? Use more band help or the lat pulldown.'
+                                          Button, 0x107dec800, {{26.0, 4382.0}, {48.0, 48.0}}, identifier: 'weight-minus-b1pull', label: 'Lighter by 5 lb'
+                                          Button, 0x107dee8b0, {{74.0, 4382.0}, {72.0, 48.0}}, identifier: 'weight-b1pull', label: 'Weight', value: not set
+                                            StaticText, 0x107dee9d0, {{105.3, 4383.6}, {9.3, 29.0}}, label: '–'
+                                            StaticText, 0x107deeaf0, {{104.8, 4412.6}, {10.3, 15.7}}, label: 'lb'
+                                          Button, 0x107deec10, {{146.0, 4382.0}, {48.0, 48.0}}, identifier: 'weight-plus-b1pull', label: 'Heavier by 5 lb'
+                                          Button, 0x107deed30, {{206.0, 4384.0}, {123.3, 44.0}}, identifier: 'easy-b1pull', label: 'All 3 sets hit 8', value: off
+                                            Image, 0x107deee50, {{208.7, 4396.0}, {20.0, 20.0}}, identifier: 'square', label: 'Square'
+                                            StaticText, 0x107deef70, {{206.0, 4384.0}, {123.3, 44.0}}, label: 'All 3 sets hit 8'
+                                          Button, 0x107def090, {{26.0, 4438.0}, {147.3, 44.0}}, identifier: 'more-gym:b1', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107def1b0, {{28.0, 4457.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107def2d0, {{26.0, 4438.0}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107def3f0, {{34.0, 4513.0}, {19.7, 26.7}}, label: 'B2'
+                                          StaticText, 0x107def510, {{69.7, 4515.0}, {111.3, 24.0}}, label: 'Goblet squat'
+                                          StaticText, 0x107def630, {{26.0, 4545.6}, {169.3, 26.7}}, label: '3 × 6–8, 1–2 reps left'
+                                          Button, 0x107def750, {{326.0, 4511.0}, {56.0, 56.0}}, identifier: 'tick-gym:b2', label: 'B2, Goblet squat, 3 × 6–8, 1–2 reps left', value: not done
+                                            Image, 0x107def870, {{326.0, 4511.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107def990, {{25.5, 4579.8}, {97.0, 65.3}}, label: 'Enlarge demonstration: Goblet squat', value: photo
+                                            Image, 0x107defab0, {{26.0, 4580.3}, {96.0, 64.3}}
+                                            StaticText, 0x107defbd0, {{37.0, 4621.8}, {33.7, 15.7}}, label: 'Photo'
+                                          Button, 0x107defcf0, {{26.0, 4652.7}, {48.0, 48.0}}, identifier: 'weight-minus-b1squat', label: 'Lighter by 5 lb'
+                                          Button, 0x107defe10, {{74.0, 4652.7}, {72.0, 48.0}}, identifier: 'weight-b1squat', label: 'Weight', value: not set
+                                            StaticText, 0x107eb1fd0, {{105.3, 4654.2}, {9.3, 29.0}}, label: '–'
+                                            StaticText, 0x107eb20f0, {{104.8, 4683.2}, {10.3, 15.7}}, label: 'lb'
+                                          Button, 0x107eb2210, {{146.0, 4652.7}, {48.0, 48.0}}, identifier: 'weight-plus-b1squat', label: 'Heavier by 5 lb'
+                                          Button, 0x107eb2330, {{206.0, 4654.7}, {123.3, 44.0}}, identifier: 'easy-b1squat', label: 'All 3 sets hit 8', value: off
+                                            Image, 0x107eb2450, {{208.7, 4666.7}, {20.0, 20.0}}, identifier: 'square', label: 'Square'
+                                            StaticText, 0x107eb2570, {{206.0, 4654.7}, {123.3, 44.0}}, label: 'All 3 sets hit 8'
+                                          Button, 0x107eb2690, {{26.0, 4708.7}, {147.3, 44.0}}, identifier: 'more-gym:b2', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107eb27b0, {{28.0, 4728.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107eb28d0, {{26.0, 4708.7}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107eb29f0, {{34.0, 4783.5}, {10.3, 26.7}}, label: 'C'
+                                          StaticText, 0x107eb2b10, {{60.3, 4785.5}, {113.7, 24.0}}, label: 'Farmer carry'
+                                          StaticText, 0x107eb2c30, {{26.0, 4816.2}, {69.7, 26.7}}, label: '2 × 40 m'
+                                          Button, 0x107eb2d50, {{326.0, 4781.7}, {56.0, 56.0}}, identifier: 'tick-gym:c', label: 'C, Farmer carry, 2 × 40 m', value: not done
+                                            Image, 0x107eb2e70, {{326.0, 4781.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107eb2f90, {{25.5, 4850.5}, {97.0, 64.3}}, label: 'Enlarge demonstration: Farmer carry', value: photo
+                                            Image, 0x107eb30b0, {{26.0, 4851.0}, {96.0, 63.3}}
+                                            StaticText, 0x107eb31d0, {{37.0, 4891.8}, {33.7, 15.7}}, label: 'Photo'
+                                          Button, 0x107c8ef10, {{26.0, 4922.3}, {48.0, 48.0}}, identifier: 'weight-minus-b1carry', label: 'Lighter by 5 lb'
+                                          Button, 0x107deff30, {{74.0, 4922.3}, {72.0, 48.0}}, identifier: 'weight-b1carry', label: 'Weight', value: not set
+                                            StaticText, 0x107fa0c60, {{105.3, 4924.1}, {9.3, 29.0}}, label: '–'
+                                            StaticText, 0x107fa0d80, {{104.8, 4953.1}, {10.3, 15.7}}, label: 'lb'
+                                          Button, 0x107df0050, {{146.0, 4922.3}, {48.0, 48.0}}, identifier: 'weight-plus-b1carry', label: 'Heavier by 5 lb'
+                                          Button, 0x107df0170, {{206.0, 4924.3}, {91.0, 44.0}}, identifier: 'easy-b1carry', label: 'Felt easy', value: off
+                                            Image, 0x107df0290, {{208.7, 4936.3}, {20.0, 20.0}}, identifier: 'square', label: 'Square'
+                                            StaticText, 0x107df03b0, {{206.0, 4924.3}, {91.0, 44.0}}, label: 'Felt easy'
+                                          Button, 0x107df04d0, {{26.0, 4978.3}, {147.3, 44.0}}, identifier: 'more-gym:c', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107df05f0, {{28.0, 4998.0}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107df0710, {{26.0, 4978.3}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107df0830, {{26.0, 5051.5}, {191.7, 50.0}}, label: 'Finisher: DB curl + DB lateral raise'
+                                          StaticText, 0x107dee690, {{26.0, 5105.5}, {276.0, 26.7}}, label: '2 rounds of 10–12, close to failure'
+                                          Button, 0x107df0cc0, {{326.0, 5051.3}, {56.0, 56.0}}, identifier: 'tick-gym:fin', label: 'Finisher: DB curl + DB lateral raise, 2 rounds of 10–12, close to failure', value: not done
+                                            Image, 0x107df0de0, {{326.0, 5051.3}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107df0f00, {{25.5, 5139.5}, {97.0, 64.7}}, label: 'Enlarge demonstration: DB curl', value: photo
+                                            Image, 0x107df1020, {{26.0, 5140.0}, {96.0, 63.7}}
+                                            StaticText, 0x107df1140, {{37.0, 5181.1}, {33.7, 15.7}}, label: 'Photo'
+                                          StaticText, 0x107fa0ea0, {{134.0, 5140.1}, {133.3, 19.3}}, label: 'This is the fun part.'
+                                          Button, 0x107c8f030, {{26.0, 5211.7}, {147.3, 44.0}}, identifier: 'more-gym:fin', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107c8f150, {{28.0, 5231.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107c8f270, {{26.0, 5211.7}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          StaticText, 0x107c8f390, {{26.0, 5284.8}, {87.3, 24.0}}, label: 'Cooldown'
+                                          StaticText, 0x107c8f4b0, {{26.0, 5312.8}, {45.0, 26.7}}, label: '3 min'
+                                          Button, 0x107c8f5d0, {{326.0, 5284.7}, {56.0, 56.0}}, identifier: 'tick-gym:cd', label: 'Cooldown, 3 min', value: not done
+                                            Image, 0x107c8f6f0, {{326.0, 5284.7}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          Button, 0x107c8f810, {{25.5, 5348.2}, {97.0, 73.0}}, label: 'Enlarge demonstration: Dead hang', value: illustration
+                                            Image, 0x107c8f930, {{26.0, 5348.7}, {96.0, 72.0}}
+                                            StaticText, 0x107c8fa50, {{37.0, 5398.1}, {61.7, 15.7}}, label: 'Illustration'
+                                          StaticText, 0x107c8fb70, {{134.0, 5348.8}, {227.3, 41.7}}, label: 'Dead hang 30–45 s, then a couch stretch for 30 s per side.'
+                                          Button, 0x107c8fc90, {{26.0, 5428.7}, {84.7, 44.0}}, identifier: 'timer-gym:cd', label: 'Start a 45 second timer'
+                                            Image, 0x107c8fdb0, {{43.3, 5444.0}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer'
+                                            StaticText, 0x107c8fed0, {{26.0, 5428.7}, {84.7, 44.0}}, label: '45 s'
+                                          Button, 0x107c8fff0, {{26.0, 5480.7}, {147.3, 44.0}}, identifier: 'more-gym:cd', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107df1260, {{28.0, 5500.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107df1380, {{26.0, 5480.7}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          Button, 0x107df14a0, {{26.0, 5550.7}, {117.7, 44.0}}, identifier: 'rest-timer', label: 'Rest 1:30'
+                                            Image, 0x107df15c0, {{43.3, 5566.0}, {15.0, 15.0}}, identifier: 'timer', label: 'Timer'
+                                            StaticText, 0x107df16e0, {{26.0, 5550.7}, {117.7, 44.0}}, label: 'Rest 1:30'
+                                          StaticText, 0x107df1800, {{26.0, 5621.1}, {253.0, 24.0}}, label: 'Back check after the session'
+                                          Button, 0x107df1920, {{26.0, 5653.0}, {88.0, 75.3}}, identifier: 'back-g', label: 'Green, 0–2/10', value: off
+                                            Image, 0x107df1a40, {{61.0, 5662.7}, {18.3, 18.3}}, identifier: 'checkmark.circle.fill', label: 'Selected', Selected
+                                            StaticText, 0x107df1b60, {{50.5, 5684.8}, {39.0, 18.0}}, label: 'Green'
+                                            StaticText, 0x107df1c80, {{51.0, 5704.8}, {38.0, 15.7}}, label: '0–2/10'
+                                          Button, 0x107df1da0, {{122.0, 5653.7}, {88.0, 74.0}}, identifier: 'back-y', label: 'Yellow, 3–5/10', value: off
+                                            Image, 0x107df1ec0, {{156.7, 5663.3}, {19.0, 17.0}}, identifier: 'exclamationmark.triangle.fill', label: 'Warning'
+                                            StaticText, 0x107df1fe0, {{145.0, 5684.1}, {42.0, 18.0}}, label: 'Yellow'
+                                            StaticText, 0x107df2100, {{147.3, 5704.1}, {37.3, 15.7}}, label: '3–5/10'
+                                          Button, 0x107df2220, {{218.0, 5653.3}, {88.0, 75.0}}, identifier: 'back-r', label: 'Red, above 5/10', value: off
+                                            Image, 0x107df2340, {{252.7, 5663.0}, {18.7, 18.0}}, identifier: 'xmark.octagon.fill', label: 'Error'
+                                            StaticText, 0x107df2460, {{249.2, 5684.6}, {25.7, 18.0}}, label: 'Red'
+                                            StaticText, 0x107df2580, {{231.5, 5704.6}, {61.0, 15.7}}, label: 'above 5/10'
+                                          StaticText, 0x107df26a0, {{26.0, 5736.4}, {350.0, 50.3}}, label: 'Green 0–2/10, Yellow 3–5/10, Red above 5/10 or worse next morning. Come back tomorrow and change it if your back is worse.'
+                                          StaticText, 0x107df28d0, {{26.0, 5794.8}, {259.0, 17.0}}, label: 'Hinge stage 1, on the calendar: Stage 1. '
+                                          Button, 0x107df29f0, {{26.0, 5819.7}, {104.0, 38.0}}, identifier: 'hinge-back', label: 'Back a stage', Disabled
+                                          Button, 0x107df2b10, {{138.0, 5819.7}, {124.7, 38.0}}, identifier: 'hinge-up', label: 'Move up a stage'
+                                          Other, 0x107df2c30, {{10.0, 2896.0}, {3.0, 2977.7}}
+                                        StaticText, 0x107fa0fc0, {{10.0, 5897.8}, {165.7, 31.3}}, label: 'Evening, together'
+                                        Other, 0x107fa10e0, {{10.0, 5945.0}, {382.0, 377.7}}, label: 'Vest walk with a partner, 0 of 1 done'
+                                          Image, 0x107fa1200, {{30.3, 5995.3}, {22.7, 23.7}}, identifier: 'moon.stars.fill', label: 'Clear Night'
+                                          StaticText, 0x107fa1320, {{66.0, 5961.1}, {163.7, 72.0}}, label: 'Vest walk with a partner'
+                                          StaticText, 0x107fa1440, {{66.0, 6035.1}, {67.7, 18.0}}, label: '30–40 min'
+                                          Other, 0x107fa1560, {{325.0, 5980.0}, {54.0, 54.0}}, label: '0 of 1 done'
+                                            StaticText, 0x107fa1680, {{343.7, 5998.1}, {16.7, 18.0}}, label: '0/1'
+                                          Button, 0x107fa17a0, {{26.0, 6065.0}, {169.7, 44.0}}, identifier: 'swap-menu-vest', label: 'Can’t do it today?'
+                                            Button, 0x107fa18c0, {{26.0, 6065.0}, {169.7, 44.0}}
+                                          StaticText, 0x107fa19e0, {{26.0, 6135.1}, {135.3, 24.0}}, label: 'Vest walk, 20 lb'
+                                          StaticText, 0x107fa1b00, {{26.0, 6163.1}, {85.3, 26.7}}, label: '30–40 min'
+                                          Button, 0x107fa1c20, {{326.0, 6135.0}, {56.0, 56.0}}, identifier: 'tick-vest:vw', label: 'Vest walk, 20 lb, 30–40 min', value: not done
+                                            Image, 0x107fa1d40, {{326.0, 6135.0}, {56.0, 56.0}}, identifier: 'checkmark', label: 'Selected', Selected
+                                          StaticText, 0x107fa1e60, {{26.0, 6199.1}, {345.0, 41.7}}, label: 'You wear the vest; she doesn’t. Stand tall and take short steps.'
+                                          Button, 0x107fa1f80, {{26.0, 6248.7}, {147.3, 44.0}}, identifier: 'more-vest:vw', label: 'Steps, demos, why', value: collapsed
+                                            Image, 0x107fa20a0, {{28.0, 6268.3}, {13.0, 7.3}}, identifier: 'chevron.down', label: 'Go Down'
+                                            StaticText, 0x107fa21c0, {{26.0, 6248.7}, {147.3, 44.0}}, label: 'Steps, demos, why'
+                                          Other, 0x107fa22e0, {{10.0, 5945.0}, {3.0, 377.7}}
+                                        StaticText, 0x107fa2400, {{22.0, 6350.8}, {151.7, 20.7}}, label: 'One line about today'
+                                        TextView, 0x107fa2520, {{26.0, 6385.3}, {350.0, 64.0}}, identifier: 'note-text', label: 'One line about today'
+                                          Other, 0x107fa2640, {{343.0, 6385.3}, {30.0, 64.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                            Other, 0x107fa2760, {{370.0, 6416.3}, {3.0, 30.0}}
+                                        StaticText, 0x107fa2880, {{10.0, 6481.4}, {377.3, 83.7}}, label: 'Saved on this device, in /Users/runner/Library/Developer/CoreSimulator/Devices/15ADD702-F910-4481-A923-7A030B0B44DB/data/Containers/Data/Application/E7279823-5D53-4904-A244-C07E0671A52D/tmp/etv-ui-C9B7C12F-BF6B-4019-9552-D780F8C7E642.'
+                                      Other, 0x107fa29a0, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 10 pages', value: 0%
+                                        Other, 0x107fa2ac0, {{396.0, 119.0}, {3.0, 87.0}}
+                                      Other, 0x107fa2be0, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 10 pages', value: 0%
+                                        Other, 0x107fa2d00, {{396.0, 119.0}, {3.0, 87.0}}
+                            Other, 0x107fa2e20, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x107fa2f40, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x107fa3060, {{0.0, 791.0}, {402.0, 83.0}}
+                  Other, 0x107fa3180, {{0.0, 0.0}, {402.0, 874.0}}
+                    TabBar, 0x107fa32a0, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar'
+                      Other, 0x107fa33c0, {{21.0, 791.0}, {360.0, 62.0}}
+                        Other, 0x107c90110, {{21.0, 791.0}, {74.0, 54.0}}
+                        Other, 0x107c90230, {{21.0, 791.0}, {360.0, 62.0}}
+                          Button, 0x107c90350, {{25.0, 795.0}, {74.0, 54.0}}, label: 'Today', Selected
+                            Image, 0x107c90470, {{48.0, 800.0}, {29.0, 29.3}}, identifier: 'sun.max.fill', label: 'brightness higher'
+                          Button, 0x107eb32f0, {{93.1, 795.0}, {74.0, 54.0}}, label: 'Week'
+                            Image, 0x107eb3410, {{116.1, 802.3}, {29.0, 25.0}}, identifier: 'calendar', label: 'calendar'
+                          Button, 0x107c90590, {{161.2, 795.0}, {77.0, 54.0}}, label: '12 weeks'
+                            Image, 0x107df2d50, {{185.2, 801.7}, {29.7, 26.3}}, identifier: 'map.fill', label: 'show map'
+                          Button, 0x107fa34e0, {{232.3, 795.0}, {76.7, 54.0}}, label: 'Check-in'
+                            Image, 0x107fa3600, {{254.3, 801.3}, {32.0, 27.3}}, identifier: 'checklist', label: 'checklist'
+                          Button, 0x107fa3720, {{303.0, 795.0}, {74.0, 54.0}}, label: 'More'
+                            Image, 0x107df2e70, {{326.0, 801.3}, {27.3, 27.3}}, identifier: 'ellipsis.circle.fill', label: 'More'
+                        Other, 0x107df2f90, {{25.0, 795.0}, {74.0, 54.0}}
+                          Other, 0x107df30b0, {{25.0, 795.0}, {74.0, 54.0}}
+                            Other, 0x107df31d0, {{25.0, 795.0}, {74.0, 54.0}}
+                            Other, 0x107df32f0, {{25.0, 795.0}, {74.0, 54.0}}
+                              Other, 0x107df3410, {{25.0, 795.0}, {74.0, 54.0}}
+                                Other, 0x107df3530, {{25.0, 795.0}, {74.0, 54.0}}
+                                  Other, 0x107df3650, {{25.0, 795.0}, {74.0, 54.0}}
+                                Other, 0x107df3770, {{25.0, 795.0}, {74.0, 54.0}}
+                              Other, 0x107df3890, {{25.0, 795.0}, {74.0, 54.0}}
+                  Other, 0x107df39b0, {{0.0, 791.0}, {402.0, 83.0}}
+                    Other, 0x107df3ad0, {{0.0, 791.0}, {402.0, 83.0}}
+                      Other, 0x107df3bf0, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x107df3d10, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x107df3e30, {{0.0, 791.0}, {402.0, 83.0}}
+                            Other, 0x107df3f50, {{0.0, 791.0}, {402.0, 83.0}}
+                        Other, 0x107df4070, {{0.0, 791.0}, {402.0, 83.0}}
+                          Other, 0x107df4190, {{0.0, 791.0}, {402.0, 83.0}}
+Path to element:
+ →Application, 0x107f992d0, pid: 45763, label: 'Earn the View'
+Query chain:
+ →Find: Target Application 'com.example.earntheview'
+  Output: {
+    Application, 0x107e8a150, pid: 45763, label: 'Earn the View'
+  }
+)

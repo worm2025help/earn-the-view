@@ -1,0 +1,275 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "21B726B3-12B4-41FE-B833-49BFED9045E3.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"screen-today\" Any`_0_995BF7CE-A5D4-4C72-8415-8C8FBFECED33.txt",
+        "timestamp" : 1797934234.571
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "EC97E09C-DF93-451E-98DA-37F45C9643B2.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-22 at 10.06.31 AM.mp4",
+        "timestamp" : 1797933991.05
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testEveryTabAndMoreOpens()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testEveryTabAndMoreOpens"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "AD2BABCE-FB01-4DDE-8466-7756333434C0.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "App UI hierarchy for com.example_0_1DEA3B10-BE71-4C63-BA1A-6754078165E8.earntheview",
+        "timestamp" : 1797934777.763
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "983D7821-FD06-470F-A193-15C1397C46A8",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-22 at 10.19.37 AM",
+        "timestamp" : 1797934777.822
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "38784490-1425-48A6-A9C1-745C3D3B4552",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.15.23 AM",
+        "timestamp" : 1797934523.493
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "58C4F0AD-7676-4623-9056-038A1B7DEBDF.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"videos-search\" Any`_0_0CD5DC03-178D-4397-B3CA-63358A836E89.txt",
+        "timestamp" : 1797934425.218
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "2F2AEFF2-803B-4BC9-B919-0DEF5E951106",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.13.27 AM",
+        "timestamp" : 1797934407.044
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "D0FD5D42-14B4-4A9E-BC7E-439B2E964C2E",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.13.22 AM",
+        "timestamp" : 1797934402.62
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "173C8301-A311-4BFF-91A2-60A35810EFE0",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.13.15 AM",
+        "timestamp" : 1797934395.592
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "BE0328BD-F1C2-4D0F-BC00-475DF329BAC7",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.13.03 AM",
+        "timestamp" : 1797934383.486
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "28FBB196-C587-4920-B215-75C24D87EF70",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.12.49 AM",
+        "timestamp" : 1797934369.962
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "2D3AC970-1432-4121-8F63-56230A0441AF",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.12.43 AM",
+        "timestamp" : 1797934363.834
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "3995B860-8015-4200-B55F-B29FE64485B0",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.12.28 AM",
+        "timestamp" : 1797934348.478
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "31A91FF0-172B-4D2D-ACD6-FA85666533FF",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.12.20 AM",
+        "timestamp" : 1797934340.511
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "B3094922-59A7-4CD5-B605-C3FB6CAE38B2.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-22 at 10.10.46 AM.mp4",
+        "timestamp" : 1797934246.64
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testSafetyPages()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testSafetyPages"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "D58B24ED-4FB8-47D9-85A7-E20D6B84BB43.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "failure accessibility tree of Today (61 controls checked)_0_D8AD9F81-2553-4B19-A37F-4ECCAC3B72AF.png",
+        "timestamp" : 1797936261.439
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "47F16485-0281-42B4-9D19-E22641557F6C.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "public.plain-text_0_36D4F317-DAE2-4BB5-A612-3AD71937F1DC.txt",
+        "timestamp" : 1797936256.204
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testTodayControlsHaveLabels()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testTodayControlsHaveLabels"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "C5A30640-3CF1-40F2-8CDC-AF396D30BA21.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-22 at 10.44.37 AM.mp4",
+        "timestamp" : 1797936277.005
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testTodayCoreFlow()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testTodayCoreFlow"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "58B95227-846C-4608-95B2-347A72AEFA6A.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "App UI hierarchy for com.example_0_EEE7EC19-B751-4895-A263-32A67C6FCB23.earntheview",
+        "timestamp" : 1797936543.115
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "FC0C0B26-9B02-4897-A38C-74C7F329C73B",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-22 at 10.49.03 AM",
+        "timestamp" : 1797936543.117
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "C26C8282-BD58-4157-A011-F97FFF57B1F9",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.47.21 AM",
+        "timestamp" : 1797936441.316
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "9FB68FFE-7BC0-4846-8557-EB65F23F5413",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.47.04 AM",
+        "timestamp" : 1797936424.509
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "953E7DB2-099E-4BFD-AF5B-FCE850EFD0C6",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.46.28 AM",
+        "timestamp" : 1797936388.964
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "5FE112E3-7B3C-4486-8988-A06FC2FF1384",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.46.25 AM",
+        "timestamp" : 1797936385.24
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "4EA63888-83BE-4527-BB60-0DFF04F5C171",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.46.14 AM",
+        "timestamp" : 1797936374.545
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "A028634F-8EFA-4417-815E-08B7311996DE",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-22 at 10.46.08 AM",
+        "timestamp" : 1797936368.295
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "15ADD702-F910-4481-A923-7A030B0B44DB",
+        "deviceName" : "iPhone 16 Pro",
+        "exportedFileName" : "2F8E6A38-1D50-4C4D-B84C-173D1CBCDE63.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-22 at 10.45.39 AM.mp4",
+        "timestamp" : 1797936339.181
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testWeekPlanCheckIn()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testWeekPlanCheckIn"
+  }
+]
