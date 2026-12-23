@@ -1,0 +1,22 @@
+name: catch-mac
+# Hosted macOS jobs are cancelled after about 15 minutes when no Mac is free. This Linux job asks again until one is.
+on:
+  push:
+    branches: [mac-catcher]
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: catch-mac
+  cancel-in-progress: true
+jobs:
+  catch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BUILD_RUN: "51328533843"
+      REF: round-2-ci
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash Tools/catch_mac.sh
