@@ -132,7 +132,7 @@ extension AppData {
         case .setLiftWeight(let key, let w, let day):
             var D = editableDay(day); var lw = D["lw"]?.objectValue ?? [:]
             var x = lw[key]?.objectValue ?? [:]
-            x["w"] = w.map { .number($0) } ?? .null
+            x["w"] = w.flatMap { n -> JSONValue? in n.isFinite ? JSONValue.number(min(n, 10_000)) : nil } ?? .null
             if engine.isHeavyRow(key, on: day) { x["m"] = .number(1) }
             x["u"] = .string(c.unit)
             lw[key] = .object(x); D["lw"] = .object(lw); putDay(day, D)
@@ -144,7 +144,7 @@ extension AppData {
         case .setSetting(let k, let v):
             putSettings([k: k == "pyr" ? .number(JSONValue.string(v).jsNumber) : .string(v)])
         case .setBodyweight(let n):
-            if n > 0 { putSettings(["bw": .number(n), "bwu": .string(c.unit)]) }
+            if n > 0 && n <= 10_000 { putSettings(["bw": .number(n), "bwu": .string(c.unit)]) }
         case .setNote(let text, let day):
             var D = editableDay(day); D["note"] = .string(text); putDay(day, D)
         case .markDone(let k, let day):

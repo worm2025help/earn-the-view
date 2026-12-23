@@ -206,7 +206,7 @@ struct BodyweightField: View {
 
     private func commit() {
         let t = text.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: ",", with: ".")
-        if let v = Double(t), v > 0 { model.act(.setBodyweight(v)) }
+        if let v = Double(t), v > 0, v <= 10_000 { model.act(.setBodyweight(v)) }
     }
 }
 
