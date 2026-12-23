@@ -222,6 +222,6 @@ final class AppModel: ObservableObject {
             lastAnnounced = t.remainingSeconds
             Platform.announce("\(t.remainingSeconds) seconds")
         }
-        Platform.setKeepAwake(true)      // iPhone: no auto-lock while a timer runs
+        Platform.setKeepAwake(t.isRunning)      // iPhone: no auto-lock while a timer runs; a paused one lets the phone sleep
     }
 }
