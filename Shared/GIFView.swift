@@ -9,7 +9,10 @@ enum GIFLibrary {
     static func url(for id: String) -> URL? {
         Bundle.main.url(forResource: id, withExtension: "gif", subdirectory: "gifs")
     }
-    static func has(_ id: String) -> Bool { url(for: id) != nil }
+    /// Read from the bundle once: `has` is asked repeatedly from view bodies.
+    private static let bundled = Set((Bundle.main.urls(forResourcesWithExtension: "gif", subdirectory: "gifs") ?? [])
+        .map { $0.deletingPathExtension().lastPathComponent })
+    static func has(_ id: String) -> Bool { bundled.contains(id) }
     /// Demo ids of an item (unique, in order) that have an animation.
     static func available(_ ids: [String]) -> [String] {
         var seen = Set<String>()
@@ -29,12 +32,13 @@ enum GIFLibrary {
 /// A clickable thumbnail (about 120 pt wide) that opens the big view in a sheet.
 struct GIFThumb: View {
     @EnvironmentObject var model: AppModel
+    @Environment(\.stillThumbnails) var still
     let id: String
     var width: CGFloat = 120
     var body: some View {
         Button { model.enlarged = GIFRef(id: id) } label: {
             ZStack(alignment: .bottomLeading) {
-                GIFView(id: id)
+                picture
                     .frame(width: width, height: width / GIFLibrary.aspect(id))
                     .background(Color.etv.gifMat)
                 Text((PlanEngine.exerciseMedia(id)?.isIllustration ?? false) ? "Illustration" : "Photo")
@@ -53,6 +57,44 @@ struct GIFThumb: View {
         .accessibilityValue((PlanEngine.exerciseMedia(id)?.isIllustration ?? false) ? "illustration" : "photo")
         .accessibilityHint("Opens a larger view")
         .help("Click to enlarge")
+    }
+
+    @ViewBuilder
+    private var picture: some View {
+        if still { GIFStill(id: id, side: max(width, width / GIFLibrary.aspect(id))) } else { GIFView(id: id) }
+    }
+}
+
+extension EnvironmentValues {
+    /// Thumbnails below a view that sets this show the first frame only (long lists; the big view still animates).
+    var stillThumbnails: Bool {
+        get { self[StillThumbnailsKey.self] }
+        set { self[StillThumbnailsKey.self] = newValue }
+    }
+}
+
+private struct StillThumbnailsKey: EnvironmentKey { static let defaultValue = false }
+
+/// The first frame of a demo, decoded off the main thread at about the size it is shown.
+@MainActor
+private struct GIFStill: View {
+    let id: String
+    /// Longer side in points.
+    let side: CGFloat
+    @Environment(\.displayScale) private var scale
+    @State private var loaded: (id: String, image: CGImage)?
+
+    var body: some View {
+        let pixels = Int((side * scale).rounded(.up))
+        // a reused row can hold the previous demo's image for a moment: only show it if it is this demo's
+        let image = GIFStills.shared.cached(id, maxPixel: pixels) ?? (loaded?.id == id ? loaded?.image : nil)
+        ZStack {
+            Color.clear
+            if let shown = image { Image(decorative: shown, scale: scale).resizable().scaledToFit() }
+        }
+        .task(id: "\(id)@\(pixels)") {
+            if let first = await GIFStills.shared.load(id, maxPixel: pixels) { loaded = (id: id, image: first) }
+        }
     }
 }
 
