@@ -1,17 +1,19 @@
 import SwiftUI
 import EarnTheViewCore
 
-// One session = one card: kind glyph, title, the explanatory paragraph (the rules, always in full), swaps behind a menu, then the rows.
+// One session = one card: kind glyph, title, the explanatory paragraph collapsed to two lines, swaps behind a menu, then the rows.
 // BackBox, ShinBox, RunControls, PreStartCard and NoteCard (TodayView.swift) are unchanged.
 
 @MainActor
 struct SessionSection: View {
     @EnvironmentObject var model: AppModel
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.dynamicTypeSize) private var typeSize
     let session: Session
     let day: Day
     /// Scrolls Today to the view with this id (the safety chips point at their check).
     let scrollTo: (String) -> Void
+    @State private var lineOpen = false
 
     var body: some View {
         let engine = model.engine
@@ -25,7 +27,20 @@ struct SessionSection: View {
             header(kind: kind, done: counts.done, total: counts.total, swapActive: swap != nil)
 
             if let line = session.line, !line.isEmpty, !replaced {
-                RichText(line, style: .callout, color: Color.etv.textSecondary)
+                VStack(alignment: .leading, spacing: 0) {
+                    RichText(line, style: .callout, color: Color.etv.textSecondary)
+                        .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
+                        .expandFade(lineOpen)
+                    Button {
+                        withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() }
+                    } label: {
+                        Text(lineOpen ? "Less" : "Read the rules").etv(.subhead).foregroundColor(Color.etv.textSecondary)
+                            .frame(minHeight: Tap.minimum, alignment: .leading).contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("rules-" + session.id)
+                    .accessibilityValue(lineOpen ? "expanded" : "collapsed")
+                }
             }
             if let why = session.why, !why.isEmpty {
                 Details(summary: TodayText.whySession, id: "why-session-" + session.id) { RichText(why, style: .callout, color: Color.etv.textSecondary) }
