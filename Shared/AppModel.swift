@@ -134,7 +134,10 @@ final class AppModel: ObservableObject {
         doneTask?.cancel(); doneTask = nil
         let events = core.startTimer(spec)
         Platform.play(events, spec: spec)
-        if !DemoMode.isOn && !DemoMode.freshStore { TimerNotifications.requestPermissionIfNeeded() }
+        if !DemoMode.isOn && !DemoMode.freshStore {
+            // The first time, the answer arrives after the call below: schedule again once notifications are allowed.
+            TimerNotifications.requestPermissionIfNeeded { [weak self] _ in self?.syncNotifications() }
+        }
         refreshTimerBar()
         syncNotifications()
     }
@@ -156,8 +159,13 @@ final class AppModel: ObservableObject {
         TimerNotifications.schedule(for: core.timer)
     }
 
-    /// Called when the app comes back to the front: catch up the clock now instead of at the next 0.25 s tick.
-    func appBecameActive() { if !DemoMode.isOn { tick() } }
+    /// Called at launch and when the app comes back to the front: catch up the clock now instead of at the next tick.
+    /// With no timer, this also drops notifications left over from a run that was closed mid-timer.
+    func appBecameActive() {
+        guard !DemoMode.isOn else { return }
+        tick()
+        if core.timer == nil { syncNotifications() }
+    }
 
     /// The timer shown in demo screenshots: the first timed item of today's plan.
     private func demoTimerSpec() -> TimerSpec? {

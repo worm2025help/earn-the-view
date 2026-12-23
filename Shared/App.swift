@@ -62,7 +62,10 @@ struct RootView: View {
             #if os(iOS)
             .safeAreaInset(edge: .top, spacing: 0) { ExpiryBanner() }
             #endif
-            .onAppear { if Onboarding.shouldShow(model) { showOnboarding = true } }
+            .onAppear {
+                model.appBecameActive()
+                if Onboarding.shouldShow(model) { showOnboarding = true }
+            }
             .sheet(isPresented: $showOnboarding) { OnboardingView().environmentObject(model).appliesAppearance() }
             .sheet(item: $model.enlarged) { ref in GIFSheet(id: ref.id) }
             .alert("Heads up", isPresented: Binding(get: { model.errorText != nil }, set: { if !$0 { model.dismissError() } })) {
