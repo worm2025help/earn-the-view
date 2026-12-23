@@ -1,0 +1,469 @@
+[21:03:41] iOS sim: iPhone 16 Pro / iOS 26.5
+[21:03:41] watch sim: Apple Watch Series 10 (46mm) / watchOS 26.5
+[21:03:41] build iOS
+[21:07:56] iOS built
+[21:13:58] iOS installed
+com.example.earntheview: 12085
+com.example.earntheview: 12978
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-today-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-today-light.png
+[21:17:23] shot iphone-today-light (try 1, 429118 bytes)
+com.example.earntheview: 15212
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-today-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-today-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-today-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-today-dark.png
+[21:18:45] shot iphone-today-dark (try 3, 363780 bytes)
+com.example.earntheview: 16788
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-done-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-done-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-done-light.png
+[21:19:13] shot iphone-done-light (try 2, 372103 bytes)
+com.example.earntheview: 17929
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-done-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-done-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-done-dark.png
+[21:19:44] shot iphone-done-dark (try 2, 327846 bytes)
+com.example.earntheview: 18779
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-gym-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-gym-light.png
+[21:20:47] shot iphone-gym-light (try 1, 601168 bytes)
+com.example.earntheview: 20243
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-gym-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-gym-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-gym-dark.png
+[21:21:24] shot iphone-gym-dark (try 2, 538191 bytes)
+com.example.earntheview: 21132
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-timer-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-timer-light.png
+[21:22:17] shot iphone-timer-light (try 1, 395810 bytes)
+com.example.earntheview: 22843
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-timer-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-timer-dark.png
+[21:22:51] shot iphone-timer-dark (try 1, 356620 bytes)
+com.example.earntheview: 23776
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-week-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-week-light.png
+[21:23:11] shot iphone-week-light (try 1, 452123 bytes)
+com.example.earntheview: 24550
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-plan-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-plan-light.png
+[21:23:27] shot iphone-plan-light (try 1, 437668 bytes)
+com.example.earntheview: 25248
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-checkin-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-checkin-light.png
+[21:23:46] shot iphone-checkin-light (try 1, 425038 bytes)
+com.example.earntheview: 25776
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-more-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-more-light.png
+[21:24:02] shot iphone-more-light (try 1, 168279 bytes)
+com.example.earntheview: 26374
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-week-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-week-dark.png
+[21:24:47] shot iphone-week-dark (try 1, 397199 bytes)
+com.example.earntheview: 28200
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-checkin-hist-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-checkin-hist-light.png
+[21:25:11] shot iphone-checkin-hist-light (try 1, 428705 bytes)
+com.example.earntheview: 28923
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-checkin-hist-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-checkin-hist-dark.png
+[21:25:28] shot iphone-checkin-hist-dark (try 1, 382080 bytes)
+com.example.earntheview: 29668
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-trends-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-trends-light.png
+[21:25:46] shot iphone-trends-light (try 1, 345987 bytes)
+com.example.earntheview: 30354
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-trends-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-trends-dark.png
+[21:26:03] shot iphone-trends-dark (try 1, 318351 bytes)
+com.example.earntheview: 30905
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-plan-hist-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-plan-hist-light.png
+[21:26:24] shot iphone-plan-hist-light (try 1, 437866 bytes)
+com.example.earntheview: 31696
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-plan-hist-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-plan-hist-dark.png
+[21:26:44] shot iphone-plan-hist-dark (try 1, 394188 bytes)
+com.example.earntheview: 32368
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-week-hist-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-week-hist-light.png
+[21:27:02] shot iphone-week-hist-light (try 1, 456830 bytes)
+com.example.earntheview: 33121
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-why-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-why-light.png
+[21:27:19] shot iphone-why-light (try 1, 385241 bytes)
+com.example.earntheview: 33889
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-setup-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-setup-light.png
+[21:27:42] shot iphone-setup-light (try 1, 426995 bytes)
+com.example.earntheview: 34983
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-setup-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-setup-dark.png
+[21:28:01] shot iphone-setup-dark (try 1, 388207 bytes)
+com.example.earntheview: 35738
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-onboarding-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-onboarding-light.png
+[21:28:29] shot iphone-onboarding-light (try 1, 167608 bytes)
+com.example.earntheview: 36555
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-onboarding-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-onboarding-dark.png
+[21:28:53] shot iphone-onboarding-dark (try 1, 166206 bytes)
+com.example.earntheview: 37573
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-expiry-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-expiry-light.png
+[21:29:10] shot iphone-expiry-light (try 1, 450300 bytes)
+com.example.earntheview: 38400
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-back-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-back-light.png
+[21:29:26] shot iphone-back-light (try 1, 557198 bytes)
+com.example.earntheview: 38860
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-guide-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-guide-light.png
+[21:29:41] shot iphone-guide-light (try 1, 600448 bytes)
+com.example.earntheview: 39281
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-back-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-back-dark.png
+[21:30:00] shot iphone-back-dark (try 1, 516321 bytes)
+com.example.earntheview: 40067
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-guide-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-guide-dark.png
+[21:30:17] shot iphone-guide-dark (try 1, 534565 bytes)
+com.example.earntheview: 41098
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-gifsheet-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-gifsheet-light.png
+[21:30:40] shot iphone-gifsheet-light (try 1, 571702 bytes)
+com.example.earntheview: 41771
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-today.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-today.png
+[21:30:58] shot iphone-ax3-today (try 1, 369632 bytes)
+com.example.earntheview: 42231
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-gym.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-gym.png
+[21:31:14] shot iphone-ax3-gym (try 1, 442076 bytes)
+com.example.earntheview: 42802
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-timer-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-timer-dark.png
+[21:31:38] shot iphone-ax3-timer-dark (try 1, 334300 bytes)
+com.example.earntheview: 43883
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-week.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-week.png
+[21:31:57] shot iphone-ax3-week (try 1, 397960 bytes)
+com.example.earntheview: 44631
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-plan.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-plan.png
+[21:32:13] shot iphone-ax3-plan (try 1, 395089 bytes)
+com.example.earntheview: 45404
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-checkin.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-checkin.png
+[21:32:29] shot iphone-ax3-checkin (try 1, 432278 bytes)
+com.example.earntheview: 45930
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-trends.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-trends.png
+[21:32:44] shot iphone-ax3-trends (try 1, 336751 bytes)
+com.example.earntheview: 46419
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-more.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-more.png
+[21:33:00] shot iphone-ax3-more (try 1, 207560 bytes)
+com.example.earntheview: 47318
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-back.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-back.png
+[21:33:16] shot iphone-ax3-back (try 1, 476041 bytes)
+com.example.earntheview: 48086
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-why.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-why.png
+[21:33:32] shot iphone-ax3-why (try 1, 431475 bytes)
+com.example.earntheview: 48583
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-guide.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-guide.png
+[21:33:49] shot iphone-ax3-guide (try 1, 463276 bytes)
+com.example.earntheview: 48940
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-setup.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 72ED0BE4-0819-4282-B2FF-118A0864AFE2 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/iphone-ax3-setup.png
+[21:34:05] shot iphone-ax3-setup (try 1, 447487 bytes)
+[21:34:21] build watch
+[21:36:49] watch built
+[21:38:14] watch app: /Users/runner/work/_temp/dd/watch/Build/Products/Debug-watchsimulator/Earn the View.app
+[21:38:33] watch installed
+    "com.example.earntheview.watchkitapp" =     {
+        ApplicationType = User;
+        Bundle = "file:///Users/runner/Library/Developer/CoreSimulator/Devices/99FE1CEE-C80A-4003-8DAD-CF0C4A9B036B/data/Containers/Bundle/Application/89E36F0E-9E0C-459D-A122-07B019CC2A0E/Earn%20the%20View.app/";
+        BundleContainer = "file:///Users/runner/Library/Developer/CoreSimulator/Devices/99FE1CEE-C80A-4003-8DAD-CF0C4A9B036B/data/Containers/Bundle/Application/89E36F0E-9E0C-459D-A122-07B019CC2A0E/";
+--
+        CFBundleIdentifier = "com.example.earntheview.watchkitapp";
+        CFBundleName = "Earn the View";
+        CFBundleVersion = 1;
+        DataContainer = "file:///Users/runner/Library/Developer/CoreSimulator/Devices/99FE1CEE-C80A-4003-8DAD-CF0C4A9B036B/data/Containers/Data/Application/4424A4C4-D2ED-4DAD-807F-C302941BAC5A/";
+com.example.earntheview.watchkitapp: 56037
+com.example.earntheview.watchkitapp: 57854
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-now.png
+[21:40:54] shot watch-now (try 12, 23525 bytes)
+com.example.earntheview.watchkitapp: 61036
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-today.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-today.png
+[21:41:09] shot watch-today (try 1, 36630 bytes)
+com.example.earntheview.watchkitapp: 61598
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-session.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-session.png
+[21:41:29] shot watch-session (try 1, 30294 bytes)
+com.example.earntheview.watchkitapp: 62475
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-timer.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-timer.png
+[21:41:49] shot watch-timer (try 1, 196836 bytes)
+com.example.earntheview.watchkitapp: 63085
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-ax3-today.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-ax3-today.png
+[21:42:03] shot watch-ax3-today (try 1, 29886 bytes)
+com.example.earntheview.watchkitapp: 63654
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-ax3-session.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-ax3-session.png
+[21:42:18] shot watch-ax3-session (try 1, 30146 bytes)
+com.example.earntheview.watchkitapp: 64228
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-ax3-timer.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4CBFC086-4CDD-4C0F-BCE7-A852417BE436 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/watch-ax3-timer.png
+[21:42:33] shot watch-ax3-timer (try 1, 175390 bytes)
+[21:42:37] Mac shots skipped (Intel runner GPU cannot render SwiftUI)
