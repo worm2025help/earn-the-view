@@ -1,5 +1,5 @@
 #!/bin/bash
-# Re-runs a workflow run until a Mac picks it up and one image passes; then does the same for the screenshots.
+# Re-runs a workflow run until a Mac picks it up and one image passes.
 R="repos/$GITHUB_REPOSITORY/actions"
 
 catch() {     # $1 = run id; 0 = one image passed, 1 = a job really ran and failed
@@ -25,16 +25,4 @@ catch() {     # $1 = run id; 0 = one image passed, 1 = a job really ran and fail
   done
 }
 
-catch "$BUILD_RUN" || { echo "The build ran and failed: run $BUILD_RUN"; exit 1; }
-echo "Build passed. Starting the screenshots."
-since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-gh api -X POST "$R/workflows/screenshots.yml/dispatches" -f ref="$REF" || exit 1
-shots=""
-for _ in $(seq 1 20); do
-  sleep 10
-  shots=$(gh api "$R/workflows/screenshots.yml/runs?branch=$REF&event=workflow_dispatch&created=>=$since" --jq '.workflow_runs[0].id // empty')
-  [ -n "$shots" ] && break
-done
-[ -n "$shots" ] || { echo "The screenshots run did not appear"; exit 1; }
-echo "Screenshots run: $shots"
-catch "$shots"
+catch "$RUN"
