@@ -13,7 +13,8 @@ enum TimerNotifications {
     enum Status { case unknown, notAsked, allowed, denied }
 
     #if os(iOS)
-    private static var scheduled: [String] = []
+    /// Fixed ids (one per phase), so a relaunched app can still remove what an earlier run scheduled.
+    private static let ids = (0..<100).map { "etv-timer-\($0)" }
     private static var center: UNUserNotificationCenter { .current() }
     #endif
 
@@ -48,10 +49,8 @@ enum TimerNotifications {
     /// Replace the pending timer notifications with ones for `timer` (none when it is nil, paused or finished).
     static func schedule(for timer: SessionTimer?) {
         #if os(iOS)
-        if !scheduled.isEmpty { center.removePendingNotificationRequests(withIdentifiers: scheduled) }
-        scheduled = []
+        center.removePendingNotificationRequests(withIdentifiers: ids)
         guard let t = timer else { return }
-        let stamp = Int(Date().timeIntervalSince1970)
         for end in t.upcomingPhaseEnds where end.secondsFromNow >= 1 {
             let content = UNMutableNotificationContent()
             let text = message(for: end, spec: t.spec)
@@ -59,10 +58,9 @@ enum TimerNotifications {
             if let body = text.body { content.body = body }
             content.sound = .default
             content.threadIdentifier = "etv-timer"
-            let id = "etv-timer-\(stamp)-\(end.phaseIndex)"
+            let id = "etv-timer-\(end.phaseIndex)"
             let trigger = UNTimeIntervalNotificationTrigger(timeInterval: end.secondsFromNow, repeats: false)
             center.add(UNNotificationRequest(identifier: id, content: content, trigger: trigger)) { _ in }
-            scheduled.append(id)
         }
         #endif
     }

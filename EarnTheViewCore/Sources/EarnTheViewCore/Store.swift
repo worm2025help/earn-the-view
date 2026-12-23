@@ -86,13 +86,14 @@ public struct Config: Hashable, Sendable {
         start = v("start")?.stringValue.flatMap(Day.init(iso:)) ?? today.adding(days: (8 - today.weekday) % 7)
         hike = v("hike")?.stringValue ?? "sat"
         unit = v("unit")?.stringValue ?? "lb"
-        bodyweight = v("bw")?.jsNumber ?? 180
+        let bw = v("bw")?.jsNumber ?? 180
+        bodyweight = bw.isFinite && abs(bw) <= 10_000 ? bw : 180
         bodyweightUnit = v("bwu")?.stringValue ?? "lb"
         longHoldPyramid = v("pyr")?.isTruthy ?? false
-        hingeStage = Int(v("hs")?.jsNumber.rounded(.towardZero) ?? 1)
+        hingeStage = safeInt(v("hs")?.jsNumber ?? 1, or: 1)
         runAdjustments = (v("runAdj")?.arrayValue ?? []).compactMap { a in
             guard let f = a["f"]?.stringValue else { return nil }
-            return RunAdjustment(from: f, delta: Int(a["d"]?.jsNumber ?? 0))
+            return RunAdjustment(from: f, delta: safeInt(a["d"]?.jsNumber ?? 0))
         }
         easyWeeks = Set((v("easy")?.objectValue ?? [:]).filter { $0.value.isTruthy }.keys)
         hikeOverrides = (v("hikeWk")?.objectValue ?? [:]).compactMapValues { $0.stringValue }

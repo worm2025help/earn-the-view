@@ -74,7 +74,11 @@ struct PhoneRootView: View {
             if t == .more, morePath != [s] { morePath = [s] }
         }
         .onChange(of: tab) { t in
-            if let s = t.section, model.section != s { model.section = s }
+            if let s = t.section ?? (t == .more ? morePath.last : nil), model.section != s { model.section = s }
+        }
+        // Pages opened by hand in More set the section too, so a later link to another one is a change.
+        .onChange(of: morePath) { path in
+            if let s = path.last, model.section != s { model.section = s }
         }
     }
 

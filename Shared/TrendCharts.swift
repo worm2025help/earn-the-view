@@ -10,7 +10,7 @@ import EarnTheViewCore
 /// Plain number: 4 → "4", 3.7 → "3.7".
 func chartNumber(_ d: Double) -> String {
     let r = (d * 10).rounded() / 10
-    return r == r.rounded() ? String(Int(r)) : String(format: "%.1f", r)
+    return r.isFinite && abs(r) < 1e15 && r == r.rounded() ? String(Int(r)) : String(format: "%.1f", r)
 }
 
 private func chartHeight(_ size: DynamicTypeSize) -> CGFloat {

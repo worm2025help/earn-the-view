@@ -60,9 +60,7 @@ final class AppModel: ObservableObject {
             core = AppCore(store: FileStore(directory: FileStore.defaultDirectory()))
         }
         errorText = core.message
-        ticker = Timer.scheduledTimer(withTimeInterval: 0.25, repeats: true) { [weak self] _ in
-            Task { @MainActor [weak self] in self?.tick() }
-        }
+        updateTicker()
         if DemoMode.isOn {
             if DemoMode.timer { startTimer(demoTimerSpec()) }
             if DemoMode.sheet != nil, let id = GIFLibrary.firstAvailable { DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) { [weak self] in self?.enlarged = GIFRef(id: id) } }
@@ -134,7 +132,10 @@ final class AppModel: ObservableObject {
         doneTask?.cancel(); doneTask = nil
         let events = core.startTimer(spec)
         Platform.play(events, spec: spec)
-        if !DemoMode.isOn && !DemoMode.freshStore { TimerNotifications.requestPermissionIfNeeded() }
+        if !DemoMode.isOn && !DemoMode.freshStore {
+            // The first time, the answer arrives after the call below: schedule again once notifications are allowed.
+            TimerNotifications.requestPermissionIfNeeded { [weak self] _ in self?.syncNotifications() }
+        }
         refreshTimerBar()
         syncNotifications()
     }
@@ -156,8 +157,13 @@ final class AppModel: ObservableObject {
         TimerNotifications.schedule(for: core.timer)
     }
 
-    /// Called when the app comes back to the front: catch up the clock now instead of at the next 0.25 s tick.
-    func appBecameActive() { if !DemoMode.isOn { tick() } }
+    /// Called at launch and when the app comes back to the front: catch up the clock now instead of at the next tick.
+    /// With no timer, this also drops notifications left over from a run that was closed mid-timer.
+    func appBecameActive() {
+        guard !DemoMode.isOn else { return }
+        tick()
+        if core.timer == nil { syncNotifications() }
+    }
 
     /// The timer shown in demo screenshots: the first timed item of today's plan.
     private func demoTimerSpec() -> TimerSpec? {
@@ -166,6 +172,16 @@ final class AppModel: ObservableObject {
             for i in s.items where i.phases != nil { if let t = core.engine.timerSpec(for: i, in: s, day: core.today) { return t } }
         }
         return TimerSpec.rest(day: core.today)
+    }
+
+    /// 4 ticks a second while a timer runs; otherwise 1, which is enough to notice midnight.
+    private func updateTicker() {
+        let interval = core.timer?.isRunning == true ? 0.25 : 1.0
+        if ticker?.timeInterval == interval { return }
+        ticker?.invalidate()
+        ticker = Timer.scheduledTimer(withTimeInterval: interval, repeats: true) { [weak self] _ in
+            Task { @MainActor [weak self] in self?.tick() }
+        }
     }
 
     private func tick() {
@@ -181,6 +197,7 @@ final class AppModel: ObservableObject {
         Platform.play(events, spec: spec)
         let finished = events.contains { if case .finished = $0 { return true }; return false }
         if finished {
+            updateTicker()
             objectWillChange.send(); pushToWatch()     // an auto-tick changed the saved data
             if let spec = spec { showDone(spec) }
             TimerNotifications.clearDelivered()
@@ -206,6 +223,7 @@ final class AppModel: ObservableObject {
     }
 
     private func refreshTimerBar() {
+        updateTicker()
         if !DemoMode.isOn { TimerLiveActivity.sync(core.timer) }
         guard let t = core.timer else {
             if timerBar.display?.finished != true, timerBar.display != nil { timerBar.display = nil }
@@ -222,6 +240,6 @@ final class AppModel: ObservableObject {
             lastAnnounced = t.remainingSeconds
             Platform.announce("\(t.remainingSeconds) seconds")
         }
-        Platform.setKeepAwake(true)      // iPhone: no auto-lock while a timer runs
+        Platform.setKeepAwake(t.isRunning)      // iPhone: no auto-lock while a timer runs; a paused one lets the phone sleep
     }
 }

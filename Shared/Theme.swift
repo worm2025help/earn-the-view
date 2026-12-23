@@ -504,7 +504,7 @@ struct DemoLinks: View {
 }
 
 /// Plain text number formatting: 52 → "52", 52.5 → "52.5".
-func plainNumber(_ d: Double) -> String { d == d.rounded() ? String(Int(d)) : String(d) }
+func plainNumber(_ d: Double) -> String { d.isFinite && abs(d) < 1e15 && d == d.rounded() ? String(Int(d)) : String(d) }
 
 /// An Activity-style ring: arc of done/total with the count inside.
 struct ProgressRing: View {

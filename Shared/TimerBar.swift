@@ -42,7 +42,7 @@ struct TimerDock: View {
         }
         .animation(.easeOut(duration: 0.22), value: bar.display == nil)
         .sheet(isPresented: $expanded) {
-            TimerSheet(bar: bar).environmentObject(model)
+            TimerSheet(bar: bar).environmentObject(model).appliesAppearance()
         }
         .onChange(of: bar.display == nil || bar.display?.finished == true) { gone in
             if gone { expanded = false }

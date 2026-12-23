@@ -224,7 +224,7 @@ struct LiftControls: View {
                 .accessibilityIdentifier("use-" + liftKey)
             }
         }
-        .sheet(isPresented: $entering) { WeightEntrySheet(liftKey: liftKey, day: day, unit: hint.unit, start: current) }
+        .sheet(isPresented: $entering) { WeightEntrySheet(liftKey: liftKey, day: day, unit: hint.unit, start: current).appliesAppearance() }
     }
 
     private func set(_ w: Double?) { model.act(.setLiftWeight(lift: liftKey, weight: w, day: day)) }
@@ -357,7 +357,8 @@ struct WeightEntrySheet: View {
 
     private func save() {
         let t = text.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: ",", with: ".")
-        guard let v = Double(t), v >= 0 else { return }       // not a number: stay open
+        if t.isEmpty { dismiss(); return }      // nothing typed: close and leave the weight as it was ("Clear" removes it)
+        guard let v = Double(t), v >= 0, v <= 10_000 else { return }       // not a sensible number: stay open
         model.act(.setLiftWeight(lift: liftKey, weight: v, day: day))
         dismiss()
     }

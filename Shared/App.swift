@@ -30,7 +30,7 @@ struct EarnTheViewApp: App {
 
         #if os(macOS)
         Window("Session", id: "session") {
-            BigSessionView().environmentObject(model).tint(Color.etv.accent)
+            BigSessionView().environmentObject(model).tint(Color.etv.accent).appliesAppearance()
         }
         .defaultSize(width: 1000, height: 640)
 
@@ -53,12 +53,21 @@ struct RootView: View {
 
     var body: some View {
         platformRoot
+            // "#setup"-style links inside a sentence open that section; everything else goes to the system.
+            .environment(\.openURL, OpenURLAction { url in
+                guard let section = NavSection(href: url.absoluteString) else { return .systemAction }
+                model.section = section
+                return .handled
+            })
             #if os(iOS)
             .safeAreaInset(edge: .top, spacing: 0) { ExpiryBanner() }
             #endif
-            .onAppear { if Onboarding.shouldShow(model) { showOnboarding = true } }
+            .onAppear {
+                model.appBecameActive()
+                if Onboarding.shouldShow(model) { showOnboarding = true }
+            }
             .sheet(isPresented: $showOnboarding) { OnboardingView().environmentObject(model).appliesAppearance() }
-            .sheet(item: $model.enlarged) { ref in GIFSheet(id: ref.id) }
+            .sheet(item: $model.enlarged) { ref in GIFSheet(id: ref.id).appliesAppearance() }
             .alert("Heads up", isPresented: Binding(get: { model.errorText != nil }, set: { if !$0 { model.dismissError() } })) {
                 Button("OK", role: .cancel) {}
             } message: { Text(model.errorText ?? "") }
