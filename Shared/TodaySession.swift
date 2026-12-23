@@ -11,6 +11,8 @@ struct SessionSection: View {
     @Environment(\.dynamicTypeSize) private var typeSize
     let session: Session
     let day: Day
+    /// Scrolls Today to the view with this id (the safety chips point at their check).
+    let scrollTo: (String) -> Void
     @State private var lineOpen = false
 
     var body: some View {
@@ -72,8 +74,8 @@ struct SessionSection: View {
                 .accessibilityIdentifier("rest-timer")
             }
             if let foot = session.foot, !foot.isEmpty { RichText(foot, style: .footnote, color: Color.etv.textSecondary) }
-            if session.hasBackCheck { BackBox(day: day) }
-            if session.hasShinCheck { ShinBox(day: day) }
+            if session.hasBackCheck { BackBox(day: day).id("check-back-" + session.id) }
+            if session.hasShinCheck { ShinBox(day: day).id("check-shin-" + session.id) }
         }
         .padding(Space.l)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -96,8 +98,8 @@ struct SessionSection: View {
                 if !session.mins.isEmpty {
                     Text(session.mins).etv(.subhead).foregroundColor(Color.etv.textSecondary)
                 }
-                if session.hasBackCheck { SafetyChip(kind: .back, day: day) }
-                if session.hasShinCheck { SafetyChip(kind: .shin, day: day) }
+                if session.hasBackCheck { SafetyChip(kind: .back, day: day) { scrollTo("check-back-" + session.id) } }
+                if session.hasShinCheck { SafetyChip(kind: .shin, day: day) { scrollTo("check-shin-" + session.id) } }
             }
             Spacer(minLength: Space.s)
             if !session.items.isEmpty && !swapActive {
@@ -198,13 +200,11 @@ private func inPlanOrder(_ ids: [String]) -> [String] {
 /// and a ridge whose sun climbs from left to right as items are ticked. Other screens keep `Band` until Iteration 3.
 struct TodayHeader: View {
     @Environment(\.screenID) private var screenID        // the UI tests find the title as `screen-today` and the kicker as `band-kicker`
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.dynamicTypeSize) private var typeSize
     let screen: TodayScreen
     let previous: () -> Void
     let today: () -> Void
     let next: () -> Void
-    @State private var lineOpen = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.s) {
@@ -220,13 +220,7 @@ struct TodayHeader: View {
                 .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("screen-" + screenID)
             RichText(screen.header.lineHTML, style: .body, color: Color.etv.bandText, boldColor: Color(hex: 0xFFD9CC))
-                .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
-                .expandFade(lineOpen)
                 .frame(maxWidth: 560, alignment: .leading)
-                .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
-                .accessibilityAddTraits(.isButton)
-                .accessibilityValue(lineOpen ? "expanded" : "collapsed")
-                .accessibilityHint("Shows the whole sentence")
             if screen.total > 0 {
                 HStack(alignment: .firstTextBaseline, spacing: Space.s) {
                     Text("\(screen.done)").etv(.numeralL).foregroundColor(.white)

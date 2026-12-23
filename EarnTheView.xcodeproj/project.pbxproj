@@ -43,8 +43,10 @@
 		1CEEEEFD65E05610E1C8ABB0 /* MacActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B364F5BF3C6C88CEBC49A7A /* MacActions.swift */; };
 		D1FA3811971731E6770E717E /* MacCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D490D46EF8F8847A9310679 /* MacCommands.swift */; };
 		080777078F19405FFD3F6FA8 /* MacRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E819B8C2F559DF2E1B6CD8A0 /* MacRootView.swift */; };
+		2240EED82253C3AA1EF6198D /* MacRowStates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B5562B387AC9B9273837CBA /* MacRowStates.swift */; };
 		36F2238119ACEF721AC93384 /* MenuBarTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F15BEE1B26EBA2C67F969806 /* MenuBarTimer.swift */; };
 		258078497FECB5B892B5DCC5 /* NowPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E604BFF10D567512785B27F /* NowPanel.swift */; };
+		E18EC4D119A5E240D3E0775E /* PlanTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AFA7B32EF078B13CB83A809 /* PlanTable.swift */; };
 		1731DD690AF275CECEEFA043 /* gifs in Resources */ = {isa = PBXBuildFile; fileRef = 3F8DBD83B6D82FB10FED792A /* gifs */; };
 		49802CCD89B2CB660EE154B0 /* Fonts in Resources */ = {isa = PBXBuildFile; fileRef = 2D25873E27C222B7D77776F9 /* Fonts */; };
 		376373B2690941259DCB8518 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B71B32BF5335674780839685 /* Assets.xcassets */; };
@@ -148,8 +150,10 @@
 		3B364F5BF3C6C88CEBC49A7A /* MacActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacActions.swift; sourceTree = "<group>"; };
 		9D490D46EF8F8847A9310679 /* MacCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacCommands.swift; sourceTree = "<group>"; };
 		E819B8C2F559DF2E1B6CD8A0 /* MacRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacRootView.swift; sourceTree = "<group>"; };
+		5B5562B387AC9B9273837CBA /* MacRowStates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacRowStates.swift; sourceTree = "<group>"; };
 		F15BEE1B26EBA2C67F969806 /* MenuBarTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarTimer.swift; sourceTree = "<group>"; };
 		6E604BFF10D567512785B27F /* NowPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPanel.swift; sourceTree = "<group>"; };
+		8AFA7B32EF078B13CB83A809 /* PlanTable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanTable.swift; sourceTree = "<group>"; };
 		465C40C458B6CAD8329ED64B /* GIFViewiOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GIFViewiOS.swift; sourceTree = "<group>"; };
 		022A4C7C2DDCBE194D396B6B /* PhoneRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneRootView.swift; sourceTree = "<group>"; };
 		3CD001EBFD6CF66432C33B12 /* ItemRowWatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRowWatch.swift; sourceTree = "<group>"; };
@@ -378,8 +382,10 @@
 				3B364F5BF3C6C88CEBC49A7A /* MacActions.swift */,
 				9D490D46EF8F8847A9310679 /* MacCommands.swift */,
 				E819B8C2F559DF2E1B6CD8A0 /* MacRootView.swift */,
+				5B5562B387AC9B9273837CBA /* MacRowStates.swift */,
 				F15BEE1B26EBA2C67F969806 /* MenuBarTimer.swift */,
 				6E604BFF10D567512785B27F /* NowPanel.swift */,
+				8AFA7B32EF078B13CB83A809 /* PlanTable.swift */,
 				B71B32BF5335674780839685 /* Assets.xcassets */,
 			);
 			path = Mac;
@@ -808,8 +814,10 @@
 				1CEEEEFD65E05610E1C8ABB0 /* MacActions.swift in Sources */,
 				D1FA3811971731E6770E717E /* MacCommands.swift in Sources */,
 				080777078F19405FFD3F6FA8 /* MacRootView.swift in Sources */,
+				2240EED82253C3AA1EF6198D /* MacRowStates.swift in Sources */,
 				36F2238119ACEF721AC93384 /* MenuBarTimer.swift in Sources */,
 				258078497FECB5B892B5DCC5 /* NowPanel.swift in Sources */,
+				E18EC4D119A5E240D3E0775E /* PlanTable.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

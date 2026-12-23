@@ -21,6 +21,10 @@ private func chartHeight(_ size: DynamicTypeSize) -> CGFloat {
 /// The x axis of every plan chart: weeks 1 to 12, labelled at 1, 4, 8 and 12.
 private let weekTicks = [1, 4, 8, 12]
 
+/// Empty space at both ends of the week scale, so the centred end labels ("W1", "W12") and the last "retest" tag fit.
+/// The scale itself is inset, so the labels stay under their weeks.
+private func weekAxisRoom(_ size: DynamicTypeSize) -> CGFloat { size.isAccessibilitySize ? 36 : 18 }
+
 // MARK: - Rating control
 
 /// One check-in question: five 48 pt discs, the selected one filled with the text colour (no hue), "poor" and "great" under the ends.
@@ -193,12 +197,12 @@ struct TrendCard: View {
                 RuleMark(x: .value("Week", w)).foregroundStyle(Color.etv.tickRing).lineStyle(StrokeStyle(lineWidth: 1))
             }
         }
-        .chartXScale(domain: 1...lastWeek)
+        .chartXScale(domain: 1...lastWeek, range: .plotDimension(padding: weekAxisRoom(typeSize)))
         .chartYScale(domain: 1...5)
-        .chartPlotStyle { $0.padding(.horizontal, 18) }       // room for the "W12" label and the last "retest" tag
         .chartXAxis {
-            AxisMarks(values: (typeSize.isAccessibilitySize ? [1, 8, 12] : weekTicks).filter { $0 <= lastWeek }) { v in
-                AxisValueLabel {
+            AxisMarks(values: weekTicks.filter { $0 <= lastWeek }) { v in
+                // collision handling off: it drops labels, and the four fit at accessibility sizes
+                AxisValueLabel(anchor: .top, collisionResolution: .disabled) {
                     if let w = v.as(Int.self) { Text("W\(w)").etv(.caption).foregroundColor(Color.etv.textSecondary) }
                 }
             }
@@ -284,11 +288,11 @@ struct LiftTrendCard: View {
                         .symbolSize(28)
                 }
             }
-            .chartXScale(domain: 1...Double(lastWeek + 1))
+            .chartXScale(domain: 1...Double(lastWeek + 1), range: .plotDimension(padding: weekAxisRoom(typeSize)))
             .chartYScale(domain: .automatic(includesZero: false))
             .chartXAxis {
                 AxisMarks(values: weekTicks.filter { $0 <= lastWeek }.map(Double.init)) { v in
-                    AxisValueLabel {
+                    AxisValueLabel(anchor: .top, collisionResolution: .disabled) {
                         if let w = v.as(Double.self) { Text("W\(Int(w))").etv(.caption).foregroundColor(Color.etv.textSecondary) }
                     }
                 }

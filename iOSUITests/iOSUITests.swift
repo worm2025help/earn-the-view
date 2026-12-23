@@ -182,6 +182,8 @@ final class iOSUITests: XCTestCase {
         tap("timer-stop")
         expectGone("timer-stop")
 
+        tap("safety-chip-back")                   // the chip scrolls Today to the back check
+        wait("the back check is on screen after the chip tap") { self.el("back-g").isHittable }
         tap("back-g")
         expectValue("back-g", "on")
         expectLabel("safety-chip-back", contains: "green")

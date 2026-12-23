@@ -4,6 +4,7 @@ import EarnTheViewCore
 /// The Today page: the day's sessions, a way to change day. (The timer sheet lives in `WatchRoot`.)
 struct TodayList: View {
     @EnvironmentObject private var model: WatchModel
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var path: [String] = WatchDemo.isOn && WatchDemo.tab == "session" ? ["gym"] : []
 
     var body: some View {
@@ -15,6 +16,7 @@ struct TodayList: View {
                     NotSyncedView()
                 }
             }
+            .abovePageDots()
             .navigationTitle(model.screen?.title ?? "Earn the View")
             .tint(WT.accent)
             .navigationDestination(for: String.self) { sessionId in
@@ -24,16 +26,19 @@ struct TodayList: View {
     }
 
     private func list(_ s: WatchToday) -> some View {
-        List {
+        // At accessibility text sizes the week line goes under the ring, where it has the full width.
+        let header = typeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 6))
+            : AnyLayout(HStackLayout(spacing: 10))
+        return List {
             Section { TimerChip().listRowBackground(Color.clear) }
             Section {
-                VStack(alignment: .leading, spacing: 6) {
-                    HStack(spacing: 10) {
-                        WatchRing(fraction: s.total > 0 ? Double(s.done) / Double(s.total) : 0, size: 58, line: 8) {
-                            Text("\(s.done)/\(s.total)").font(Fonts.display(17, .semibold))
-                        }
-                        Text(s.weekLine.onLines).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).fixedSize(horizontal: false, vertical: true)
+                header {
+                    WatchRing(fraction: s.total > 0 ? Double(s.done) / Double(s.total) : 0, size: 58, line: 8) {
+                        Text("\(s.done)/\(s.total)").watchDisplay(17, .semibold)
+                            .lineLimit(1).minimumScaleFactor(0.5).padding(8)
                     }
+                    Text(s.weekLine.onLines).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).fixedSize(horizontal: false, vertical: true)
                 }
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel("\(s.done) of \(s.total) done. \(s.weekLine.withoutDots)")
@@ -48,10 +53,12 @@ struct TodayList: View {
                     ForEach(s.evening) { SessionRow(session: $0) }
                 } header: { sectionHeader("Evening") }
             } else if let free = s.eveningFreeLine {
-                Section { Text(free).font(Fonts.body(13)).foregroundStyle(.secondary).listRowBackground(Color.clear) }
+                Section { Text(free).font(Fonts.body(13)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                    .listRowBackground(Color.clear) }
             }
             Section {
                 DayNav()
+                LastSyncedLine().listRowBackground(Color.clear)
                 if model.pendingCount > 0 {
                     Label("\(model.pendingCount) waiting for iPhone", systemImage: "iphone.slash").font(Fonts.body(13)).foregroundStyle(.secondary)
                 }
@@ -60,24 +67,33 @@ struct TodayList: View {
     }
 
     private func sectionHeader(_ t: String) -> some View {
-        Text(t).font(Fonts.display(16, .semibold)).foregroundStyle(WT.accent).accessibilityAddTraits(.isHeader)
+        Text(t).watchDisplay(16, .semibold).foregroundStyle(WT.accent).accessibilityAddTraits(.isHeader)
     }
 }
 
 private struct SessionRow: View {
     let session: WatchSession
+    @Environment(\.dynamicTypeSize) private var typeSize
     var body: some View {
-        NavigationLink(value: session.id) {
-            HStack(spacing: 8) {
+        // At accessibility text sizes the ring goes under the words, so long names are not broken mid-word.
+        let large = typeSize.isAccessibilitySize
+        let layout = large
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4))
+            : AnyLayout(HStackLayout(spacing: 8))
+        return NavigationLink(value: session.id) {
+            layout {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(session.title).font(Fonts.display(20)).fixedSize(horizontal: false, vertical: true)
-                    Text(session.mins).font(Fonts.body(12)).foregroundStyle(.secondary).lineLimit(1)
+                    Text(session.title).watchDisplay(20).fixedSize(horizontal: false, vertical: true)
+                    Text(session.mins).font(Fonts.body(12)).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
-                Spacer(minLength: 0)
+                if !large { Spacer(minLength: 0) }
                 WatchRing(fraction: session.total > 0 ? Double(session.done) / Double(session.total) : 0, size: 36, line: 5,
                           color: session.isComplete ? WT.green : WT.accent) {
                     if session.isComplete { Image(systemName: "checkmark").font(.system(size: 13, weight: .bold)).foregroundStyle(WT.green) }
-                    else { Text("\(session.done)/\(session.total)").font(Fonts.display(12, .semibold)) }
+                    else {
+                        Text("\(session.done)/\(session.total)").watchDisplay(12, .semibold)
+                            .lineLimit(1).minimumScaleFactor(0.5).padding(5)
+                    }
                 }
             }
         }
@@ -94,7 +110,7 @@ private struct DayNav: View {
             Button { model.moveDay(by: -1) } label: { Image(systemName: "chevron.left") }
                 .disabled(!model.canMove(by: -1))
                 .accessibilityLabel("Previous day")
-            Button { model.goToday() } label: { Text("Today").font(Fonts.body(14, .semibold)) }
+            Button { model.goToday() } label: { Text("Today").font(Fonts.body(14, .semibold)).lineLimit(1).minimumScaleFactor(0.6) }
                 .disabled(model.screen?.isToday ?? true)
             Button { model.moveDay(by: 1) } label: { Image(systemName: "chevron.right") }
                 .disabled(!model.canMove(by: 1))

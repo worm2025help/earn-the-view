@@ -184,6 +184,25 @@ final class TimerAndWatchTests: XCTestCase {
         XCTAssertNil(w.nextUp)
         XCTAssertTrue(w.isDayComplete)
     }
+
+    // MARK: tomorrow and last synced
+
+    func testTomorrowSurvivesTheSyncedSlice() {
+        let c = core()
+        let env = SyncEnvelope.make(from: c.data, applied: AppliedLog(), today: w1, sentAt: 1)
+        let watch = PlanEngine(data: env.data, today: w1).watchToday(for: w1)
+        XCTAssertFalse(watch.tomorrow.isEmpty)
+        XCTAssertEqual(watch.tomorrow, c.engine.summary(for: w1.adding(days: 1)).morning)
+    }
+
+    func testLastSyncedText() {
+        XCTAssertEqual(SyncEngine.lastSyncedText(nil, now: 1000), "Not synced yet")
+        XCTAssertEqual(SyncEngine.lastSyncedText(1000, now: 1059), "Last synced just now")
+        XCTAssertEqual(SyncEngine.lastSyncedText(2000, now: 1000), "Last synced just now")
+        XCTAssertEqual(SyncEngine.lastSyncedText(0, now: 5 * 60), "Last synced 5 min ago")
+        XCTAssertEqual(SyncEngine.lastSyncedText(0, now: 3 * 3600 + 100), "Last synced 3 h ago")
+        XCTAssertEqual(SyncEngine.lastSyncedText(0, now: 3 * 86400), "Last synced 3 d ago")
+    }
 }
 
 final class AppCoreTimerTests: XCTestCase {

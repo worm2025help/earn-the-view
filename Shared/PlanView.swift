@@ -92,6 +92,9 @@ struct PlanView: View {
     private func tableCard(_ s: PlanEngine.PlanScreen) -> some View {
         Card {
             Text(ScreenText.tableTitle).font(displayFont(26)).accessibilityAddTraits(.isHeader)
+            #if os(macOS)
+            MacPlanTable(screen: s)
+            #else
             ScrollView(.horizontal) {
                 Grid(alignment: .leading, horizontalSpacing: 18, verticalSpacing: 0) {
                     GridRow {
@@ -112,6 +115,7 @@ struct PlanView: View {
                     }
                 }
             }
+            #endif
         }
     }
 

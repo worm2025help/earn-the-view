@@ -38,6 +38,33 @@ enum WatchSize {
     static var primaryButton: CGFloat { pick(56, 60, 64) }
     static var timerButton: CGFloat { pick(48, 52, 56) }
     static var ring: CGFloat { pick(92, 100, 112) }
+    /// Distance from the top of the screen to the bottom of a sheet's close and stop buttons.
+    static var toolbarBottom: CGFloat { pick(48, 52, 54) }
+    static let pageDots: CGFloat = 16
+}
+
+/// Headline text that grows with the wrist's text size. The headline face follows `.title`, which hardly grows
+/// on watchOS, so above the default sizes (the larger watches default to xLarge) it is scaled by the body style as well.
+private struct WatchDisplayFont: ViewModifier {
+    @ScaledMetric(relativeTo: .body) private var scale: CGFloat = 1
+    @Environment(\.dynamicTypeSize) private var typeSize
+    let size: CGFloat
+    let weight: Font.Weight
+    func body(content: Self.Content) -> some View { content.font(Fonts.display(typeSize > .xLarge ? size * scale : size, weight)) }
+}
+
+extension View {
+    func watchDisplay(_ size: CGFloat, _ weight: Font.Weight = .bold) -> some View {
+        modifier(WatchDisplayFont(size: size, weight: weight))
+    }
+
+    /// Ends a scrolling page above the page dots, which float over the bottom of the screen.
+    /// The mask reaches up so that rows still scroll under the title bar.
+    func abovePageDots() -> some View {
+        mask { Rectangle().ignoresSafeArea(edges: .top) }
+            .padding(.bottom, WatchSize.pageDots)
+            .ignoresSafeArea(edges: .bottom)
+    }
 }
 
 extension String {
@@ -57,9 +84,11 @@ struct WatchRing<Content: View>: View {
     var body: some View {
         ZStack {
             Circle().stroke(color.opacity(0.25), lineWidth: line)
-            Circle().trim(from: 0, to: max(0.001, min(1, fraction)))
-                .stroke(color, style: StrokeStyle(lineWidth: line, lineCap: .round))
-                .rotationEffect(.degrees(-90))
+            if fraction > 0 {      // a round cap would draw a dot for an empty arc
+                Circle().trim(from: 0, to: min(1, fraction))
+                    .stroke(color, style: StrokeStyle(lineWidth: line, lineCap: .round))
+                    .rotationEffect(.degrees(-90))
+            }
             content()
         }
         .frame(width: size, height: size)

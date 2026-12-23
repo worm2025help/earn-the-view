@@ -17,6 +17,9 @@ struct WeekView: View {
                 }
                 Column {
                     VStack(spacing: 0) {
+                        #if os(macOS)
+                        WeekColumnHeader()
+                        #endif
                         ForEach(Array(screen.rows.enumerated()), id: \.element.day) { i, row in
                             if i > 0 { Rectangle().fill(Color.etv.separator).frame(height: 1) }
                             WeekDayRow(row: row, plan: engine.plan(for: row.day), morning: engine.dayProgress(row.day),
@@ -89,21 +92,26 @@ struct WeekDayRow: View {
                 }
                 .frame(width: typeSize.isAccessibilitySize ? nil : 64, alignment: .leading)
 
-                VStack(alignment: .leading, spacing: Space.xs) {
+                // columns on the Mac (under `WeekColumnHeader`), one stack on the iPhone
+                (Metrics.isPhone ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.xs)) : AnyLayout(HStackLayout(alignment: .top, spacing: Space.m))) {
                     FlowLayout(spacing: Space.m) {
                         ForEach(Array(plan.morning.enumerated()), id: \.offset) { i, s in
                             sessionTag(SessionKind(sessionID: s.id), i < names.count ? names[i] : s.title)
                         }
                     }
-                    if let e = row.evening {
-                        sessionTag(.evening, e)
-                    } else {
-                        Text("Free evening").etv(.subhead).foregroundColor(Color.etv.textSecondary)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    Group {
+                        if let e = row.evening {
+                            sessionTag(.evening, e)
+                        } else {
+                            Text("Free evening").etv(.subhead).foregroundColor(Color.etv.textSecondary)
+                        }
                     }
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
 
-                count
+                count.frame(width: Metrics.isPhone ? nil : 110, alignment: .trailing)
             }
             .padding(.vertical, Space.m).padding(.leading, Space.l).padding(.trailing, Space.m)
             .frame(maxWidth: .infinity, minHeight: 64, alignment: .leading)
@@ -115,6 +123,9 @@ struct WeekDayRow: View {
         }
         .buttonStyle(.plain)
         .onHover { hovering = $0 }
+        #if os(macOS)
+        .modifier(MacRowStates(hoverFill: false))
+        #endif
         .help("Open \(row.day.longText) in Today")
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(spoken)
@@ -157,3 +168,20 @@ struct WeekDayRow: View {
         return parts.joined(separator: ". ") + "."
     }
 }
+
+#if os(macOS)
+/// The headings of the Mac's Week columns; widths and padding match `WeekDayRow`.
+private struct WeekColumnHeader: View {
+    var body: some View {
+        HStack(spacing: Space.m) {
+            Text("Day").frame(width: 64, alignment: .leading)
+            Text("Morning").frame(maxWidth: .infinity, alignment: .leading)
+            Text("Evening").frame(maxWidth: .infinity, alignment: .leading)
+            Text("Done").frame(width: 110, alignment: .trailing)
+        }
+        .etv(.caption).foregroundColor(Color.etv.textSecondary)
+        .padding(.vertical, Space.s).padding(.leading, Space.l).padding(.trailing, Space.m)
+        Rectangle().fill(Color.etv.separator).frame(height: 1)
+    }
+}
+#endif

@@ -4,6 +4,7 @@ import EarnTheViewCore
 @MainActor
 struct TodayView: View {
     @EnvironmentObject var model: AppModel
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         let engine = model.engine
@@ -22,13 +23,17 @@ struct TodayView: View {
                     prompts(screen)
                     DaySummaryCard(day: day)
 
-                    ForEach(plan.morning, id: \.id) { SessionSection(session: $0, day: day).id("session-" + $0.id) }
+                    ForEach(plan.morning, id: \.id) { session in
+                        SessionSection(session: session, day: day) { scroll(proxy, to: $0) }.id("session-" + session.id)
+                    }
 
                     if plan.isPreStart { PreStartCard(day: day) }
 
                     if !plan.evening.isEmpty {
                         Text(TodayText.eveningHeading).etv(.title2).foregroundColor(Color.etv.textPrimary).padding(.top, Space.s)
-                        ForEach(plan.evening, id: \.id) { SessionSection(session: $0, day: day) }
+                        ForEach(plan.evening, id: \.id) { session in
+                            SessionSection(session: session, day: day) { scroll(proxy, to: $0) }
+                        }
                     } else if let free = screen.eveningFreeLine {
                         Text(free).foregroundColor(Theme.mute).padding(.vertical, 8)
                     }
@@ -57,6 +62,10 @@ struct TodayView: View {
             }
         }
         }
+    }
+
+    private func scroll(_ proxy: ScrollViewProxy, to id: String) {
+        withAnimation(Motion.resolved(Motion.slide, reduceMotion: reduceMotion)) { proxy.scrollTo(id, anchor: .top) }
     }
 
     @ViewBuilder

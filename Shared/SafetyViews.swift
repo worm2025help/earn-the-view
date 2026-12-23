@@ -84,12 +84,14 @@ struct TrafficLightButton: View {
 }
 
 /// One line on the gym / run card: "Back: green", "Back: not checked", "Back: red, stop". Glyph + word + colour.
+/// A tap goes to the check it reports on.
 @MainActor
 struct SafetyChip: View {
     enum Kind { case back, shin }
     @EnvironmentObject var model: AppModel
     let kind: Kind
     let day: Day
+    let action: () -> Void
 
     private static func look(_ key: String?) -> (String, String, Color) {
         switch key {
@@ -105,15 +107,20 @@ struct SafetyChip: View {
         let key = kind == .back ? doc.backLight : doc.shinLight
         let subject = kind == .back ? "Back" : "Shins"
         let (glyph, word, tint) = Self.look(key)
-        HStack(spacing: Space.xs) {
-            Image(systemName: glyph).accessibilityHidden(true)
-            Text("\(subject): \(word)").etv(.subhead)
+        Button(action: action) {
+            HStack(spacing: Space.xs) {
+                Image(systemName: glyph).accessibilityHidden(true)
+                Text("\(subject): \(word)").etv(.subhead).fixedSize(horizontal: false, vertical: true)
+            }
+            .foregroundColor(tint)
+            .padding(.horizontal, Space.s).padding(.vertical, Space.xs)
+            .background(Capsule().fill(Color.etv.groupedBackground))
+            .overlay(Capsule().strokeBorder(tint, lineWidth: 1))
+            .frame(minHeight: Tap.minimum)
+            .contentShape(Rectangle())
         }
-        .foregroundColor(tint)
-        .padding(.horizontal, Space.s).padding(.vertical, Space.xs)
-        .background(Capsule().fill(Color.etv.groupedBackground))
-        .overlay(Capsule().strokeBorder(tint, lineWidth: 1))
-        .accessibilityElement(children: .ignore)
+        .buttonStyle(.plain)
+        .accessibilityHint(kind == .back ? "Goes to the back check" : "Goes to the shin check")
         .accessibilityLabel("\(subject) check: \(word)")
         .accessibilityIdentifier(kind == .back ? "safety-chip-back" : "safety-chip-shin")
     }

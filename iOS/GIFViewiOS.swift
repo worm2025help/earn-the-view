@@ -35,22 +35,36 @@ struct GIFView: UIViewRepresentable {
         c.task?.cancel()
         c.shownID = id
         c.shownAnimated = animated
-        if let hit = GIFCache.shared.cached(id) {
-            view.image = GIFView.image(from: hit, animated: animated)
+        if let hit = GIFView.cachedImage(id, animated: animated) {
+            view.image = hit
             return
         }
         view.image = nil
         let wanted = id
         c.task = Task { @MainActor [weak view, weak c] in
-            let decoded = await GIFCache.shared.load(wanted)
-            guard !Task.isCancelled, let view = view, let c = c, c.shownID == wanted, let d = decoded else { return }
-            view.image = GIFView.image(from: d, animated: animated)
+            let image = await GIFView.loadImage(wanted, animated: animated)
+            guard !Task.isCancelled, let view = view, let c = c, c.shownID == wanted else { return }
+            view.image = image
         }
     }
 
-    static func image(from gif: DecodedGIF, animated: Bool) -> UIImage? {
+    /// Longer side of a still (Reduce Motion): enough for the big view; a smaller GIF stays at its own size.
+    private static let stillPixels = 1600
+
+    private static func cachedImage(_ id: String, animated: Bool) -> UIImage? {
+        if animated { return GIFCache.shared.cached(id).flatMap { image(from: $0) } }
+        return GIFStills.shared.cached(id, maxPixel: stillPixels).map { UIImage(cgImage: $0) }
+    }
+
+    /// A still decodes the first frame only, never the whole animation.
+    private static func loadImage(_ id: String, animated: Bool) async -> UIImage? {
+        if animated { return await GIFCache.shared.load(id).flatMap { image(from: $0) } }
+        return await GIFStills.shared.load(id, maxPixel: stillPixels).map { UIImage(cgImage: $0) }
+    }
+
+    private static func image(from gif: DecodedGIF) -> UIImage? {
         guard let first = gif.frames.first else { return nil }
-        if !animated || gif.frames.count == 1 { return UIImage(cgImage: first) }
+        if gif.frames.count == 1 { return UIImage(cgImage: first) }
         let line = gif.uniformTimeline()
         let images = line.frames.map { UIImage(cgImage: $0) }
         return UIImage.animatedImage(with: images, duration: line.duration)

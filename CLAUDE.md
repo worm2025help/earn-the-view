@@ -36,20 +36,20 @@ xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destin
   - Edge states (4.8).
   - Watch fixes.
   - Triage bug fixes.
+  - Round 2: still thumbnails and lazy rows on Videos, Watch layout, large text and timer fixes, tomorrow and last-synced lines on the Watch, trend week labels, safety chips that jump to their check, Mac Week columns and 12-week grid.
 - Deferred:
   - The Mac and iPhone UI tests have not been run on the merged code. Run them on an Apple-silicon runner or on the owner's Mac.
   - The fix for the Mac opening no window on relaunch is unverified.
   - The Live Activity, complication and haptics have not been checked on a device.
   - The Reduce Motion fade has not been seen on screen.
 - CI on Intel runners is slow, and the iPhone UI suite times out there.
+- GitHub has been short of macOS runners since November 2026: jobs are cancelled after about 15 minutes with "not acquired by Runner". `macos-26-intel` works. Core tests also run on Linux. The `mac-catcher` branch has a Linux job that re-runs a workflow run until a Mac is free.
 
 ## Known issues
-- The Videos and Outdoors screens build all 65 animated thumbnails at once and can stall. Fix with lazy stacks or still thumbnails.
-- Watch timer buttons are 44 pt. The design doc says 48 to 56.
-- Watch session page dots overlap the first row.
-- On the Watch timer, the title is clipped behind the close and stop buttons.
-- Watch large text is barely larger than normal text.
-- The W4 and W12 labels are missing on the trends chart at large text sizes.
+- On screens other than Today, the header line is cut to two lines at normal text sizes, including the bold warning on Back care (`Band` in `Shared/Theme.swift`).
+- In light mode, the status bar text is dark on the green header on the pages under More.
+- The Mac Week columns and 12-week grid have been compiled but not seen on screen. The highlight on the current week may show as separate patches.
+- The denser Mac Today screen (3.8) is not built.
 
 ## Next steps
 1. Run both UI test suites on the merged code, on Apple silicon or the owner's Mac, and confirm that the Mac app opens a window on relaunch.
