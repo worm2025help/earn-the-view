@@ -100,7 +100,9 @@ xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView Watch" -destinati
 WATCH_APP=$(ls -d "$DD"/watch/Build/Products/Debug-watchsimulator/*.app 2>/dev/null | head -1)
 if [ -n "$WATCH_APP" ] && [ -n "$WATCH_DT" ]; then
   W=$(xcrun simctl create etv-watch "$WATCH_DT" "$WATCH_RT") && xcrun simctl boot "$W" && xcrun simctl bootstatus "$W" -b >/dev/null 2>&1
-  xcrun simctl install "$W" "$WATCH_APP" >> "$LOG" 2>&1 && say "watch installed"
+  say "watch app: $WATCH_APP"
+  xcrun simctl install "$W" "$WATCH_APP" >> "$LOG" 2>&1 && say "watch installed" || say "watch INSTALL FAILED"
+  xcrun simctl listapps "$W" 2>/dev/null | grep -i -A3 earntheview >> "$LOG" 2>&1
   WBID=com.example.earntheview.watchkitapp
   xcrun simctl launch "$W" $WBID "${ARGS[@]}" >> "$LOG" 2>&1
   sleep 45
@@ -108,7 +110,7 @@ if [ -n "$WATCH_APP" ] && [ -n "$WATCH_DT" ]; then
     local name=$1; shift
     local png="shots/watch-$name.png" size=0 try
     xcrun simctl terminate "$W" $WBID >/dev/null 2>&1
-    xcrun simctl launch "$W" $WBID "${ARGS[@]}" "$@" >> "$LOG" 2>&1
+    xcrun simctl launch "$W" $WBID "${ARGS[@]}" "$@" >> "$LOG" 2>&1 || say "watch launch failed ($name)"
     sleep 8
     # The launch spinner on black is about 20 KB, a drawn screen over 30 KB.
     for try in 1 2 3 4 5 6 7 8 9 10 11 12; do
@@ -120,6 +122,7 @@ if [ -n "$WATCH_APP" ] && [ -n "$WATCH_DT" ]; then
     sleep 3
     xcrun simctl io "$W" screenshot "$png" >> "$LOG" 2>&1 && say "shot watch-$name (try $try, $(stat -f%z "$png" 2>/dev/null) bytes)"
   }
+  watch_shot now -ETVTab now
   watch_shot today -ETVTab today
   watch_shot session -ETVTab session
   watch_shot timer -ETVTab today -ETVTimer YES

@@ -281,7 +281,7 @@ struct BenchCell: View {
         pending?.cancel()
         let t = text.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: ",", with: ".")
         let value: Double? = t.isEmpty ? nil : Double(t)
-        if !t.isEmpty && value == nil { return }
+        if !t.isEmpty && !(value.map { $0.isFinite && abs($0) <= 100_000 } ?? false) { return }
         let current = model.engine.benchmarkText(column: column, key: def.key)
         if (value.map(plainNumber) ?? "") == current { return }
         model.act(.setBenchmark(column: column, key: def.key, value: .number(value)))

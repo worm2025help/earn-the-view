@@ -85,11 +85,16 @@ public enum JSONValue: Hashable, Sendable, Codable {
 /// `Math.round` (rounds halves up).
 @inline(__always) func jsRound(_ x: Double) -> Double { (x + 0.5).rounded(.down) }
 
+/// `Int(d)` that cannot trap on imported junk: NaN and infinities give `fallback`, huge values are clamped.
+func safeInt(_ d: Double, or fallback: Int = 0) -> Int {
+    d.isFinite ? Int(max(-1e9, min(1e9, d))) : fallback
+}
+
 /// How JavaScript prints a number in a template literal.
 func jsNum(_ d: Double) -> String {
     if d.isNaN { return "NaN" }
     if d.isInfinite { return d < 0 ? "-Infinity" : "Infinity" }
-    if d == d.rounded(), abs(d) < 1e21 { return String(Int64(d)) }
+    if d == d.rounded(), abs(d) < 9e18 { return String(Int64(d)) }
     return "\(d)"
 }
 

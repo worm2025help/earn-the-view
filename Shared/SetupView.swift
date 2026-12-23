@@ -188,8 +188,13 @@ struct BodyweightField: View {
     @EnvironmentObject var model: AppModel
     @State private var text: String
     @FocusState private var focused: Bool
+    /// The saved value: the box follows it when it changes (import), and only an edited box is saved.
+    private let initial: String
 
-    init(initial: String) { _text = State(initialValue: initial) }
+    init(initial: String) {
+        self.initial = initial
+        _text = State(initialValue: initial)
+    }
 
     var body: some View {
         TextField("", text: $text)
@@ -202,11 +207,14 @@ struct BodyweightField: View {
             .accessibilityIdentifier("setup-bodyweight")
             .onSubmit { commit() }
             .onChange(of: focused) { f in if !f { commit() } }
+            .onChange(of: initial) { text = $0 }
+            .onDisappear { commit() }
     }
 
     private func commit() {
+        guard text != initial else { return }      // untouched: don't re-save it (under a new unit, say)
         let t = text.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: ",", with: ".")
-        if let v = Double(t), v > 0 { model.act(.setBodyweight(v)) }
+        if let v = Double(t), v > 0, v <= 10_000 { model.act(.setBodyweight(v)) }
     }
 }
 

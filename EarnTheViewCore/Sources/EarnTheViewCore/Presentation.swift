@@ -326,10 +326,10 @@ extension PlanEngine {
         let labels = mondays.map { m -> String in let n = week(of: m.adding(days: 6)); return n > 0 ? "W\(n)" : "–" }
         let trend = Content.checkInQuestions.map { q in
             TrendRow(key: q.key, name: q.name, values: mondays.map { m in
-                let v = data.checkIn(weekOf: m).rating(q.key); return (v != nil && v! > 0) ? Int(v!) : nil })
+                let v = data.checkIn(weekOf: m).rating(q.key); return (v != nil && v! > 0) ? safeInt(v!) : nil })
         }
         return CheckInScreen(header: header, monday: mon,
-                             ratings: Content.checkInQuestions.map { q in (q, doc.rating(q.key).map { Int($0) }) },
+                             ratings: Content.checkInQuestions.map { q in (q, doc.rating(q.key).map { safeInt($0) }) },
                              suggestions: checkInSuggestions(forWeekOf: mon), trendWeeks: labels, trend: trend,
                              symmetryNotes: benchmarkSymmetryNotes())
     }

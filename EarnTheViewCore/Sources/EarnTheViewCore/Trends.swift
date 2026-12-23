@@ -109,7 +109,7 @@ extension PlanEngine {
             if let l = last, d > l { continue }
             guard let v = data.documents[k]?["lw"]?[key], v.isTruthy, v.objectValue != nil else { continue }
             let log = LiftLog(raw: v)
-            guard let w = convertedWeight(log) else { continue }
+            guard let w = convertedWeight(log), w.isFinite else { continue }
             out.append(LiftHistoryPoint(day: d, week: week(of: d), weight: w, feltEasy: log.feltEasy, allThreeHit8: log.allThreeHit8))
         }
         return out.sorted { $0.day < $1.day }

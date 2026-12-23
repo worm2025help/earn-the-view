@@ -130,4 +130,19 @@ final class AppUsageTests: XCTestCase {
         _ = InlineMarkup.plainText("<b>x</b>"); _ = InlineMarkup.parse("x").first.map { ($0.text, $0.bold, $0.italic, $0.link) }
         XCTAssertEqual(AppData(jsonString: core.exportText()), core.data)
     }
+
+    /// Imported or typed junk numbers must not trap the views.
+    func testAbsurdNumbersDoNotTrap() {
+        let day = Day(iso: "2027-01-10")!
+        var core = AppCore(store: nil, today: day)
+        core.apply(.setSetting(key: "hs", value: "abc"))
+        core.apply(.setSetting(key: "bw", value: "1e300"))
+        XCTAssertEqual(core.engine.config.hingeStage, 1)
+        XCTAssertEqual(core.engine.config.bodyweight, 180)
+        core.apply(.setBodyweight(.infinity))
+        core.apply(.setLiftWeight(lift: "b1push", weight: .nan, day: day))
+        XCTAssertNil(core.data.dayDoc(day).liftLog("b1push")?.weight?.numberValue)
+        _ = core.engine.todayScreen(for: day)
+        _ = core.engine.plan(for: day)
+    }
 }

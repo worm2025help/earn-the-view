@@ -2,7 +2,7 @@ import SwiftUI
 import EarnTheViewCore
 
 /// The timer takeover (06, section 4): a ring with the digits (tap = pause / resume), the phase name in sentence case,
-/// Pause and Skip at 52 pt, the Crown for ±15 s, and a quiet variant for the Always-On display.
+/// Pause and Skip at 44 pt, the Crown for ±15 s, and a quiet variant for the Always-On display.
 /// Haptics and the extended runtime session are handled by `WatchModel`.
 struct TimerView: View {
     @EnvironmentObject private var model: WatchModel
@@ -36,49 +36,36 @@ struct TimerView: View {
 
     private func running(_ t: SessionTimer) -> some View {
         let tint = color(t)
-        return VStack(spacing: 4) {
+        // The title starts below the sheet's close and stop buttons, Pause and Skip sit at the bottom edge,
+        // and the ring takes whatever height is left between them.
+        return VStack(spacing: 6) {
             Text(phaseTitle(t)).font(Fonts.display(15, .semibold)).foregroundStyle(dim ? WT.textPrimary : tint)
-                .lineLimit(2).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-                .padding(.horizontal, phaseTitle(t).count > 20 ? 30 : 6)      // a long name stays clear of the corner buttons
-            Button { model.togglePauseTimer() } label: {
-                WatchRing(fraction: t.phaseFraction, size: WatchSize.ring, line: dim ? 3 : 9, color: dim ? WT.textSecondary : tint) {
-                    VStack(spacing: 0) {
-                        digits(t)
-                        if !dim {
-                            Text(t.nextLabel).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(1).minimumScaleFactor(0.7)
-                        }
-                    }
-                    .padding(.horizontal, 10)
-                    .overlay(alignment: .top) {
-                        if let toast = toast { Text(toast).font(Fonts.display(16, .semibold)).foregroundStyle(tint).offset(y: -22) }
-                    }
-                }
+                .lineLimit(2).minimumScaleFactor(0.8).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 6)
+            GeometryReader { geo in
+                ringButton(t, size: max(60, min(WatchSize.ring, min(geo.size.width, geo.size.height))), tint: tint)
+                    .frame(width: geo.size.width, height: geo.size.height)
             }
-            .buttonStyle(.plain)
-            .accessibilityLabel(t.isRunning ? "Pause timer" : "Resume timer")
-            .accessibilityValue("\(t.remainingText) left")
-            .accessibilityAddTraits(.updatesFrequently)
-            // The Crown's ±15 s has no touch equivalent but the rotor.
-            .accessibilityAction(named: "Add 15 seconds") { model.nudgeTimer(by: 15) }
-            .accessibilityAction(named: "Remove 15 seconds") { model.nudgeTimer(by: -15) }
             if !dim {
                 HStack(spacing: 8) {
                     Button { model.togglePauseTimer() } label: {
                         Image(systemName: t.isRunning ? "pause.fill" : "play.fill").font(.system(size: 18, weight: .bold))
-                            .frame(maxWidth: .infinity, minHeight: WatchSize.timerButton)
+                            .frame(maxWidth: .infinity, minHeight: 44)
                     }
                     .tint(tint)
                     .accessibilityLabel(t.pauseButtonTitle)
                     Button { model.skipTimer() } label: {
                         Image(systemName: "forward.end.fill").font(.system(size: 18, weight: .bold))
-                            .frame(maxWidth: .infinity, minHeight: WatchSize.timerButton)
+                            .frame(maxWidth: .infinity, minHeight: 44)
                     }
                     .accessibilityLabel("Skip")
                 }
                 .buttonStyle(.bordered)
+                .padding(.horizontal, 6)
             }
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .padding(.bottom, 4)
+        .ignoresSafeArea(edges: .bottom)
         .focusable()
         .digitalCrownRotation($crown, from: -10_000, through: 10_000, by: 1, sensitivity: .low,
                               isContinuous: true, isHapticFeedbackEnabled: true)
@@ -92,17 +79,41 @@ struct TimerView: View {
         }
     }
 
+    private func ringButton(_ t: SessionTimer, size: CGFloat, tint: Color) -> some View {
+        Button { model.togglePauseTimer() } label: {
+            WatchRing(fraction: t.phaseFraction, size: size, line: dim ? 3 : 8, color: dim ? WT.textSecondary : tint) {
+                VStack(spacing: 0) {
+                    digits(t, size: min(WatchSize.digits, size * 0.4))
+                    if !dim && size >= 80 {
+                        Text(t.nextLabel).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(1).minimumScaleFactor(0.7)
+                    }
+                }
+                .padding(.horizontal, 8)
+                .overlay(alignment: .top) {
+                    if let toast = toast { Text(toast).font(Fonts.display(16, .semibold)).foregroundStyle(tint).offset(y: -18) }
+                }
+            }
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(t.isRunning ? "Pause timer" : "Resume timer")
+        .accessibilityValue("\(t.remainingText) left")
+        .accessibilityAddTraits(.updatesFrequently)
+        // The Crown's ±15 s has no touch equivalent but the rotor.
+        .accessibilityAction(named: "Add 15 seconds") { model.nudgeTimer(by: 15) }
+        .accessibilityAction(named: "Remove 15 seconds") { model.nudgeTimer(by: -15) }
+    }
+
     /// The digits: fixed size and tabular. In the dim state they update once a second from a timeline (the system limits refresh anyway).
     @ViewBuilder
-    private func digits(_ t: SessionTimer) -> some View {
-        let font = Fonts.digits(WatchSize.digits)
+    private func digits(_ t: SessionTimer, size: CGFloat) -> some View {
+        let font = Fonts.digits(size)
         if dim {
             TimelineView(.periodic(from: .now, by: 1)) { _ in
-                Text(t.remainingText).font(font).foregroundStyle(WT.textPrimary).lineLimit(1).minimumScaleFactor(0.7)
+                Text(t.remainingText).font(font).foregroundStyle(WT.textPrimary).lineLimit(1).minimumScaleFactor(0.5)
             }
         } else {
             Text(t.remainingText).font(font).foregroundStyle(t.isRunning ? WT.textPrimary : WT.textSecondary)
-                .lineLimit(1).minimumScaleFactor(0.7)
+                .lineLimit(1).minimumScaleFactor(0.5)
         }
     }
 
