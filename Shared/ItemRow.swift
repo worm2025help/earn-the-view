@@ -221,7 +221,7 @@ struct LiftControls: View {
                 .accessibilityIdentifier("use-" + liftKey)
             }
         }
-        .sheet(isPresented: $entering) { WeightEntrySheet(liftKey: liftKey, day: day, unit: hint.unit, start: current) }
+        .sheet(isPresented: $entering) { WeightEntrySheet(liftKey: liftKey, day: day, unit: hint.unit, start: current).appliesAppearance() }
     }
 
     private func set(_ w: Double?) { model.act(.setLiftWeight(lift: liftKey, weight: w, day: day)) }
