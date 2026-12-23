@@ -153,7 +153,7 @@ struct SessionSection: View {
         return VStack(alignment: .leading, spacing: Space.m) {
             RichText("<b>\(Content.swapLabels[sw.key] ?? sw.option.label):</b> \(sw.option.text)", style: .body)
             if let demos = sw.option.demos, !demos.isEmpty {
-                ForEach(Array(Set(demos)).sorted(), id: \.self) { id in
+                ForEach(inPlanOrder(demos), id: \.self) { id in
                     HStack(alignment: .top, spacing: Space.m) {
                         if gifs.contains(id) { GIFThumb(id: id, width: 96) }
                         VStack(alignment: .leading, spacing: Space.xs) {
@@ -181,6 +181,12 @@ struct SessionSection: View {
         .padding(Space.m)
         .background(RoundedRectangle(cornerRadius: Radius.field, style: .continuous).fill(Color.etv.groupedBackground))
     }
+}
+
+/// Demo ids without repeats, in the order the plan lists them.
+private func inPlanOrder(_ ids: [String]) -> [String] {
+    var seen = Set<String>()
+    return ids.filter { seen.insert($0).inserted }
 }
 
 // MARK: - Header: the ridge is the progress bar
