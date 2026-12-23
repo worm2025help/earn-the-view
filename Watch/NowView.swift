@@ -6,6 +6,7 @@ struct NowView: View {
     @EnvironmentObject private var model: WatchModel
     @Environment(\.isLuminanceReduced) private var dim
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         Group {
@@ -38,31 +39,42 @@ struct NowView: View {
 
     /// Nothing left to tick: all done, a rest day, or a plan that has not started.
     private func restState(_ s: WatchToday) -> some View {
-        VStack(spacing: 6) {
+        // Centred as before when it fits; at large text sizes it scrolls instead of being squeezed off the screen.
+        ViewThatFits(in: .vertical) {
+            restStack(s)
+            ScrollView { restStack(s) }
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+
+    private func restStack(_ s: WatchToday) -> some View {
+        // No line limits at accessibility sizes: the text wraps and the screen scrolls.
+        let large = typeSize.isAccessibilitySize
+        return VStack(spacing: 6) {
             TimerChip()
             if s.isDayComplete {
                 Image(systemName: "checkmark.circle.fill").font(.system(size: 34)).foregroundStyle(dim ? WT.textSecondary : WT.green)
                     .accessibilityHidden(true)
-                Text("Done. \(s.done) of \(s.total)").font(Fonts.display(26)).foregroundStyle(WT.textPrimary)
-                    .accessibilityAddTraits(.isHeader)
+                Text("Done. \(s.done) of \(s.total)").watchDisplay(26).foregroundStyle(WT.textPrimary)
+                    .multilineTextAlignment(.center).accessibilityAddTraits(.isHeader)
                 if !s.tomorrow.isEmpty {
                     Text("\(s.isToday ? "Tomorrow" : "Next day"): \(s.tomorrow)").font(Fonts.body(WatchSize.cue, .semibold))
-                        .foregroundStyle(WT.textPrimary).multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.8)
+                        .foregroundStyle(WT.textPrimary).multilineTextAlignment(.center).lineLimit(large ? nil : 2).minimumScaleFactor(0.8)
                 }
                 if let free = s.eveningFreeLine {
-                    Text(free).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).multilineTextAlignment(.center).lineLimit(3)
+                    Text(free).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).multilineTextAlignment(.center).lineLimit(large ? nil : 3)
                 }
             } else if s.isPreStart {
-                Text(s.weekLine.onLines).font(Fonts.display(22)).foregroundStyle(WT.textPrimary).multilineTextAlignment(.center).lineLimit(4)
+                Text(s.weekLine.onLines).watchDisplay(22).foregroundStyle(WT.textPrimary).multilineTextAlignment(.center).lineLimit(large ? nil : 4)
             } else {
-                Text("Nothing today").font(Fonts.display(26)).foregroundStyle(WT.textPrimary).accessibilityAddTraits(.isHeader)
+                Text("Nothing today").watchDisplay(26).foregroundStyle(WT.textPrimary).multilineTextAlignment(.center).accessibilityAddTraits(.isHeader)
                 if let free = s.eveningFreeLine {
-                    Text(free).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).multilineTextAlignment(.center).lineLimit(4)
+                    Text(free).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).multilineTextAlignment(.center).lineLimit(large ? nil : 4)
                 }
             }
         }
         .padding(.horizontal, 6)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .frame(maxWidth: .infinity)
     }
 }
 
@@ -88,6 +100,7 @@ private struct ItemCard: View {
             if let spec = item.timer, !dim {
                 Button { model.startTimer(spec) } label: {
                     Label(timerTitle(spec), systemImage: "timer").font(Fonts.body(15, .semibold))
+                        .lineLimit(1).minimumScaleFactor(0.6)
                         .frame(maxWidth: .infinity, minHeight: 44)
                 }
                 .buttonStyle(.bordered)
@@ -114,11 +127,11 @@ private struct ItemCard: View {
             .foregroundStyle(WT.textSecondary)
             .accessibilityElement(children: .ignore)
             .accessibilityLabel("\(today.done) of \(today.total) done" + (item.label.map { ", \($0)" } ?? ""))
-            Text(nameParts.title).font(Fonts.display(item.lift != nil ? 20 : WatchSize.itemName)).foregroundStyle(WT.textPrimary)
+            Text(nameParts.title).watchDisplay(item.lift != nil ? 20 : WatchSize.itemName).foregroundStyle(WT.textPrimary)
                 .minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
                 .accessibilityLabel(item.name)
                 .accessibilityAddTraits(.isHeader)
-            Text(item.dose).font(Fonts.display(item.lift != nil ? 20 : WatchSize.dose)).foregroundStyle(dim ? WT.textPrimary : WT.accent)
+            Text(item.dose).watchDisplay(item.lift != nil ? 20 : WatchSize.dose).foregroundStyle(dim ? WT.textPrimary : WT.accent)
                 .minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
             if item.lift != nil {
                 weightRow
@@ -188,13 +201,13 @@ private struct ItemCard: View {
         saveTask?.cancel()
         edited = w != synced
         guard edited, let lift = item.lift else { return }
-        let day = today.day, model = model
+        let day = today.day, store = model
         saveTask = Task { @MainActor in
             try? await Task.sleep(nanoseconds: 1_500_000_000)
             guard !Task.isCancelled else { return }
             synced = w
             edited = false
-            model.setWeight(w, lift: lift, day: day)
+            store.setWeight(w, lift: lift, day: day)
         }
     }
 
@@ -213,7 +226,8 @@ private struct ItemCard: View {
             saveWeight()
             model.markDone(item)
         } label: {
-            Label("Done", systemImage: "checkmark").font(Fonts.display(20, .semibold))
+            Label("Done", systemImage: "checkmark").watchDisplay(20, .semibold)
+                .lineLimit(1).minimumScaleFactor(0.6)
                 .frame(maxWidth: .infinity, minHeight: item.lift != nil || item.timer != nil ? 48 : WatchSize.primaryButton)
                 .foregroundStyle(dim ? WT.textSecondary : WT.onAccent)
                 .background(
