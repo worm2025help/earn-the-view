@@ -53,6 +53,12 @@ struct RootView: View {
 
     var body: some View {
         platformRoot
+            // "#setup"-style links inside a sentence open that section; everything else goes to the system.
+            .environment(\.openURL, OpenURLAction { url in
+                guard let section = NavSection(href: url.absoluteString) else { return .systemAction }
+                model.section = section
+                return .handled
+            })
             #if os(iOS)
             .safeAreaInset(edge: .top, spacing: 0) { ExpiryBanner() }
             #endif
