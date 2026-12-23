@@ -6,6 +6,7 @@ Keep the plan exactly as written, the demo-video links, the tough-love tone and 
 ## Layout
 - `EarnTheViewCore/` — Foundation-only Swift package: plan engine, data, parity goldens from the original web app. No UI.
 - `Shared/` (all platforms), `Mac/`, `iOS/`, `Watch/`, `PhoneSync/` (WatchConnectivity).
+- `LiveActivity/` (timer Live Activity), `Complication/` (Watch complication).
 - `MacUITests/`, `iOSUITests/` — XCUITests. Launch args: `-ETVFreshStore YES -ETVDate 2026-12-21`.
 - `Tools/make_pbxproj.py` generates `EarnTheView.xcodeproj` (hand-written; register new files there, then run `Tools/validate_pbxproj.py`). `Tools/make_icons.py` draws the icons.
 - `docs/design/` — design docs: `00-summary.md` first, `09-backlog.md` holds Iterations 1–4. `frontend-design-guidance.md`: no tracked ALL-CAPS eyebrows, no "A · B · C" strings, no generic card kits.
@@ -31,20 +32,29 @@ xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destin
   - Haptics (4.2).
   - Visual QA (4.10), see `docs/design/10-visual-qa.md`.
   - CI fixes: screenshots wait for a drawn frame; Mac screenshots are skipped on Intel runners, because the virtual GPU crashes SwiftUI's Metal loader; UI tests default to Apple-silicon runners; results go to per-branch `ci-*` branches.
-- Pending, not merged:
-  - Motion (4.1): `c-4.1-motion`
-  - Edge states (4.8): `c-4.8-states`
-  - Watch fixes: `b-watch`
-  - Triage bug fixes: `fix-triage`
+  - Motion (4.1).
+  - Edge states (4.8).
+  - Watch fixes.
+  - Triage bug fixes.
 - Deferred:
   - The Mac and iPhone UI tests have not been run on the merged code. Run them on an Apple-silicon runner or on the owner's Mac.
   - The fix for the Mac opening no window on relaunch is unverified.
+  - The Live Activity, complication and haptics have not been checked on a device.
+  - The Reduce Motion fade has not been seen on screen.
 - CI on Intel runners is slow, and the iPhone UI suite times out there.
+
+## Known issues
+- The Videos and Outdoors screens build all 65 animated thumbnails at once and can stall. Fix with lazy stacks or still thumbnails.
+- Watch timer buttons are 44 pt. The design doc says 48 to 56.
+- Watch session page dots overlap the first row.
+- On the Watch timer, the title is clipped behind the close and stop buttons.
+- Watch large text is barely larger than normal text.
+- The W4 and W12 labels are missing on the trends chart at large text sizes.
 
 ## Next steps
 1. Run both UI test suites on the merged code, on Apple silicon or the owner's Mac, and confirm that the Mac app opens a window on relaunch.
-2. Check the Live Activity and complication on real devices.
-3. Finish and merge the pending branches. Build and test each before merging.
+2. Check the Live Activity, complication and haptics on real devices.
+3. Fix the known issues.
 4. Remaining items are in `docs/design/09-backlog.md`.
 5. Quality bar: ≤ 2 taps per set; contrast checked in light and dark; 44 pt tap targets.
 
