@@ -62,16 +62,16 @@ struct TimerDock: View {
                     VStack(alignment: .leading, spacing: 0) {
                         HStack(alignment: .firstTextBaseline, spacing: Space.s) {
                             if d.finished {
-                                Text(d.title).etv(.title3).foregroundColor(Color.etv.success).lineLimit(1)
+                                Text(d.title).etv(.title3).foregroundColor(Color.etv.success).lineLimit(big ? nil : 1)
                             } else {
                                 Text(d.time).font(Fonts.digits(40)).lineLimit(1).fixedSize()
                                     .foregroundColor(d.running ? Color.etv.textPrimary : Color.etv.textSecondary)
                                 Label(d.phase, systemImage: d.glyph).etv(.caption).labelStyle(.titleAndIcon)
-                                    .foregroundColor(Color.etv.textSecondary).lineLimit(big ? 2 : 1)
+                                    .foregroundColor(Color.etv.textSecondary).lineLimit(big ? nil : 1)
                             }
                         }
                         if !d.finished {
-                            Text(d.next).etv(.caption).foregroundColor(Color.etv.textSecondary).lineLimit(big ? 3 : 1)
+                            Text(d.next).etv(.caption).foregroundColor(Color.etv.textSecondary).lineLimit(big ? nil : 1)
                         }
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -121,11 +121,13 @@ struct TimerSheet: View {
                             .foregroundColor(d.running ? Color.etv.textPrimary : Color.etv.textSecondary)
                             .accessibilityLabel(d.accessibilityLabel)
                             .accessibilityAddTraits(.updatesFrequently)
-                        Label(d.phase, systemImage: d.glyph).etv(.subhead).foregroundColor(Color.etv.textSecondary).lineLimit(1)
+                        if !typeSize.isAccessibilitySize { phaseLabel(d) }
                     }
                     .frame(width: 180)
                 }
                 .frame(maxWidth: .infinity)
+                // at accessibility sizes the phase name does not fit inside the ring
+                if typeSize.isAccessibilitySize { phaseLabel(d) }
                 if d.phases.count > 1 { PhaseStrip(display: d).frame(height: 8) }
                 Text(d.next).etv(.callout).foregroundColor(Color.etv.textSecondary).lineLimit(typeSize.isAccessibilitySize ? nil : 2)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -156,6 +158,11 @@ struct TimerSheet: View {
         .presentationDetents([.height(540), .large])
         .presentationDragIndicator(.visible)
         #endif
+    }
+
+    private func phaseLabel(_ d: TimerDisplay) -> some View {
+        Label(d.phase, systemImage: d.glyph).etv(.subhead).foregroundColor(Color.etv.textSecondary)
+            .multilineTextAlignment(.center)
     }
 }
 
@@ -224,6 +231,7 @@ struct TimerButton: View {
                     Image(systemName: symbol).font(.system(size: prominent ? 20 : 16, weight: .bold))
                 } else {
                     Text(text ?? "").font(Fonts.display(size >= 56 ? 22 : 18, .semibold)).monospacedDigit()
+                        .lineLimit(1).minimumScaleFactor(0.5).padding(.horizontal, Space.xxs)
                 }
             }
             .foregroundColor(prominent ? Color.etv.onAccent : Color.etv.textPrimary)
