@@ -1,5 +1,5 @@
 #!/bin/bash
-# Re-runs a workflow run until a Mac picks it up and one image passes.
+# Re-runs workflow runs until a Mac picks each up and one image passes.
 R="repos/$GITHUB_REPOSITORY/actions"
 
 catch() {     # $1 = run id; 0 = one image passed, 1 = a job really ran and failed
@@ -25,4 +25,7 @@ catch() {     # $1 = run id; 0 = one image passed, 1 = a job really ran and fail
   done
 }
 
-catch "$RUN"
+pids=""; bad=0
+for r in $RUNS; do catch "$r" & pids="$pids $!"; done
+for p in $pids; do wait "$p" || bad=1; done
+exit $bad

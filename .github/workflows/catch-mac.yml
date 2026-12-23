@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 350
     env:
       GH_TOKEN: ${{ github.token }}
-      RUN: "51345515271"      # screenshots, round-2-ci
+      RUNS: "51436698908 51436697108"      # r3-header-ci: build, screenshots
     steps:
       - uses: actions/checkout@v4
       - run: bash Tools/catch_mac.sh
