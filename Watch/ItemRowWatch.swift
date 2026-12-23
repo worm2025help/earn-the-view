@@ -9,9 +9,15 @@ struct ItemRowWatch: View {
     @Environment(\.isLuminanceReduced) private var dim
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
+    @Environment(\.dynamicTypeSize) private var typeSize
+
     var body: some View {
+        // At accessibility text sizes the words go under the tick, where they have the full width.
+        let layout = typeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4))
+            : AnyLayout(HStackLayout(alignment: .top, spacing: 8))
         Button { model.toggle(item) } label: {
-            HStack(alignment: .top, spacing: 8) {
+            layout {
                 ZStack {
                     Circle().stroke(item.isDone ? WT.green : WT.sage.opacity(0.7), lineWidth: 3)
                     if item.isDone { Circle().fill(dim ? Color.clear : WT.green); Image(systemName: "checkmark").font(.system(size: 18, weight: .heavy)).foregroundStyle(dim ? WT.green : Color.black) }
@@ -19,8 +25,8 @@ struct ItemRowWatch: View {
                 .frame(width: 44, height: 44)
                 .animation(dim || reduceMotion ? nil : WatchMotion.tick, value: item.isDone)
                 VStack(alignment: .leading, spacing: 1) {
-                    Text(title).font(Fonts.display(19)).fixedSize(horizontal: false, vertical: true).foregroundStyle(item.isDone ? Color.secondary : Color.white)
-                    Text(item.dose).font(Fonts.body(14, .semibold)).foregroundStyle(WT.accent)
+                    Text(title).watchDisplay(19).fixedSize(horizontal: false, vertical: true).foregroundStyle(item.isDone ? Color.secondary : Color.white)
+                    Text(item.dose).font(Fonts.body(14, .semibold)).foregroundStyle(WT.accent).fixedSize(horizontal: false, vertical: true)
                     // Hook for a still frame later: item.demoId is the exercise id (PlanEngine.exerciseMedia).
                 }
             }

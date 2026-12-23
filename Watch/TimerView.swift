@@ -2,7 +2,7 @@ import SwiftUI
 import EarnTheViewCore
 
 /// The timer takeover (06, section 4): a ring with the digits (tap = pause / resume), the phase name in sentence case,
-/// Pause and Skip at 44 pt, the Crown for ±15 s, and a quiet variant for the Always-On display.
+/// Pause and Skip at 48 to 56 pt, the Crown for ±15 s, and a quiet variant for the Always-On display.
 /// Haptics and the extended runtime session are handled by `WatchModel`.
 struct TimerView: View {
     @EnvironmentObject private var model: WatchModel
@@ -38,33 +38,35 @@ struct TimerView: View {
         let tint = color(t)
         // The title starts below the sheet's close and stop buttons, Pause and Skip sit at the bottom edge,
         // and the ring takes whatever height is left between them.
-        return VStack(spacing: 6) {
-            Text(phaseTitle(t)).font(Fonts.display(15, .semibold)).foregroundStyle(dim ? WT.textPrimary : tint)
-                .lineLimit(2).minimumScaleFactor(0.8).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-                .padding(.horizontal, 6)
-            GeometryReader { geo in
-                ringButton(t, size: max(60, min(WatchSize.ring, min(geo.size.width, geo.size.height))), tint: tint)
-                    .frame(width: geo.size.width, height: geo.size.height)
-            }
-            if !dim {
-                HStack(spacing: 8) {
-                    Button { model.togglePauseTimer() } label: {
-                        Image(systemName: t.isRunning ? "pause.fill" : "play.fill").font(.system(size: 18, weight: .bold))
-                            .frame(maxWidth: .infinity, minHeight: 44)
-                    }
-                    .tint(tint)
-                    .accessibilityLabel(t.pauseButtonTitle)
-                    Button { model.skipTimer() } label: {
-                        Image(systemName: "forward.end.fill").font(.system(size: 18, weight: .bold))
-                            .frame(maxWidth: .infinity, minHeight: 44)
-                    }
-                    .accessibilityLabel("Skip")
+        return GeometryReader { screen in
+            VStack(spacing: 4) {
+                Text(phaseTitle(t)).watchDisplay(15, .semibold).foregroundStyle(dim ? WT.textPrimary : tint)
+                    .lineLimit(3).minimumScaleFactor(0.6).multilineTextAlignment(.center)
+                    .layoutPriority(1)      // wraps first; the ring keeps its minimum
+                    .padding(.horizontal, 6)
+                GeometryReader { geo in
+                    ringButton(t, size: max(56, min(WatchSize.ring, min(geo.size.width, geo.size.height))), tint: tint)
+                        .frame(width: geo.size.width, height: geo.size.height)
                 }
-                .buttonStyle(.bordered)
-                .padding(.horizontal, 6)
+                .frame(minHeight: 56)
+                if !dim {
+                    HStack(spacing: 8) {
+                        Button { model.togglePauseTimer() } label: {
+                            timerButtonFace(t.isRunning ? "pause.fill" : "play.fill", color: tint)
+                        }
+                        .accessibilityLabel(t.pauseButtonTitle)
+                        Button { model.skipTimer() } label: {
+                            timerButtonFace("forward.end.fill", color: WT.textPrimary)
+                        }
+                        .accessibilityLabel("Skip")
+                    }
+                    .buttonStyle(.plain)
+                    .padding(.horizontal, 6)
+                }
             }
+            .padding(.top, max(0, WatchSize.toolbarBottom - screen.safeAreaInsets.top))
+            .padding(.bottom, 4)
         }
-        .padding(.bottom, 4)
         .ignoresSafeArea(edges: .bottom)
         .focusable()
         .digitalCrownRotation($crown, from: -10_000, through: 10_000, by: 1, sensitivity: .low,
@@ -79,13 +81,22 @@ struct TimerView: View {
         }
     }
 
+    /// Drawn by hand so the height is exactly the design's (a bordered button adds its own padding).
+    private func timerButtonFace(_ symbol: String, color: Color) -> some View {
+        Image(systemName: symbol).font(.system(size: 18, weight: .bold)).foregroundStyle(color)
+            .frame(maxWidth: .infinity)
+            .frame(height: WatchSize.timerButton)
+            .background(Capsule().fill(color.opacity(0.22)))
+            .contentShape(Capsule())
+    }
+
     private func ringButton(_ t: SessionTimer, size: CGFloat, tint: Color) -> some View {
         Button { model.togglePauseTimer() } label: {
             WatchRing(fraction: t.phaseFraction, size: size, line: dim ? 3 : 8, color: dim ? WT.textSecondary : tint) {
                 VStack(spacing: 0) {
                     digits(t, size: min(WatchSize.digits, size * 0.4))
                     if !dim && size >= 80 {
-                        Text(t.nextLabel).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(1).minimumScaleFactor(0.7)
+                        Text(t.nextLabel).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(1).minimumScaleFactor(0.6)
                     }
                 }
                 .padding(.horizontal, 8)
@@ -132,8 +143,10 @@ struct TimerView: View {
         VStack(spacing: 8) {
             Image(systemName: "checkmark.circle.fill").font(.system(size: 40)).foregroundStyle(dim ? WT.textSecondary : WT.green)
                 .accessibilityHidden(true)
-            Text("Done").font(Fonts.display(28)).foregroundStyle(WT.textPrimary).accessibilityAddTraits(.isHeader)
-            Text(t.spec.label).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(2)
+            Text("Done").watchDisplay(28).foregroundStyle(WT.textPrimary).lineLimit(1).minimumScaleFactor(0.6)
+                .accessibilityAddTraits(.isHeader)
+            Text(t.spec.label).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(3).minimumScaleFactor(0.6)
+                .multilineTextAlignment(.center)
             if !dim { Button("Close") { model.stopTimer() }.frame(minHeight: 44) }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
