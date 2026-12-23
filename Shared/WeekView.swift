@@ -1,8 +1,7 @@
 import SwiftUI
 import EarnTheViewCore
 
-/// Week: the seven days (a `Table` on the Mac, whole-row buttons on the iPhone: date, the sessions as glyph + short name,
-/// a done count), then the week's cards and the easy-week switch.
+/// Week: seven whole-row buttons (date, the sessions as glyph + short name, a done count), then the week's cards and the easy-week switch.
 @MainActor
 struct WeekView: View {
     @EnvironmentObject var model: AppModel
@@ -19,8 +18,8 @@ struct WeekView: View {
                 Column {
                     VStack(spacing: 0) {
                         #if os(macOS)
-                        MacWeekTable(rows: screen.rows)
-                        #else
+                        WeekColumnHeader()
+                        #endif
                         ForEach(Array(screen.rows.enumerated()), id: \.element.day) { i, row in
                             if i > 0 { Rectangle().fill(Color.etv.separator).frame(height: 1) }
                             WeekDayRow(row: row, plan: engine.plan(for: row.day), morning: engine.dayProgress(row.day),
@@ -28,7 +27,6 @@ struct WeekView: View {
                                 model.show(day: row.day)
                             }
                         }
-                        #endif
                     }
                     .background(Color.etv.surface)
                     .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
@@ -94,21 +92,26 @@ struct WeekDayRow: View {
                 }
                 .frame(width: typeSize.isAccessibilitySize ? nil : 64, alignment: .leading)
 
-                VStack(alignment: .leading, spacing: Space.xs) {
+                // columns on the Mac (under `WeekColumnHeader`), one stack on the iPhone
+                (Metrics.isPhone ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.xs)) : AnyLayout(HStackLayout(alignment: .top, spacing: Space.m))) {
                     FlowLayout(spacing: Space.m) {
                         ForEach(Array(plan.morning.enumerated()), id: \.offset) { i, s in
                             sessionTag(SessionKind(sessionID: s.id), i < names.count ? names[i] : s.title)
                         }
                     }
-                    if let e = row.evening {
-                        sessionTag(.evening, e)
-                    } else {
-                        Text("Free evening").etv(.subhead).foregroundColor(Color.etv.textSecondary)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    Group {
+                        if let e = row.evening {
+                            sessionTag(.evening, e)
+                        } else {
+                            Text("Free evening").etv(.subhead).foregroundColor(Color.etv.textSecondary)
+                        }
                     }
+                    .frame(maxWidth: .infinity, alignment: .leading)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
 
-                WeekDoneCount(morning: morning, evening: evening, isPast: isPast, isToday: row.isToday)
+                count.frame(width: Metrics.isPhone ? nil : 110, alignment: .trailing)
             }
             .padding(.vertical, Space.m).padding(.leading, Space.l).padding(.trailing, Space.m)
             .frame(maxWidth: .infinity, minHeight: 64, alignment: .leading)
@@ -120,9 +123,12 @@ struct WeekDayRow: View {
         }
         .buttonStyle(.plain)
         .onHover { hovering = $0 }
+        #if os(macOS)
+        .modifier(MacRowStates(hoverFill: false))
+        #endif
         .help("Open \(row.day.longText) in Today")
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Self.spoken(row: row, names: names, morning: morning, evening: evening))
+        .accessibilityLabel(spoken)
         .accessibilityAddTraits(.isButton)
         .accessibilityIdentifier("week-day-" + row.day.iso)
     }
@@ -134,30 +140,11 @@ struct WeekDayRow: View {
         }
     }
 
-    static func spoken(row: PlanEngine.WeekRow, names: [String], morning: EarnTheViewCore.Progress, evening: EarnTheViewCore.Progress) -> String {
-        var parts = [row.day.longText + (row.isToday ? ", today" : "")]
-        parts.append(names.joined(separator: " and "))
-        parts.append(row.evening.map { "Evening, \($0)" } ?? "Free evening")
-        if morning.total > 0 { parts.append("\(morning.done) of \(morning.total) done" + (evening.total > 0 ? ", evening \(evening.done) of \(evening.total)" : "")) }
-        return parts.joined(separator: ". ") + "."
-    }
-}
-
-/// A day's done count ("12 of 17", or a check when everything was done), shared by the iPhone row and the Mac table.
-@MainActor
-struct WeekDoneCount: View {
-    let morning: EarnTheViewCore.Progress
-    let evening: EarnTheViewCore.Progress
-    let isPast: Bool
-    let isToday: Bool
-    @Environment(\.dynamicTypeSize) private var typeSize
-
-    var body: some View {
+    @ViewBuilder private var count: some View {
         let allDone = morning.total > 0 && morning.done >= morning.total && evening.done >= evening.total
         VStack(alignment: .trailing, spacing: Space.xxs) {
-            if allDone && (isPast || isToday) {
+            if allDone && (isPast || row.isToday) {
                 Image(systemName: "checkmark.circle.fill").font(.system(size: 24)).foregroundColor(Color.etv.success)
-                    .accessibilityLabel("All done")
                 Text("done").etv(.caption).foregroundColor(Color.etv.textSecondary)
             } else if morning.total > 0 {
                 HStack(alignment: .firstTextBaseline, spacing: Space.xs) {
@@ -172,4 +159,29 @@ struct WeekDoneCount: View {
         }
         .fixedSize(horizontal: !typeSize.isAccessibilitySize, vertical: true)
     }
+
+    private var spoken: String {
+        var parts = [row.day.longText + (row.isToday ? ", today" : "")]
+        parts.append(names.joined(separator: " and "))
+        parts.append(row.evening.map { "Evening, \($0)" } ?? "Free evening")
+        if morning.total > 0 { parts.append("\(morning.done) of \(morning.total) done" + (evening.total > 0 ? ", evening \(evening.done) of \(evening.total)" : "")) }
+        return parts.joined(separator: ". ") + "."
+    }
 }
+
+#if os(macOS)
+/// The headings of the Mac's Week columns; widths and padding match `WeekDayRow`.
+private struct WeekColumnHeader: View {
+    var body: some View {
+        HStack(spacing: Space.m) {
+            Text("Day").frame(width: 64, alignment: .leading)
+            Text("Morning").frame(maxWidth: .infinity, alignment: .leading)
+            Text("Evening").frame(maxWidth: .infinity, alignment: .leading)
+            Text("Done").frame(width: 110, alignment: .trailing)
+        }
+        .etv(.caption).foregroundColor(Color.etv.textSecondary)
+        .padding(.vertical, Space.s).padding(.leading, Space.l).padding(.trailing, Space.m)
+        Rectangle().fill(Color.etv.separator).frame(height: 1)
+    }
+}
+#endif
