@@ -89,6 +89,7 @@ private struct SidebarRow: View {
         }
         .buttonStyle(.plain)
         .onHover { hovering = $0 }
+        .modifier(MacRowStates(radius: 8, hoverFill: false))
         .help(section.title)
         .accessibilityIdentifier("nav-" + section.rawValue)
         .accessibilityAddTraits(selected ? .isSelected : [])
