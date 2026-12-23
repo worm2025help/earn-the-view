@@ -132,6 +132,17 @@ public struct AppliedLog: Codable, Hashable, Sendable {
 
 /// Pure sync rules.
 public enum SyncEngine {
+    /// The watch's "Last synced" line. `sentAt` and `now` are seconds since 1970; nil means the phone never sent data.
+    /// A phone clock slightly ahead of the watch reads as "just now".
+    public static func lastSyncedText(_ sentAt: Double?, now: Double) -> String {
+        guard let sentAt = sentAt else { return "Not synced yet" }
+        let minutes = Int(max(0, now - sentAt) / 60)
+        if minutes < 1 { return "Last synced just now" }
+        if minutes < 60 { return "Last synced \(minutes) min ago" }
+        if minutes < 24 * 60 { return "Last synced \(minutes / 60) h ago" }
+        return "Last synced \(minutes / (24 * 60)) d ago"
+    }
+
     /// Phone side. Apply a batch of watch actions to the phone's data: oldest first (by timestamp, then id), skipping any
     /// whose id is in `log` (redelivery) or repeated within the batch. Returns the records actually applied.
     @discardableResult

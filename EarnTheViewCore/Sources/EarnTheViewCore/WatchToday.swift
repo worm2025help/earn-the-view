@@ -18,6 +18,8 @@ public struct WatchToday: Hashable, Sendable {
     /// Morning items done / total (what the web app's progress bar counts).
     public var done: Int
     public var total: Int
+    /// The next day's morning, e.g. "The 10 + Run/walk" (computed on the watch; not part of the synced payload).
+    public var tomorrow: String
 }
 
 public struct WatchSession: Hashable, Sendable, Identifiable {
@@ -131,7 +133,8 @@ extension PlanEngine {
             weekLine: screen.header.kicker,
             morning: pl.morning.map(make), evening: pl.evening.map(make),
             eveningFreeLine: screen.eveningFreeLine,
-            done: screen.done, total: screen.total)
+            done: screen.done, total: screen.total,
+            tomorrow: summary(for: day.adding(days: 1)).morning)
     }
 
     /// First sentence of a cue, at most 90 characters (cut at a word, with "…").
