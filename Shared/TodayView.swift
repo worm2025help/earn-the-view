@@ -211,6 +211,7 @@ struct NoteCard: View {
     let label: String
     @State private var text: String = ""
     @State private var pending: Task<Void, Never>?
+    @ScaledMetric(relativeTo: .body) private var editorHeight: CGFloat = 64
 
     var body: some View {
         Card {
@@ -218,7 +219,7 @@ struct NoteCard: View {
             TextEditor(text: $text)
                 .font(Fonts.body(16))
                 .scrollContentBackground(.hidden)
-                .frame(minHeight: 64)
+                .frame(minHeight: editorHeight)
                 .padding(4)
                 .background(Theme.bg)
                 .overlay(RoundedRectangle(cornerRadius: 8).stroke(Theme.line, lineWidth: 1))

@@ -112,7 +112,7 @@ struct SafetyChip: View {
         .foregroundColor(tint)
         .padding(.horizontal, Space.s).padding(.vertical, Space.xs)
         .background(Capsule().fill(Color.etv.groupedBackground))
-        .overlay(Capsule().strokeBorder(tint.opacity(0.6), lineWidth: 1))
+        .overlay(Capsule().strokeBorder(tint, lineWidth: 1))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("\(subject) check: \(word)")
         .accessibilityIdentifier(kind == .back ? "safety-chip-back" : "safety-chip-shin")

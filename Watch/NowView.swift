@@ -27,6 +27,8 @@ struct NowView: View {
                     .transition(dim ? .identity : .asymmetric(insertion: .move(edge: .trailing), removal: .move(edge: .leading)))
             }
             .padding(.horizontal, 4)
+            .padding(.bottom, 18)                  // room for the page dots only, not the whole bottom safe area
+            .ignoresSafeArea(edges: .bottom)
             .animation(dim ? nil : .easeOut(duration: 0.2), value: next.item.id)
         } else {
             restState(s)
@@ -89,8 +91,14 @@ private struct ItemCard: View {
         .onAppear { weight = item.startingWeight }
     }
 
+    /// The name up to its "(...)" note; the note goes under the weight so the dose and weight fit on the first screen.
+    private var nameParts: (title: String, note: String?) {
+        guard item.lift != nil, item.name.hasSuffix(")"), let r = item.name.range(of: " (") else { return (item.name, nil) }
+        return (String(item.name[..<r.lowerBound]), String(item.name[r.upperBound...].dropLast()))
+    }
+
     private var info: some View {
-        VStack(alignment: .leading, spacing: 4) {
+        VStack(alignment: .leading, spacing: 3) {
             HStack {
                 Text("\(today.done)/\(today.total)").font(Fonts.body(WatchSize.caption, .semibold))
                 if let l = item.label { Text(l).font(Fonts.body(WatchSize.caption, .semibold)) }
@@ -98,14 +106,20 @@ private struct ItemCard: View {
             .foregroundStyle(WT.textSecondary)
             .accessibilityElement(children: .ignore)
             .accessibilityLabel("\(today.done) of \(today.total) done" + (item.label.map { ", \($0)" } ?? ""))
-            Text(item.name).font(Fonts.display(WatchSize.itemName)).foregroundStyle(WT.textPrimary)
-                .lineLimit(3).minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
+            Text(nameParts.title).font(Fonts.display(item.lift != nil ? 20 : WatchSize.itemName)).foregroundStyle(WT.textPrimary)
+                .minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
+                .accessibilityLabel(item.name)
                 .accessibilityAddTraits(.isHeader)
-            Text(item.dose).font(Fonts.display(WatchSize.dose)).foregroundStyle(dim ? WT.textPrimary : WT.accent)
-                .lineLimit(2).minimumScaleFactor(0.7).fixedSize(horizontal: false, vertical: true)
-            if item.lift != nil { weightRow }
-            else if let cue = item.cue {
-                Text(cue).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).lineLimit(2)
+            Text(item.dose).font(Fonts.display(item.lift != nil ? 20 : WatchSize.dose)).foregroundStyle(dim ? WT.textPrimary : WT.accent)
+                .minimumScaleFactor(0.8).fixedSize(horizontal: false, vertical: true)
+            if item.lift != nil {
+                weightRow
+                if let note = nameParts.note {
+                    Text(note).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).fixedSize(horizontal: false, vertical: true)
+                        .accessibilityHidden(true)      // already read with the name
+                }
+            } else if let cue = item.cue {
+                Text(cue).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).fixedSize(horizontal: false, vertical: true)
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -179,7 +193,7 @@ private struct ItemCard: View {
             model.markDone(item)
         } label: {
             Label("Done", systemImage: "checkmark").font(Fonts.display(20, .semibold))
-                .frame(maxWidth: .infinity, minHeight: WatchSize.primaryButton)
+                .frame(maxWidth: .infinity, minHeight: item.lift != nil || item.timer != nil ? 48 : WatchSize.primaryButton)
                 .foregroundStyle(dim ? WT.textSecondary : WT.onAccent)
                 .background(
                     RoundedRectangle(cornerRadius: 14, style: .continuous)

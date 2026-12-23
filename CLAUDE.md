@@ -23,13 +23,30 @@ xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destin
 (Pick an installed simulator name with `xcrun simctl list devices available`.) Take screenshots with demo args, e.g. `-ETVDemo YES -ETVDate 2026-12-21 -ETVTab today`, to check how screens look.
 
 ## Current state
-- The plan engine, data, parity goldens and all three apps are in this repo. Core tests: `cd EarnTheViewCore && swift test`.
-- Check the SwiftUI targets and both UI-test suites build and pass before relying on a change (commands above).
+- The plan engine, data, parity goldens and the Mac, iPhone and Watch apps are in this repo. Core tests: `cd EarnTheViewCore && swift test`.
+- Merged into `main`:
+  - Iterations 1–3 app work (from `integration-a`).
+  - Timer Live Activity and Watch complication (backlog 2.8 and 2.9, in `LiveActivity/` and `Complication/`). A full install needs 5 App IDs. On-device checks are pending.
+  - VoiceOver (4.9).
+  - Haptics (4.2).
+  - Visual QA (4.10), see `docs/design/10-visual-qa.md`.
+  - CI fixes: screenshots wait for a drawn frame; Mac screenshots are skipped on Intel runners, because the virtual GPU crashes SwiftUI's Metal loader; UI tests default to Apple-silicon runners; results go to per-branch `ci-*` branches.
+- Pending, not merged:
+  - Motion (4.1): `c-4.1-motion`
+  - Edge states (4.8): `c-4.8-states`
+  - Watch fixes: `b-watch`
+  - Triage bug fixes: `fix-triage`
+- Deferred:
+  - The Mac and iPhone UI tests have not been run on the merged code. Run them on an Apple-silicon runner or on the owner's Mac.
+  - The fix for the Mac opening no window on relaunch is unverified.
+- CI on Intel runners is slow, and the iPhone UI suite times out there.
 
 ## Next steps
-1. Build all three targets, run both UI test suites, look at screenshots in light and dark.
-2. Remaining items are in `docs/design/09-backlog.md`. Build and test each before merging.
-3. Quality bar: ≤ 2 taps per set; contrast checked in light and dark; 44 pt tap targets.
+1. Run both UI test suites on the merged code, on Apple silicon or the owner's Mac, and confirm that the Mac app opens a window on relaunch.
+2. Check the Live Activity and complication on real devices.
+3. Finish and merge the pending branches. Build and test each before merging.
+4. Remaining items are in `docs/design/09-backlog.md`.
+5. Quality bar: ≤ 2 taps per set; contrast checked in light and dark; 44 pt tap targets.
 
 ## Rules
 - Never force-push or rewrite history. Never commit `.team`, `.bundle-prefix` or secrets.
