@@ -45,7 +45,7 @@ Per-set logging and set types; session duration and tick timestamps; Apple Healt
 - **09 Backlog:** (1) whether the listings compile as written, (2) Live Activity and complication feasibility on a free account, (3) putting the Mac last.
 - **01 Teardown (carried over):** competitor visuals are from memory, Crown/Watch timer behaviour unconfirmed, MacroFactor Workouts chart quality unconfirmed.
 
-## Iteration 1 — built (branch `iteration-1`, NOT merged, NOT compiled)
+## Iteration 1 — built (branch `iteration-1`, now merged into `main` and compiled; see CLAUDE.md "Current state")
 
 **Status:** code written on `iteration-1`. No macOS build had run when this was written: nothing had been type-checked against SwiftUI, no UI test had run, no screenshots existed. Core: `swift test` = 66 tests pass (57 old + 9 new), no golden changed.
 
@@ -79,7 +79,7 @@ Per-set logging and set types; session duration and tick timestamps; Apple Healt
 - 2.7 done: `WatchItem` lift fields, weight saved on Done or after 1.5 s; Done sends `markDone` (on), un-tick sends `toggleTick`; last time's weight carried when the box is empty.
 - Not done: tomorrow's session name on the all-done state, double-tap gesture, "Last synced" line, Watch screenshots (the screenshots workflow has no Watch step). Built green on CI; never run on a device or simulator.
 
-## Iteration 3, iPhone and shared screens (branch `iteration-3`, not merged)
+## Iteration 3, iPhone and shared screens (branch `iteration-3`, now merged into `main`; see CLAUDE.md "Current state")
 
 **Status:** written without a Swift toolchain in the container; see the CI notes in the branch's last commit message for what has been compiled.
 
