@@ -16,18 +16,19 @@ struct SessionView: View {
             if let session = session {
                 List {
                     Section {
-                        Text(session.title).font(Fonts.display(21)).fixedSize(horizontal: false, vertical: true)
+                        Text(session.title).watchDisplay(21).fixedSize(horizontal: false, vertical: true)
                             .listRowBackground(Color.clear)
                             .listRowInsets(EdgeInsets(top: 0, leading: 8, bottom: 0, trailing: 4))
                         HStack(spacing: 8) {
                             WatchRing(fraction: session.total > 0 ? Double(session.done) / Double(session.total) : 0, size: 44, line: 6,
                                       color: session.isComplete ? WT.green : WT.accent) {
-                                Text("\(session.done)/\(session.total)").font(Fonts.display(14, .semibold))
+                                Text("\(session.done)/\(session.total)").watchDisplay(14, .semibold)
+                                    .lineLimit(1).minimumScaleFactor(0.5).padding(6)
                             }
-                            Text(session.mins).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage)
+                            Text(session.mins).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).fixedSize(horizontal: false, vertical: true)
                         }
                         .listRowBackground(Color.clear)
-                        if let note = session.swapNote { Text(note).font(Fonts.body(12)) }
+                        if let note = session.swapNote { Text(note).font(Fonts.body(12)).fixedSize(horizontal: false, vertical: true) }
                     }
                     ForEach(session.items) { ItemRowWatch(item: $0) }
                     if let rest = session.restTimer {
@@ -36,6 +37,7 @@ struct SessionView: View {
                         }
                     }
                 }
+                .abovePageDots()
                 .navigationTitle("")
             } else {
                 Text("Nothing here for this day.").font(.footnote).foregroundStyle(.secondary)
