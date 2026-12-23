@@ -18,7 +18,7 @@ struct ItemRowWatch: View {
                 .frame(width: 44, height: 44)
                 .animation(dim ? nil : .spring(response: 0.3, dampingFraction: 0.55), value: item.isDone)
                 VStack(alignment: .leading, spacing: 1) {
-                    Text(title).font(Fonts.display(19)).lineLimit(3).foregroundStyle(item.isDone ? Color.secondary : Color.white)
+                    Text(title).font(Fonts.display(19)).fixedSize(horizontal: false, vertical: true).foregroundStyle(item.isDone ? Color.secondary : Color.white)
                     Text(item.dose).font(Fonts.body(14, .semibold)).foregroundStyle(WT.accent)
                     // Hook for a still frame later: item.demoId is the exercise id (PlanEngine.exerciseMedia).
                 }

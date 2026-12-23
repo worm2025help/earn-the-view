@@ -32,7 +32,7 @@ struct TodayList: View {
                         WatchRing(fraction: s.total > 0 ? Double(s.done) / Double(s.total) : 0, size: 58, line: 8) {
                             Text("\(s.done)/\(s.total)").font(Fonts.display(17, .semibold))
                         }
-                        Text(s.weekLine).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).lineLimit(3)
+                        Text(s.weekLine).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).fixedSize(horizontal: false, vertical: true)
                     }
                 }
                 .accessibilityElement(children: .ignore)
@@ -70,7 +70,7 @@ private struct SessionRow: View {
         NavigationLink(value: session.id) {
             HStack(spacing: 8) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(session.title).font(Fonts.display(20)).lineLimit(2).minimumScaleFactor(0.8)
+                    Text(session.title).font(Fonts.display(20)).fixedSize(horizontal: false, vertical: true)
                     Text(session.mins).font(Fonts.body(12)).foregroundStyle(.secondary).lineLimit(1)
                 }
                 Spacer(minLength: 0)

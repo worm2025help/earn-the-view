@@ -27,6 +27,7 @@ struct ItemRow: View {
     @EnvironmentObject var model: AppModel
     @AppStorage("etv.autoRest") private var autoRest = true
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var typeSize
     let session: Session
     let item: PlanItem
     let day: Day
@@ -44,6 +45,8 @@ struct ItemRow: View {
         let on = model.data.dayDoc(day).isTicked(key)
         let gifs = GIFLibrary.available(item.demos ?? [])
         let hasMore = !(item.steps ?? []).isEmpty || !(item.why ?? "").isEmpty || gifs.count > 1 || !(item.demos ?? []).isEmpty
+        // the cue is clamped to 3 lines only when "Steps, demos, why" can open it; otherwise (and at accessibility sizes) show it all
+        let cueLines: Int? = (expanded || !hasMore || typeSize.isAccessibilitySize) ? nil : 3
 
         VStack(alignment: .leading, spacing: Space.s) {
             // name and dose on the left, the tick on the right (same x on every row)
@@ -61,11 +64,11 @@ struct ItemRow: View {
                 HStack(alignment: .top, spacing: Space.m) {
                     GIFThumb(id: first, width: 96)
                     if let cue = item.cue, !cue.isEmpty {
-                        RichText(cue, style: .callout, color: Color.etv.textSecondary).lineLimit(expanded ? nil : 3)
+                        RichText(cue, style: .callout, color: Color.etv.textSecondary).lineLimit(cueLines)
                     }
                 }
             } else if let cue = item.cue, !cue.isEmpty {
-                RichText(cue, style: .callout, color: Color.etv.textSecondary).lineLimit(expanded ? nil : 3)
+                RichText(cue, style: .callout, color: Color.etv.textSecondary).lineLimit(cueLines)
             }
 
             if let lift = item.lift { LiftControls(liftKey: lift, day: day) }

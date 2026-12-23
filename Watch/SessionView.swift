@@ -16,7 +16,7 @@ struct SessionView: View {
             if let session = session {
                 List {
                     Section {
-                        Text(session.title).font(Fonts.display(21)).lineLimit(2).minimumScaleFactor(0.75)
+                        Text(session.title).font(Fonts.display(21)).fixedSize(horizontal: false, vertical: true)
                             .listRowBackground(Color.clear)
                             .listRowInsets(EdgeInsets(top: 0, leading: 8, bottom: 0, trailing: 4))
                         HStack(spacing: 8) {

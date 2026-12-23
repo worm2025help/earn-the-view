@@ -13,7 +13,10 @@ func chartNumber(_ d: Double) -> String {
     return r == r.rounded() ? String(Int(r)) : String(format: "%.1f", r)
 }
 
-private var chartHeight: CGFloat { Metrics.isPhone ? 96 : 160 }
+private func chartHeight(_ size: DynamicTypeSize) -> CGFloat {
+    // axis labels grow with the text size; give the plot room at accessibility sizes
+    size.isAccessibilitySize ? 200 : (Metrics.isPhone ? 96 : 160)
+}
 
 /// The x axis of every plan chart: weeks 1 to 12, labelled at 1, 4, 8 and 12.
 private let weekTicks = [1, 4, 8, 12]
@@ -30,8 +33,9 @@ struct RatingRow: View {
     let value: Int?
     let monday: Day
 
-    private let disc: CGFloat = 48
+    @ScaledMetric(relativeTo: .title2) private var disc: CGFloat = 48
     private let gap: CGFloat = Space.s
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.s) {
@@ -41,7 +45,8 @@ struct RatingRow: View {
                 if value == nil { Text("Not rated").etv(.caption).foregroundColor(Color.etv.textSecondary) }
             }
             VStack(alignment: .leading, spacing: Space.xs) {
-                HStack(spacing: gap) {
+                // five discs of 48 pt in a row; at accessibility sizes they grow, so they wrap to a second row instead of leaving the screen
+                (typeSize.isAccessibilitySize ? AnyLayout(FlowLayout(spacing: gap)) : AnyLayout(HStackLayout(spacing: gap))) {
                     ForEach(1...5, id: \.self) { v in discButton(v) }
                 }
                 HStack {
@@ -50,7 +55,7 @@ struct RatingRow: View {
                     Text("great")
                 }
                 .etv(.caption).foregroundColor(Color.etv.textSecondary)
-                .frame(width: disc * 5 + gap * 4)
+                .frame(maxWidth: disc * 5 + gap * 4)
                 .accessibilityHidden(true)
             }
         }
@@ -89,6 +94,7 @@ struct TrendCard: View {
     let trend: RatingTrend
     var lastWeek: Int = 12
     @State private var selected: Int?
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.s) {
@@ -109,9 +115,11 @@ struct TrendCard: View {
                     .accessibilityHidden(true)
             }
             chart
-                .frame(height: chartHeight)
+                .frame(height: chartHeight(typeSize))
                 .accessibilityChartDescriptor(RatingChartDescriptor(trend: trend, lastWeek: lastWeek))
-            if !trend.hasTrend {
+            if trend.points.isEmpty {
+                Text("Nothing rated yet. Rate it in the check-in and the dot lands here.").etv(.caption).foregroundColor(Color.etv.textSecondary)
+            } else if !trend.hasTrend {
                 Text("Trends start after 3 check-ins").etv(.caption).foregroundColor(Color.etv.textSecondary)
             }
             if trend.backWarning {
@@ -149,12 +157,19 @@ struct TrendCard: View {
                 RuleMark(y: .value("Rating", y)).foregroundStyle(Color.etv.separator).lineStyle(StrokeStyle(lineWidth: 1))
             }
             ForEach([8, 12].filter { $0 <= lastWeek }, id: \.self) { w in
-                RuleMark(x: .value("Week", w))
-                    .foregroundStyle(Color.etv.textTertiary)
-                    .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
-                    .annotation(position: .top, alignment: .center) {
-                        Text("retest").etv(.caption).foregroundColor(Color.etv.textSecondary)
-                    }
+                // the "retest" tags would overlap the change line above at accessibility sizes; the dashed line stays
+                if typeSize.isAccessibilitySize {
+                    RuleMark(x: .value("Week", w))
+                        .foregroundStyle(Color.etv.textTertiary)
+                        .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                } else {
+                    RuleMark(x: .value("Week", w))
+                        .foregroundStyle(Color.etv.textTertiary)
+                        .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                        .annotation(position: .top, alignment: .center) {
+                            Text("retest").etv(.caption).foregroundColor(Color.etv.textSecondary)
+                        }
+                }
             }
             ForEach(trend.points, id: \.week) { p in
                 PointMark(x: .value("Week", p.week), y: .value("Rating", p.value))
@@ -182,7 +197,7 @@ struct TrendCard: View {
         .chartYScale(domain: 1...5)
         .chartPlotStyle { $0.padding(.horizontal, 18) }       // room for the "W12" label and the last "retest" tag
         .chartXAxis {
-            AxisMarks(values: weekTicks.filter { $0 <= lastWeek }) { v in
+            AxisMarks(values: (typeSize.isAccessibilitySize ? [1, 8, 12] : weekTicks).filter { $0 <= lastWeek }) { v in
                 AxisValueLabel {
                     if let w = v.as(Int.self) { Text("W\(w)").etv(.caption).foregroundColor(Color.etv.textSecondary) }
                 }
@@ -242,6 +257,7 @@ struct RatingChartDescriptor: AXChartDescriptorRepresentable {
 struct LiftTrendCard: View {
     let trend: LiftTrend
     var lastWeek: Int = 12
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.s) {
@@ -283,7 +299,7 @@ struct LiftTrendCard: View {
                     AxisValueLabel().foregroundStyle(Color.etv.textSecondary)
                 }
             }
-            .frame(height: chartHeight)
+            .frame(height: chartHeight(typeSize))
             .accessibilityChartDescriptor(LiftChartDescriptor(trend: trend, lastWeek: lastWeek))
         }
         .padding(Space.l)
@@ -317,6 +333,7 @@ struct LiftChartDescriptor: AXChartDescriptorRepresentable {
 struct RunChart: View {
     let bars: [PlanEngine.LongestRunBar]
     let easyWeeks: Set<Int>
+    @ScaledMetric(relativeTo: .caption) private var rowHeight: CGFloat = 26
 
     var body: some View {
         Chart {
@@ -341,7 +358,7 @@ struct RunChart: View {
                 }
             }
         }
-        .frame(height: CGFloat(bars.count) * 26)
+        .frame(height: CGFloat(bars.count) * rowHeight)
         .accessibilityChartDescriptor(RunChartDescriptor(bars: bars))
     }
 }
