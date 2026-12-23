@@ -28,6 +28,7 @@ struct SessionSection: View {
                 VStack(alignment: .leading, spacing: 0) {
                     RichText(line, style: .callout, color: Color.etv.textSecondary)
                         .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
+                        .expandFade(lineOpen)
                     Button {
                         withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() }
                     } label: {
@@ -220,6 +221,7 @@ struct TodayHeader: View {
                 .accessibilityIdentifier("screen-" + screenID)
             RichText(screen.header.lineHTML, style: .body, color: Color.etv.bandText, boldColor: Color(hex: 0xFFD9CC))
                 .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
+                .expandFade(lineOpen)
                 .frame(maxWidth: 560, alignment: .leading)
                 .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
                 .accessibilityAddTraits(.isButton)
@@ -292,7 +294,7 @@ struct RidgeProgress: View {
                 RidgeShape.near.fill(Color.etv.background).frame(height: 28)
                 Circle().fill(Color.etv.accentOnBand).frame(width: 24, height: 24)
                     .position(x: g.size.width * x, y: g.size.height * ridgeY(at: x) - 10)
-                    .animation(Motion.resolved(Motion.slide, reduceMotion: reduceMotion), value: f)
+                    .animation(Motion.resolved(f >= 1 ? Motion.settle : Motion.slide, reduceMotion: reduceMotion), value: f)
             }
         }
     }

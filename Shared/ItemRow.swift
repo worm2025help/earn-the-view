@@ -64,18 +64,18 @@ struct ItemRow: View {
                 HStack(alignment: .top, spacing: Space.m) {
                     GIFThumb(id: first, width: 96)
                     if let cue = item.cue, !cue.isEmpty {
-                        RichText(cue, style: .callout, color: Color.etv.textSecondary).lineLimit(cueLines)
+                        RichText(cue, style: .callout, color: Color.etv.textSecondary).lineLimit(cueLines).expandFade(expanded)
                     }
                 }
             } else if let cue = item.cue, !cue.isEmpty {
-                RichText(cue, style: .callout, color: Color.etv.textSecondary).lineLimit(cueLines)
+                RichText(cue, style: .callout, color: Color.etv.textSecondary).lineLimit(cueLines).expandFade(expanded)
             }
 
             if let lift = item.lift { LiftControls(liftKey: lift, day: day) }
 
             timerButton(engine)
 
-            if expanded { details(gifs: gifs) }
+            if expanded { details(gifs: gifs).expandFade(true) }
             if hasMore {
                 Button {
                     withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { expanded.toggle() }

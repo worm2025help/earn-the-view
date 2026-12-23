@@ -200,6 +200,7 @@ struct Band<Trailing: View>: View {
                     .etv(.callout)
                     .foregroundColor(Theme.bandText)
                     .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
+                    .expandFade(lineOpen)
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: 560, alignment: .leading)
                     .contentShape(Rectangle())
@@ -369,8 +370,8 @@ struct TickPressStyle: ButtonStyle {
     var reduceMotion = false
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .scaleEffect(configuration.isPressed ? 0.88 : 1)
-            .animation(reduceMotion ? nil : .spring(response: 0.25, dampingFraction: 0.6), value: configuration.isPressed)
+            .scaleEffect(configuration.isPressed ? 0.92 : 1)
+            .animation(Motion.resolved(Motion.press, reduceMotion: reduceMotion), value: configuration.isPressed)
     }
 }
 
@@ -512,6 +513,7 @@ struct ProgressRing: View {
     let total: Int
     var size: CGFloat = 54
     var line: CGFloat = 6
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     var fraction: Double { total > 0 ? min(1, Double(done) / Double(total)) : 0 }
     var body: some View {
         ZStack {
@@ -519,7 +521,7 @@ struct ProgressRing: View {
             Circle().trim(from: 0, to: fraction)
                 .stroke(done >= total && total > 0 ? Theme.green : Theme.accent, style: StrokeStyle(lineWidth: line, lineCap: .round))
                 .rotationEffect(.degrees(-90))
-                .animation(.easeOut(duration: 0.4), value: fraction)
+                .animation(Motion.resolved(Motion.ring, reduceMotion: reduceMotion), value: fraction)
             Text("\(done)/\(total)").font(Fonts.display(size * 0.32, .semibold)).foregroundColor(Theme.ink)
         }
         .frame(width: size, height: size)

@@ -7,6 +7,7 @@ struct ItemRowWatch: View {
     @EnvironmentObject private var model: WatchModel
     let item: WatchItem
     @Environment(\.isLuminanceReduced) private var dim
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         Button { model.toggle(item) } label: {
@@ -16,7 +17,7 @@ struct ItemRowWatch: View {
                     if item.isDone { Circle().fill(dim ? Color.clear : WT.green); Image(systemName: "checkmark").font(.system(size: 18, weight: .heavy)).foregroundStyle(dim ? WT.green : Color.black) }
                 }
                 .frame(width: 44, height: 44)
-                .animation(dim ? nil : .spring(response: 0.3, dampingFraction: 0.55), value: item.isDone)
+                .animation(dim || reduceMotion ? nil : WatchMotion.tick, value: item.isDone)
                 VStack(alignment: .leading, spacing: 1) {
                     Text(title).font(Fonts.display(19)).fixedSize(horizontal: false, vertical: true).foregroundStyle(item.isDone ? Color.secondary : Color.white)
                     Text(item.dose).font(Fonts.body(14, .semibold)).foregroundStyle(WT.accent)

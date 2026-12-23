@@ -10,11 +10,16 @@ import EarnTheViewCore
 struct DaySummaryCard: View {
     @EnvironmentObject var model: AppModel
     let day: Day
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var shown = false
 
     var body: some View {
         if let s = model.engine.dayCompleteSummary(for: day) {
             content(s)
+                .opacity(shown ? 1 : 0)
+                .offset(y: shown || reduceMotion ? 0 : 8)
                 .onAppear {
+                    if reduceMotion { shown = true } else { withAnimation(Motion.summary) { shown = true } }
                     #if os(iOS)
                     UIAccessibility.post(notification: .announcement, argument: "Day complete")
                     #endif

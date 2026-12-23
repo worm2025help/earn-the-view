@@ -14,6 +14,7 @@ struct TimerDock: View {
     @EnvironmentObject var model: AppModel
     @ObservedObject var bar: TimerBarModel
     @State private var expanded = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
@@ -29,7 +30,7 @@ struct TimerDock: View {
                     )
                     .overlay(alignment: .top) { Rectangle().fill(Color.etv.separator).frame(height: 1) }
                     .clipShape(UnevenTopRectangle(radius: Metrics.isPhone ? 24 : 0))
-                    .transition(.move(edge: .bottom).combined(with: .opacity))
+                    .transition(reduceMotion ? .opacity : .move(edge: .bottom).combined(with: .opacity))
                     .accessibilityElement(children: .contain)
                     // The long-press menu has no VoiceOver gesture: the same action is in the rotor's Actions.
                     .accessibilityAction(named: "Stop timer") { if Metrics.isPhone && !d.finished { model.stopTimer() } }
@@ -40,7 +41,7 @@ struct TimerDock: View {
                     }
             }
         }
-        .animation(.easeOut(duration: 0.22), value: bar.display == nil)
+        .animation(Motion.orFade(bar.display == nil ? Motion.timerEnd : Motion.timerStart, reduceMotion: reduceMotion), value: bar.display == nil)
         .sheet(isPresented: $expanded) {
             TimerSheet(bar: bar).environmentObject(model).appliesAppearance()
         }
@@ -163,6 +164,7 @@ struct TimerRing: View {
     let display: TimerDisplay
     let size: CGFloat
     let line: CGFloat
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         let color = display.ringColor
@@ -177,6 +179,7 @@ struct TimerRing: View {
             }
         }
         .frame(width: size, height: size)
+        .animation(Motion.resolved(Motion.phase, reduceMotion: reduceMotion), value: display.phaseIndex)
         .accessibilityHidden(true)
     }
 }

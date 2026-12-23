@@ -3,6 +3,13 @@ import WatchKit
 import EarnTheViewCore
 
 /// Spruce and trail-red for the wrist (the watch is always dark, so these are the dark-mode tones of the web app).
+/// Motion table (04 section 6.1) for the Watch, which does not compile Shared/Spacing.swift.
+enum WatchMotion {
+    static let tick = Animation.spring(response: 0.28, dampingFraction: 0.72)
+    static let slide = Animation.easeInOut(duration: 0.28)
+    static let fade = Animation.easeInOut(duration: 0.15)
+}
+
 enum WT {
     static let spruce = Color(red: 0x1c / 255, green: 0x39 / 255, blue: 0x2f / 255)
     static let spruceDeep = Color(red: 0x12 / 255, green: 0x26 / 255, blue: 0x1f / 255)
