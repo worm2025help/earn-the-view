@@ -1,0 +1,22 @@
+name: probe
+# Temporary: checks whether any hosted runner (Linux or macOS) picks up jobs.
+on:
+  push:
+    branches: [ci-probe]
+  workflow_dispatch:
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: uname -a
+  mac-intel:
+    runs-on: macos-15-intel
+    timeout-minutes: 5
+    steps:
+      - run: uname -a
+  mac-arm:
+    runs-on: macos-15
+    timeout-minutes: 5
+    steps:
+      - run: uname -a
