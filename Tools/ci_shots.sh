@@ -74,7 +74,20 @@ if [ -d "$IOS_APP" ] && [ -n "$IOS_DT" ]; then
   ios_shot back-dark dark -ETVTab back
   ios_shot guide-dark dark -ETVTab guide
   ios_shot gifsheet-light light -ETVTab today -ETVScrollTo gym -ETVSheet gif
-  ios_shot today-large light -ETVTab today -UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityL
+  # Dynamic Type AX3 (accessibility 3rd step = UICTContentSizeCategoryAccessibilityXL) on every tab
+  AX3=(-UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityXL)
+  ios_shot ax3-today light -ETVTab today "${AX3[@]}"
+  ios_shot ax3-gym light -ETVTab today -ETVScrollTo gym "${AX3[@]}"
+  ios_shot ax3-timer-dark dark -ETVTab today -ETVTimer YES "${AX3[@]}"
+  ios_shot ax3-week light -ETVTab week "${AX3[@]}"
+  ios_shot ax3-plan light -ETVTab plan "${AX3[@]}"
+  ios_shot ax3-checkin light -ETVTab checkin "${AX3[@]}"
+  ios_shot ax3-trends light -ETVTab checkin -ETVStart 2026-10-05 -ETVScrollTo trends "${AX3[@]}"
+  ios_shot ax3-more light -ETVTab more "${AX3[@]}"
+  ios_shot ax3-back light -ETVTab back "${AX3[@]}"
+  ios_shot ax3-why light -ETVTab why "${AX3[@]}"
+  ios_shot ax3-guide light -ETVTab guide "${AX3[@]}"
+  ios_shot ax3-setup light -ETVTab setup "${AX3[@]}"
   xcrun simctl shutdown "$P" >/dev/null 2>&1
 else
   say "iOS shots skipped (no app or no simulator)"
@@ -110,6 +123,9 @@ if [ -n "$WATCH_APP" ] && [ -n "$WATCH_DT" ]; then
   watch_shot today -ETVTab today
   watch_shot session -ETVTab session
   watch_shot timer -ETVTab today -ETVTimer YES
+  watch_shot ax3-today -ETVTab today -UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityXL
+  watch_shot ax3-session -ETVTab session -UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityXL
+  watch_shot ax3-timer -ETVTab today -ETVTimer YES -UIPreferredContentSizeCategoryName UICTContentSizeCategoryAccessibilityXL
   xcrun simctl shutdown "$W" >/dev/null 2>&1
 else
   say "watch shots skipped"

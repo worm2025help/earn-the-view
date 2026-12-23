@@ -5,6 +5,7 @@ import EarnTheViewCore
 @MainActor
 struct PlanView: View {
     @EnvironmentObject var model: AppModel
+    @ScaledMetric(relativeTo: .title2) private var squareSize: CGFloat = 56
 
     var body: some View {
         let engine = model.engine
@@ -43,7 +44,7 @@ struct PlanView: View {
                 VStack(alignment: .leading, spacing: Space.s) {
                     Text("Block \(b), \(Content.blocks[b - 1].name)").etv(.title3).foregroundColor(Color.etv.textPrimary)
                         .accessibilityAddTraits(.isHeader)
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 56, maximum: 72), spacing: Space.s, alignment: .top)], alignment: .leading, spacing: Space.s) {
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: squareSize, maximum: max(72, squareSize)), spacing: Space.s, alignment: .top)], alignment: .leading, spacing: Space.s) {
                         ForEach(cells, id: \.week) { c in
                             weekSquare(c, engine: engine, currentWeek: cw, block: Content.blocks[b - 1].name)
                         }
@@ -74,7 +75,7 @@ struct PlanView: View {
                         if done { Image(systemName: "checkmark").font(.system(size: 12, weight: .bold)).foregroundColor(Color.etv.success) }
                     }
                 }
-                .frame(height: 56)
+                .frame(height: squareSize)
                 Text(caption.isEmpty ? " " : caption).etv(.caption)
                     .foregroundColor(c.isCurrent ? Color.etv.textPrimary : Color.etv.textSecondary)
             }

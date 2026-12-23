@@ -98,12 +98,14 @@ struct InlineText: View {
     var color: Color = Theme.ink
     var boldColor: Color? = nil
     var weight: Font.Weight = .regular
+    @ScaledMetric private var scaledSize: CGFloat
     init(_ html: String, size: CGFloat = 16, color: Color = Theme.ink, boldColor: Color? = nil, weight: Font.Weight = .regular) {
         self.html = html; self.size = size; self.color = color; self.boldColor = boldColor; self.weight = weight
+        _scaledSize = ScaledMetric(wrappedValue: size, relativeTo: .body)
     }
     var body: some View {
         Text(attributed(html.withoutDots, boldColor: boldColor))
-            .font(.system(size: size, weight: weight))
+            .font(.system(size: scaledSize, weight: weight))
             .foregroundColor(color)
             .fixedSize(horizontal: false, vertical: true)
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -179,7 +181,8 @@ struct Band<Trailing: View>: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.xs) {
-            HStack(alignment: .center, spacing: Space.s) {
+            // at accessibility sizes the stepper drops under the kicker instead of squeezing it
+            (typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.xs)) : AnyLayout(HStackLayout(alignment: .center, spacing: Space.s))) {
                 Text(header.kicker.withoutDots).etv(.subhead)
                     .foregroundColor(Color.etv.bandSecondary)
                     .fixedSize(horizontal: false, vertical: true)
@@ -289,7 +292,7 @@ struct FlowLayout: Layout {
         let width = proposal.width ?? .infinity
         var x: CGFloat = 0, y: CGFloat = 0, rowH: CGFloat = 0, maxX: CGFloat = 0
         for v in subviews {
-            let s = v.sizeThatFits(.unspecified)
+            let s = v.sizeThatFits(ProposedViewSize(width: proposal.width, height: nil))
             if x > 0, x + s.width > width { x = 0; y += rowH + spacing; rowH = 0 }
             x += s.width + spacing; rowH = max(rowH, s.height); maxX = max(maxX, x - spacing)
         }
@@ -298,7 +301,7 @@ struct FlowLayout: Layout {
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
         var x = bounds.minX, y = bounds.minY, rowH: CGFloat = 0
         for v in subviews {
-            let s = v.sizeThatFits(.unspecified)
+            let s = v.sizeThatFits(ProposedViewSize(width: bounds.width, height: nil))
             if x > bounds.minX, x + s.width > bounds.maxX { x = bounds.minX; y += rowH + spacing; rowH = 0 }
             v.place(at: CGPoint(x: x, y: y), proposal: ProposedViewSize(s))
             x += s.width + spacing; rowH = max(rowH, s.height)
@@ -484,9 +487,9 @@ struct DemoLinks: View {
                         Link(destination: url) {
                             HStack(spacing: 6) {
                                 Image(systemName: "play.fill").font(Fonts.body(9))
-                                Text(refs.count > 1 ? r.shortName : "Watch the demo").font(Fonts.body(15, .semibold)).lineLimit(1)
+                                Text(refs.count > 1 ? r.shortName : "Watch the demo").font(Fonts.body(15, .semibold))
                             }
-                            .fixedSize()
+                            .fixedSize(horizontal: false, vertical: true)
                             .foregroundColor(Theme.accent)
                             .padding(.horizontal, 12).padding(.vertical, 8)
                             .background(Capsule().fill(Theme.linkBg))

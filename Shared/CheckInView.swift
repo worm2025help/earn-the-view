@@ -161,6 +161,7 @@ struct BenchmarksCard: View {
     @EnvironmentObject var model: AppModel
     let notes: [String]
     private let columns = ["w0", "w8", "w12"]
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         let engine = model.engine
@@ -182,7 +183,8 @@ struct BenchmarksCard: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Text(def.name + def.unitSuffix).font(Fonts.body(16, .semibold))
                     Text(def.tip).font(Fonts.body(13)).foregroundColor(Theme.mute).fixedSize(horizontal: false, vertical: true)
-                    HStack(alignment: .top, spacing: 6) {
+                    // three entry boxes side by side; stacked at accessibility sizes, where each would be a sliver
+                    (typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 8)) : AnyLayout(HStackLayout(alignment: .top, spacing: 6))) {
                         ForEach(Array(columns.enumerated()), id: \.offset) { i, col in
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(ScreenText.benchmarkColumns[i + 1]).font(Fonts.body(13)).foregroundColor(Theme.mute)

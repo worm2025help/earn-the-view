@@ -44,14 +44,14 @@ struct SetupView: View {
                 ), displayedComponents: .date)
                 .labelsHidden()
                 .accessibilityIdentifier("setup-start-date")
-                HStack {
+                ButtonRow {
                     Chip(title: ScreenText.startToday, id: "setup-start-today") { model.act(.startToday) }
                     Chip(title: ScreenText.setupNextMonday, id: "setup-next-monday") { model.act(.startNextMonday) }
                 }
             }
 
             field(ScreenText.setupHikeLabel) {
-                HStack {
+                ButtonRow {
                     Chip(title: TodayText.saturday, on: c.hike != "sun", id: "setup-hike-sat") { model.act(.setSetting(key: "hike", value: "sat")) }
                     Chip(title: TodayText.sunday, on: c.hike == "sun", id: "setup-hike-sun") { model.act(.setSetting(key: "hike", value: "sun")) }
                 }
@@ -59,14 +59,14 @@ struct SetupView: View {
             }
 
             field(ScreenText.setupUnits) {
-                HStack {
+                ButtonRow {
                     Chip(title: ScreenText.unitLabels[0], on: !c.isKg, id: "setup-unit-lb") { model.act(.setSetting(key: "unit", value: "lb")) }
                     Chip(title: ScreenText.unitLabels[1], on: c.isKg, id: "setup-unit-kg") { model.act(.setSetting(key: "unit", value: "kg")) }
                 }
             }
 
             field("Rest timer") {
-                HStack {
+                ButtonRow {
                     Chip(title: "Starts by itself", on: autoRest, id: "setup-rest-on") { autoRest = true }
                     Chip(title: "I start it", on: !autoRest, id: "setup-rest-off") { autoRest = false }
                 }
@@ -75,7 +75,7 @@ struct SetupView: View {
 
             if Metrics.isPhone {
                 field("Haptics") {
-                    HStack {
+                    ButtonRow {
                         Chip(title: "On", on: haptics, id: "setup-haptics-on") { haptics = true }
                         Chip(title: "Off", on: !haptics, id: "setup-haptics-off") { haptics = false }
                     }
@@ -95,7 +95,7 @@ struct SetupView: View {
             }
 
             field(ScreenText.setupPyramid) {
-                HStack {
+                ButtonRow {
                     Chip(title: ScreenText.pyramidLabels[0], on: !c.longHoldPyramid, id: "setup-pyr-off") { model.act(.setSetting(key: "pyr", value: "0")) }
                     Chip(title: ScreenText.pyramidLabels[1], on: c.longHoldPyramid, id: "setup-pyr-on") { model.act(.setSetting(key: "pyr", value: "1")) }
                 }
@@ -154,7 +154,7 @@ struct SetupView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     Text(ScreenText.setupEasyWeeks).font(Fonts.body(14)).foregroundColor(Theme.mute)
                     ForEach(Array(easy.enumerated()), id: \.offset) { _, w in
-                        HStack {
+                        ButtonRow {
                             Text("\(ScreenText.setupEasyWeekOf) \(w.label)").font(Fonts.body(15))
                             ActionButton(title: ScreenText.setupUndo, small: true, id: "easy-undo-" + w.monday.iso) { model.act(.toggleEasyWeek(monday: w.monday)) }
                         }
