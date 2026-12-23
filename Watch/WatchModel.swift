@@ -41,6 +41,7 @@ final class WatchModel: NSObject, ObservableObject {
     private var retryPlayed = false
     /// The finished-timer screen goes back to Now after 2 s unless the user touched it.
     private var finishedHold = false
+    private var returnTask: Task<Void, Never>?
     private let clock: () -> TimeInterval = { Date().timeIntervalSince1970 }
 
     override init() {
@@ -51,7 +52,7 @@ final class WatchModel: NSObject, ObservableObject {
         let t = demo ? WatchDemo.date : Day.today()
         var r = demo ? WatchReplica(installTag: "demo") : store.load()
         if demo {
-            r.receive(SyncEnvelope.make(from: DemoData.make(today: t), applied: AppliedLog(), today: t, sentAt: 1))
+            r.receive(SyncEnvelope.make(from: DemoData.make(today: t), applied: AppliedLog(), today: t, sentAt: Date().timeIntervalSince1970))
         }
         replica = r
         today = t; viewing = t
@@ -123,9 +124,9 @@ final class WatchModel: NSObject, ObservableObject {
         WatchHaptics.tickOff()
     }
 
-    /// Save the Crown's weight for a lift on the day on screen.
-    func setWeight(_ weight: Double, lift: String) {
-        perform(.setLiftWeight(lift: lift, weight: weight, day: viewing))
+    /// Save the Crown's weight for a lift. `day` is the day it was entered on, which may no longer be on screen.
+    func setWeight(_ weight: Double, lift: String, day: Day) {
+        perform(.setLiftWeight(lift: lift, weight: weight, day: day))
     }
 
     /// Apply now (so the screen answers at once), save, and queue for the phone.
@@ -201,6 +202,7 @@ final class WatchModel: NSObject, ObservableObject {
         shown = Self.signature(t)
         timerShown = true
         finishedHold = false
+        returnTask?.cancel()
         WatchHaptics.play(t.startEvents, spec: spec)
         startRuntime()
         ticker?.invalidate()
@@ -256,12 +258,14 @@ final class WatchModel: NSObject, ObservableObject {
 
     private func endTimerMachinery() {
         ticker?.invalidate(); ticker = nil
+        returnTask?.cancel()      // a pending return belongs to the timer that just ended or is being cleared
         endRuntime()
     }
 
     private func returnToNowSoon() {
-        Task { @MainActor in
+        returnTask = Task { @MainActor in
             try? await Task.sleep(nanoseconds: 2_000_000_000)
+            guard !Task.isCancelled else { return }
             if let t = timer, t.isFinished, !finishedHold { stopTimer() }
         }
     }
@@ -273,14 +277,14 @@ final class WatchModel: NSObject, ObservableObject {
     // would misdescribe them to the system and the user.
 
     private func startRuntime() {
-        if let r = runtime, r.state == .running || r.state == .scheduled { return }
+        if let r = runtime, r.state != .invalid { return }     // includes one still starting
         let s = WKExtendedRuntimeSession()
         s.delegate = self
         s.start()                        // must be called while the app is in the foreground: it is, the user just tapped
         runtime = s
     }
     private func endRuntime() {
-        if let r = runtime, r.state == .running { r.invalidate() }
+        if let r = runtime, r.state != .invalid { r.invalidate() }     // also one that has not started running yet
         runtime = nil
     }
 }

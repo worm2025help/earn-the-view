@@ -24,7 +24,7 @@ struct NowView: View {
             VStack(spacing: 4) {
                 TimerChip()
                 ItemCard(today: s, session: next.session, item: next.item)
-                    .id(next.item.id)
+                    .id(s.day.iso + next.item.id)      // per day, so the weight box never carries over to another day
                     .transition(dim ? AnyTransition.identity : reduceMotion ? AnyTransition.opacity : AnyTransition.asymmetric(insertion: .move(edge: .trailing), removal: .move(edge: .leading)))
             }
             .padding(.horizontal, 4)
@@ -45,6 +45,10 @@ struct NowView: View {
                     .accessibilityHidden(true)
                 Text("Done. \(s.done) of \(s.total)").font(Fonts.display(26)).foregroundStyle(WT.textPrimary)
                     .accessibilityAddTraits(.isHeader)
+                if !s.tomorrow.isEmpty {
+                    Text("\(s.isToday ? "Tomorrow" : "Next day"): \(s.tomorrow)").font(Fonts.body(WatchSize.cue, .semibold))
+                        .foregroundStyle(WT.textPrimary).multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.8)
+                }
                 if let free = s.eveningFreeLine {
                     Text(free).font(Fonts.body(WatchSize.cue)).foregroundStyle(WT.textSecondary).multilineTextAlignment(.center).lineLimit(3)
                 }
@@ -71,6 +75,8 @@ private struct ItemCard: View {
     let item: WatchItem
 
     @State private var weight: Double = 0
+    /// What the data holds, as far as this card knows; a different `weight` needs saving.
+    @State private var synced: Double = 0
     @State private var edited = false
     @State private var saveTask: Task<Void, Never>?
 
@@ -89,7 +95,8 @@ private struct ItemCard: View {
             doneButton        // pinned under the scrolling text so the one tap is always on screen
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .onAppear { weight = item.startingWeight }
+        .onAppear { adopt(item.startingWeight) }
+        .onChange(of: item.startingWeight) { adopt($0) }      // a newer weight from the phone
     }
 
     /// The name up to its "(...)" note; the note goes under the weight so the dose and weight fit on the first screen.
@@ -153,7 +160,7 @@ private struct ItemCard: View {
             .focusable()
             .digitalCrownRotation($weight, from: 0, through: 1000, by: item.weightStep, sensitivity: .low,
                                   isContinuous: false, isHapticFeedbackEnabled: true)
-            .onChange(of: weight) { _ in changed() }
+            .onChange(of: weight) { changed($0) }
             if let hint = hintLine {
                 Text(hint).font(Fonts.body(13)).foregroundStyle(WT.textSecondary).lineLimit(2)
             }
@@ -168,28 +175,41 @@ private struct ItemCard: View {
 
     private func nudge(_ d: Double) { weight = min(1000, max(0, weight + d)) }
 
-    /// Saved after 1.5 s without a change, or when Done is pressed.
-    private func changed() {
-        guard weight != item.startingWeight else { return }
-        edited = true
+    /// Show the data's weight, unless an edit here is still waiting to be saved.
+    private func adopt(_ w: Double) {
+        guard !edited else { return }
+        synced = w
+        weight = w
+    }
+
+    /// Saved after 1.5 s without a change, or when Done is pressed. The value, lift and day are fixed when the
+    /// change is made, so a late save cannot land on another item or day.
+    private func changed(_ w: Double) {
         saveTask?.cancel()
+        edited = w != synced
+        guard edited, let lift = item.lift else { return }
+        let day = today.day, model = model
         saveTask = Task { @MainActor in
             try? await Task.sleep(nanoseconds: 1_500_000_000)
-            if !Task.isCancelled { saveWeight() }
+            guard !Task.isCancelled else { return }
+            synced = w
+            edited = false
+            model.setWeight(w, lift: lift, day: day)
         }
     }
 
     private func saveWeight() {
+        saveTask?.cancel()
         guard edited, let lift = item.lift else { return }
+        synced = weight
         edited = false
-        model.setWeight(weight, lift: lift)
+        model.setWeight(weight, lift: lift, day: today.day)
     }
 
     // MARK: done
 
     private var doneButton: some View {
         Button {
-            saveTask?.cancel()
             saveWeight()
             model.markDone(item)
         } label: {
@@ -204,11 +224,37 @@ private struct ItemCard: View {
                 )
         }
         .buttonStyle(.plain)
+        .doubleTapPrimary()
         .accessibilityLabel("Done, \(item.name)")
     }
 
     private func timerTitle(_ spec: TimerSpec) -> String {
         let total = spec.phases.reduce(0) { $0 + $1.seconds }
         return "Timer \(SessionTimer.format(total))"
+    }
+}
+
+/// "Last synced 5 min ago", for the Today list (06, section 9: not on Now).
+struct LastSyncedLine: View {
+    @EnvironmentObject private var model: WatchModel
+
+    var body: some View {
+        let sentAt = model.lastSync?.timeIntervalSince1970
+        TimelineView(.periodic(from: .now, by: 60)) { context in
+            Text(SyncEngine.lastSyncedText(sentAt, now: context.date.timeIntervalSince1970))
+                .font(Fonts.body(13)).foregroundStyle(WT.textSecondary)
+        }
+    }
+}
+
+private extension View {
+    /// The double-tap gesture presses this button (watchOS 11 and later; nothing changes before).
+    @ViewBuilder
+    func doubleTapPrimary() -> some View {
+        if #available(watchOS 11.0, *) {
+            handGestureShortcut(.primaryAction)
+        } else {
+            self
+        }
     }
 }
