@@ -60,9 +60,7 @@ final class AppModel: ObservableObject {
             core = AppCore(store: FileStore(directory: FileStore.defaultDirectory()))
         }
         errorText = core.message
-        ticker = Timer.scheduledTimer(withTimeInterval: 0.25, repeats: true) { [weak self] _ in
-            Task { @MainActor [weak self] in self?.tick() }
-        }
+        updateTicker()
         if DemoMode.isOn {
             if DemoMode.timer { startTimer(demoTimerSpec()) }
             if DemoMode.sheet != nil, let id = GIFLibrary.firstAvailable { DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) { [weak self] in self?.enlarged = GIFRef(id: id) } }
@@ -176,6 +174,16 @@ final class AppModel: ObservableObject {
         return TimerSpec.rest(day: core.today)
     }
 
+    /// 4 ticks a second while a timer runs; otherwise 1, which is enough to notice midnight.
+    private func updateTicker() {
+        let interval = core.timer?.isRunning == true ? 0.25 : 1.0
+        if ticker?.timeInterval == interval { return }
+        ticker?.invalidate()
+        ticker = Timer.scheduledTimer(withTimeInterval: interval, repeats: true) { [weak self] _ in
+            Task { @MainActor [weak self] in self?.tick() }
+        }
+    }
+
     private func tick() {
         // Follow midnight: if the date changed and we were looking at today, move along.
         let now = DemoMode.isOn ? core.today : (DemoMode.fixedToday ?? Day.today())
@@ -189,6 +197,7 @@ final class AppModel: ObservableObject {
         Platform.play(events, spec: spec)
         let finished = events.contains { if case .finished = $0 { return true }; return false }
         if finished {
+            updateTicker()
             objectWillChange.send(); pushToWatch()     // an auto-tick changed the saved data
             if let spec = spec { showDone(spec) }
             TimerNotifications.clearDelivered()
@@ -214,6 +223,7 @@ final class AppModel: ObservableObject {
     }
 
     private func refreshTimerBar() {
+        updateTicker()
         if !DemoMode.isOn { TimerLiveActivity.sync(core.timer) }
         guard let t = core.timer else {
             if timerBar.display?.finished != true, timerBar.display != nil { timerBar.display = nil }
