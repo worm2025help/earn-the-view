@@ -14,6 +14,7 @@ struct TimerDock: View {
     @EnvironmentObject var model: AppModel
     @ObservedObject var bar: TimerBarModel
     @State private var expanded = false
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         VStack(spacing: 0) {
@@ -49,7 +50,9 @@ struct TimerDock: View {
     }
 
     private func dock(_ d: TimerDisplay) -> some View {
-        HStack(spacing: Space.m) {
+        // at accessibility sizes the buttons go on their own row under the digits, and the phase and next step wrap
+        let big = typeSize.isAccessibilitySize
+        return (big ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.s)) : AnyLayout(HStackLayout(spacing: Space.m))) {
             Button {
                 if Metrics.isPhone && !d.finished { expanded = true }
             } label: {
@@ -63,11 +66,11 @@ struct TimerDock: View {
                                 Text(d.time).font(Fonts.digits(40)).lineLimit(1).fixedSize()
                                     .foregroundColor(d.running ? Color.etv.textPrimary : Color.etv.textSecondary)
                                 Label(d.phase, systemImage: d.glyph).etv(.caption).labelStyle(.titleAndIcon)
-                                    .foregroundColor(Color.etv.textSecondary).lineLimit(1)
+                                    .foregroundColor(Color.etv.textSecondary).lineLimit(big ? 2 : 1)
                             }
                         }
                         if !d.finished {
-                            Text(d.next).etv(.caption).foregroundColor(Color.etv.textSecondary).lineLimit(1)
+                            Text(d.next).etv(.caption).foregroundColor(Color.etv.textSecondary).lineLimit(big ? 3 : 1)
                         }
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -101,8 +104,10 @@ struct TimerSheet: View {
     @EnvironmentObject var model: AppModel
     @ObservedObject var bar: TimerBarModel
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
+        ScrollView {
         VStack(spacing: Space.l) {
             if let d = bar.display {
                 Text(d.title).etv(.title2).foregroundColor(Color.etv.textPrimary)
@@ -121,7 +126,7 @@ struct TimerSheet: View {
                 }
                 .frame(maxWidth: .infinity)
                 if d.phases.count > 1 { PhaseStrip(display: d).frame(height: 8) }
-                Text(d.next).etv(.callout).foregroundColor(Color.etv.textSecondary).lineLimit(2)
+                Text(d.next).etv(.callout).foregroundColor(Color.etv.textSecondary).lineLimit(typeSize.isAccessibilitySize ? nil : 2)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .accessibilityHidden(true)      // the digits' label already ends with "next: ..."
                 HStack(spacing: Space.m) {
@@ -144,6 +149,7 @@ struct TimerSheet: View {
             Spacer(minLength: 0)
         }
         .padding(Space.xl)
+        }
         .background(Color.etv.elevatedSurface.ignoresSafeArea())
         #if os(iOS)
         .presentationDetents([.height(540), .large])

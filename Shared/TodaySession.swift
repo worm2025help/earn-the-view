@@ -8,6 +8,7 @@ import EarnTheViewCore
 struct SessionSection: View {
     @EnvironmentObject var model: AppModel
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var typeSize
     let session: Session
     let day: Day
     @State private var lineOpen = false
@@ -26,7 +27,7 @@ struct SessionSection: View {
             if let line = session.line, !line.isEmpty, !replaced {
                 VStack(alignment: .leading, spacing: 0) {
                     RichText(line, style: .callout, color: Color.etv.textSecondary)
-                        .lineLimit(lineOpen ? nil : 2)
+                        .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
                     Button {
                         withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() }
                     } label: {
@@ -84,7 +85,8 @@ struct SessionSection: View {
     }
 
     private func header(kind: SessionKind, done: Int, total: Int, swapActive: Bool) -> some View {
-        HStack(alignment: .center, spacing: Space.m) {
+        // at accessibility sizes the ring and "Tick all" go under the title instead of squeezing it
+        (typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.s)) : AnyLayout(HStackLayout(alignment: .center, spacing: Space.m))) {
             Image(systemName: kind.symbol).font(.system(size: 22, weight: .semibold)).foregroundColor(kind.color)
                 .frame(width: 28).accessibilityHidden(true)
             VStack(alignment: .leading, spacing: Space.xxs) {
@@ -205,7 +207,7 @@ struct TodayHeader: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.s) {
-            HStack(alignment: .top, spacing: Space.s) {
+            (typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.xs)) : AnyLayout(HStackLayout(alignment: .top, spacing: Space.s))) {
                 Text(screen.header.kicker.withoutDots).etv(.subhead).foregroundColor(Color.etv.bandSecondary)
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, minHeight: Tap.minimum, alignment: .leading)

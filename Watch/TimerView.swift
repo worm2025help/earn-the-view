@@ -39,7 +39,7 @@ struct TimerView: View {
         return VStack(spacing: 4) {
             Text(phaseTitle(t)).font(Fonts.display(15, .semibold)).foregroundStyle(dim ? WT.textPrimary : tint)
                 .lineLimit(2).multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-                .padding(.horizontal, 6)
+                .padding(.horizontal, phaseTitle(t).count > 20 ? 30 : 6)      // a long name stays clear of the corner buttons
             Button { model.togglePauseTimer() } label: {
                 WatchRing(fraction: t.phaseFraction, size: WatchSize.ring, line: dim ? 3 : 9, color: dim ? WT.textSecondary : tint) {
                     VStack(spacing: 0) {
