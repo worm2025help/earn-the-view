@@ -32,11 +32,11 @@ struct TodayList: View {
                         WatchRing(fraction: s.total > 0 ? Double(s.done) / Double(s.total) : 0, size: 58, line: 8) {
                             Text("\(s.done)/\(s.total)").font(Fonts.display(17, .semibold))
                         }
-                        Text(s.weekLine).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).fixedSize(horizontal: false, vertical: true)
+                        Text(s.weekLine.onLines).font(Fonts.body(13, .medium)).foregroundStyle(WT.sage).fixedSize(horizontal: false, vertical: true)
                     }
                 }
                 .accessibilityElement(children: .ignore)
-                .accessibilityLabel("\(s.done) of \(s.total) done. \(s.weekLine)")
+                .accessibilityLabel("\(s.done) of \(s.total) done. \(s.weekLine.withoutDots)")
                 .listRowBackground(Color.clear)
                 .listRowInsets(EdgeInsets(top: 2, leading: 8, bottom: 2, trailing: 0))
             }

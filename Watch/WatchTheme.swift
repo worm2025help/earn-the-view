@@ -36,6 +36,8 @@ enum WatchSize {
 extension String {
     /// "A · B · C" -> "A, B, C" (core strings keep the web app's wording; the screens show plain sentences).
     var withoutDots: String { replacingOccurrences(of: " · ", with: ", ") }
+    /// "A · B" -> one part per line.
+    var onLines: String { replacingOccurrences(of: " · ", with: "\n") }
 }
 
 /// An Activity-style ring with content in the middle.
