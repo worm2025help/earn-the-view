@@ -227,6 +227,7 @@ struct GuideView: View {
                 }
             }
         }
+        .environment(\.stillThumbnails, true)     // about 65 demos: animating them all stalls the screen
         .dismissKeyboardOnScroll()
         .background(Theme.bg)
         .screenTitle(page.title)
@@ -316,12 +317,15 @@ struct GuideView: View {
                 .accessibilityElement(children: .contain)
                 .accessibilityIdentifier("videos-no-match")
             }
-            ForEach(Array(groups.enumerated()), id: \.offset) { _, g in
-                Text(g.title).font(displayFont(21)).padding(.top, 10).accessibilityAddTraits(.isHeader)
-                VStack(spacing: 0) {
-                    ForEach(Array(g.ids.enumerated()), id: \.offset) { i, id in
-                        if i > 0 { Rectangle().fill(Color.etv.separator).frame(height: 1) }
-                        demoRow(id)
+            // lazy, so only the rows near the screen are built (same spacing as the card's own stack)
+            LazyVStack(alignment: .leading, spacing: 10) {
+                ForEach(Array(groups.enumerated()), id: \.offset) { _, g in
+                    Text(g.title).font(displayFont(21)).padding(.top, 10).accessibilityAddTraits(.isHeader)
+                    LazyVStack(spacing: 0) {
+                        ForEach(Array(g.ids.enumerated()), id: \.offset) { i, id in
+                            if i > 0 { Rectangle().fill(Color.etv.separator).frame(height: 1) }
+                            demoRow(id)
+                        }
                     }
                 }
             }

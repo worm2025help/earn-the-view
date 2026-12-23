@@ -7,14 +7,20 @@ struct GIFView: NSViewRepresentable {
     let id: String
     var animates = true
 
-    private static var cache: [String: NSImage] = [:]
+    /// The file bytes are cached, not the `NSImage`: an animating image keeps its current frame inside itself,
+    /// so two views (a thumbnail and the big view) must not share one.
+    private static var cache: [String: Data] = [:]
 
-    static func image(_ id: String) -> NSImage? {
-        if let c = cache[id] { return c }
-        guard let url = GIFLibrary.url(for: id), let img = NSImage(contentsOf: url) else { return nil }
-        cache[id] = img
-        return img
+    private static func image(_ id: String) -> NSImage? {
+        if let data = cache[id] { return NSImage(data: data) }
+        guard let url = GIFLibrary.url(for: id), let data = try? Data(contentsOf: url) else { return nil }
+        cache[id] = data
+        return NSImage(data: data)
     }
+
+    func makeCoordinator() -> Coordinator { Coordinator() }
+
+    final class Coordinator { var shownID: String? }
 
     func makeNSView(context: Context) -> NSImageView {
         let v = NSImageView()
@@ -29,7 +35,10 @@ struct GIFView: NSViewRepresentable {
     }
 
     func updateNSView(_ v: NSImageView, context: Context) {
-        v.image = GIFView.image(id)
+        if context.coordinator.shownID != id {      // a new image on every update would restart the animation
+            context.coordinator.shownID = id
+            v.image = GIFView.image(id)
+        }
         v.animates = animates && !NSWorkspace.shared.accessibilityDisplayShouldReduceMotion
     }
 }

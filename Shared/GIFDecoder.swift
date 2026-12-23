@@ -49,6 +49,15 @@ enum GIFDecoder {
         return frames.isEmpty ? nil : DecodedGIF(frames: frames, delays: delays)
     }
 
+    /// Only the first frame, scaled so its longer side is at most `maxPixel`. Call it off the main thread.
+    static func firstFrame(url: URL, maxPixel: Int) -> CGImage? {
+        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil) else { return nil }
+        let options = [kCGImageSourceCreateThumbnailFromImageAlways as String: true,
+                       kCGImageSourceThumbnailMaxPixelSize as String: maxPixel,
+                       kCGImageSourceShouldCacheImmediately as String: true] as [String: Any]
+        return CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary)
+    }
+
     /// The frame's delay in seconds; like browsers, treat a missing or tiny delay as 0.1 s.
     static func frameDelay(_ source: CGImageSource, index: Int) -> Double {
         guard let props = CGImageSourceCopyPropertiesAtIndex(source, index, nil) as? [String: Any],
@@ -78,5 +87,25 @@ final class GIFCache {
         let decoded = await Task.detached(priority: .userInitiated) { GIFDecoder.decode(url: url) }.value
         if let d = decoded { cache.setObject(d, forKey: id as NSString, cost: d.cost) }
         return decoded
+    }
+}
+
+/// First-frame stills. A cache of their own, so a still is never returned where an animation is wanted, or the reverse.
+final class GIFStills {
+    static let shared = GIFStills()
+    private let cache = NSCache<NSString, CGImage>()
+
+    private init() { cache.totalCostLimit = 32 * 1024 * 1024 }
+
+    private func key(_ id: String, _ maxPixel: Int) -> NSString { "\(id)@\(maxPixel)" as NSString }
+
+    func cached(_ id: String, maxPixel: Int) -> CGImage? { cache.object(forKey: key(id, maxPixel)) }
+
+    func load(_ id: String, maxPixel: Int) async -> CGImage? {
+        if let hit = cached(id, maxPixel: maxPixel) { return hit }
+        guard let url = GIFLibrary.url(for: id) else { return nil }
+        let image = await Task.detached(priority: .userInitiated) { GIFDecoder.firstFrame(url: url, maxPixel: maxPixel) }.value
+        if let i = image { cache.setObject(i, forKey: key(id, maxPixel), cost: i.bytesPerRow * i.height) }
+        return image
     }
 }
