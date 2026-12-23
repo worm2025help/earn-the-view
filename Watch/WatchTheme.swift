@@ -44,12 +44,13 @@ enum WatchSize {
 }
 
 /// Headline text that grows with the wrist's text size. The headline face follows `.title`, which hardly grows
-/// on watchOS, so it is scaled by the body style as well.
+/// on watchOS, so above the default sizes (the larger watches default to xLarge) it is scaled by the body style as well.
 private struct WatchDisplayFont: ViewModifier {
     @ScaledMetric(relativeTo: .body) private var scale: CGFloat = 1
+    @Environment(\.dynamicTypeSize) private var typeSize
     let size: CGFloat
     let weight: Font.Weight
-    func body(content: Self.Content) -> some View { content.font(Fonts.display(size * scale, weight)) }
+    func body(content: Self.Content) -> some View { content.font(Fonts.display(typeSize > .xLarge ? size * scale : size, weight)) }
 }
 
 extension View {
