@@ -121,8 +121,7 @@ run any app on in-memory sample data (never your real data). Pushing a commit wh
 
 ### Layout notes (iPhone)
 
-The day / week buttons (`‹ Today ›`) sit in the spruce navigation bar, which is empty otherwise, so the header band starts directly under it
-and the status bar keeps light text. Done rows keep full text contrast: the name is struck through and the tick turns green.
+The day / week buttons (`‹ Today ›`) sit inside the spruce header band. The navigation bar above it is spruce and empty,
+so the status bar keeps light text. Done rows keep full text contrast: the name is struck through and the tick turns green.
 
-
-_Layout note: the day / week pill is drawn inside the spruce band (not the nav bar), the Mac window title is hidden, and iPhone screens keep 72 pt of bottom margin so the last card clears the tab and timer bars._
+The Mac window title is hidden, and iPhone screens keep 72 pt of bottom margin so the last card clears the tab and timer bars.
