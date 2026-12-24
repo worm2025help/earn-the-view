@@ -7,15 +7,23 @@ test)
   eval "$(python3 Tools/pick_sims.py)"
   echo "iOS sim: $IOS_NAME" > shots/log.txt
   P=$(xcrun simctl create etv-phone "$IOS_DT" "$IOS_RT") && xcrun simctl boot "$P"
-  xcrun simctl bootstatus "$P" -b >/dev/null 2>&1
   xcodebuild -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destination "platform=iOS Simulator,id=$P" \
     -derivedDataPath "$RUNNER_TEMP/dd/ios" -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO \
-    -only-testing:iOSUITests test > shots/test.log 2>&1
-  code=$?
-  echo "test exit $code" | tee -a shots/log.txt
-  cp /tmp/probe-shots/*.png shots/ 2>/dev/null
-  grep -E '^ *PROBE|error:|warning: .*PhoneRootView' shots/test.log | tee shots/probe.txt
-  exit $code
+    build > shots/test.log 2>&1 || { grep -E 'error:' shots/test.log | tee shots/probe.txt; exit 1; }
+  grep -E 'warning: .*PhoneRootView' shots/test.log > shots/probe.txt
+  xcrun simctl bootstatus "$P" -b >/dev/null 2>&1
+  xcrun simctl install "$P" "$RUNNER_TEMP/dd/ios/Build/Products/Debug-iphonesimulator/EarnTheView.app"
+  BID=com.example.earntheview
+  ARGS=(-ETVDemo YES -ETVDate 2026-12-21 -ETVTab back)
+  look() { xcrun simctl ui "$P" appearance "$1" >> shots/log.txt 2>&1; }
+  snap() { sleep 8; xcrun simctl io "$P" screenshot "shots/$1.png" >> shots/log.txt 2>&1; }
+  launch() { xcrun simctl terminate "$P" $BID >/dev/null 2>&1; xcrun simctl launch "$P" $BID "${ARGS[@]}" >> shots/log.txt 2>&1; }
+  look light; launch; sleep 45
+  launch; snap 1-light
+  look dark; snap 2-switched-dark
+  look light; snap 3-switched-light
+  look dark; launch; snap 4-launched-dark
+  look light; snap 5-switched-light
   ;;
 publish)
   set +e
