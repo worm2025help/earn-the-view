@@ -46,8 +46,7 @@ xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destin
 - GitHub has been short of macOS runners since November 2026: jobs are cancelled after about 15 minutes with "not acquired by Runner". `macos-26-intel` works. Core tests also run on Linux. The `mac-catcher` branch has a Linux job that re-runs a workflow run until a Mac is free.
 
 ## Known issues
-- On screens other than Today, the header line is cut to two lines at normal text sizes, including the bold warning on Back care (`Band` in `Shared/Theme.swift`).
-- In light mode, the status bar text is dark on the green header on the pages under More.
+- In light mode, the back button on the pages under More is a white arrow on pale green, which is hard to see.
 - The Mac Week columns and 12-week grid have been compiled but not seen on screen. The highlight on the current week may show as separate patches.
 - The denser Mac Today screen (3.8) is not built.
 

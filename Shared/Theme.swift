@@ -169,15 +169,13 @@ struct RidgeShape: Shape {
 }
 
 /// The short spruce band at the top of every screen except Today (Today has `TodayHeader`): one line of context, the title,
-/// the screen's sentence clamped to two lines (tap to read it all), and the ridge along the bottom edge. No sun: on Today the
+/// the screen's whole sentence, and the ridge along the bottom edge. No sun: on Today the
 /// sun is the progress readout, here it would only decorate. `trailing` holds a 44 pt stepper (Week, Check-in).
 struct Band<Trailing: View>: View {
     @Environment(\.screenID) private var screenID
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.dynamicTypeSize) private var typeSize
     let header: ScreenHeader
     @ViewBuilder var trailing: () -> Trailing
-    @State private var lineOpen = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.xs) {
@@ -199,15 +197,8 @@ struct Band<Trailing: View>: View {
                 Text(attributed(header.lineHTML.withoutDots, boldColor: Theme.bandBold))
                     .etv(.callout)
                     .foregroundColor(Theme.bandText)
-                    .lineLimit(lineOpen || typeSize.isAccessibilitySize ? nil : 2)
-                    .expandFade(lineOpen)
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: 560, alignment: .leading)
-                    .contentShape(Rectangle())
-                    .onTapGesture { withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { lineOpen.toggle() } }
-                    .accessibilityAddTraits(.isButton)
-                    .accessibilityValue(lineOpen ? "expanded" : "collapsed")
-                    .accessibilityHint("Shows the whole sentence")
             }
         }
         .padding(.horizontal, Space.margin).padding(.top, Space.s).padding(.bottom, 40)

@@ -16,7 +16,7 @@ jobs:
   shots:
     # Only when the head commit message contains [shots] (or when started by hand).
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[shots]')
-    runs-on: ${{ vars.MAC_RUNNER || 'macos-15-intel' }}
+    runs-on: ${{ vars.MAC_RUNNER || 'macos-26-intel' }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4

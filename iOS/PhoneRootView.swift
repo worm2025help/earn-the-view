@@ -116,7 +116,34 @@ struct PhoneRootView: View {
                 SectionView(section: s)
                     .navigationBarTitleDisplayMode(.inline)
                     .spruceNavBar()
+                    .background(DarkBar().frame(width: 0, height: 0).accessibilityHidden(true))
             }
+        }
+    }
+}
+
+/// Pushed pages only: in light mode they got dark status-bar text and a pale back button despite `spruceNavBar`,
+/// so tell the UIKit bar itself that it is dark.
+private struct DarkBar: UIViewControllerRepresentable {
+    func makeUIViewController(context: Context) -> Controller { Controller() }
+    func updateUIViewController(_ controller: Controller, context: Context) {}
+
+    final class Controller: UIViewController {
+        override func viewWillAppear(_ animated: Bool) {
+            super.viewWillAppear(animated)
+            darken()
+        }
+
+        override func viewDidAppear(_ animated: Bool) {
+            super.viewDidAppear(animated)
+            darken()
+        }
+
+        private func darken() {
+            guard let navigation = navigationController else { return }
+            navigation.navigationBar.barStyle = .black
+            navigation.navigationBar.overrideUserInterfaceStyle = .dark
+            navigation.setNeedsStatusBarAppearanceUpdate()
         }
     }
 }
