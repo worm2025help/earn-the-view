@@ -1,0 +1,54 @@
+# Screenshots for 31b2adf68b37bff8317effd260b12ebfc8cb8941
+
+Simulators: iPhone 16 Pro / iOS 26.5; Apple Watch Series 10 (46mm) / watchOS 26.5
+
+- iphone-ax3-back.png
+- iphone-ax3-checkin.png
+- iphone-ax3-guide.png
+- iphone-ax3-gym.png
+- iphone-ax3-more.png
+- iphone-ax3-plan.png
+- iphone-ax3-setup.png
+- iphone-ax3-timer-dark.png
+- iphone-ax3-today.png
+- iphone-ax3-trends.png
+- iphone-ax3-week.png
+- iphone-ax3-why.png
+- iphone-back-dark.png
+- iphone-back-light.png
+- iphone-checkin-hist-dark.png
+- iphone-checkin-hist-light.png
+- iphone-checkin-light.png
+- iphone-done-dark.png
+- iphone-done-light.png
+- iphone-expiry-light.png
+- iphone-gifsheet-light.png
+- iphone-guide-dark.png
+- iphone-guide-light.png
+- iphone-gym-dark.png
+- iphone-gym-light.png
+- iphone-more-light.png
+- iphone-onboarding-dark.png
+- iphone-onboarding-light.png
+- iphone-plan-hist-dark.png
+- iphone-plan-hist-light.png
+- iphone-plan-light.png
+- iphone-setup-dark.png
+- iphone-setup-light.png
+- iphone-timer-dark.png
+- iphone-timer-light.png
+- iphone-today-dark.png
+- iphone-today-light.png
+- iphone-trends-dark.png
+- iphone-trends-light.png
+- iphone-week-dark.png
+- iphone-week-hist-light.png
+- iphone-week-light.png
+- iphone-why-light.png
+- watch-ax3-session.png
+- watch-ax3-timer.png
+- watch-ax3-today.png
+- watch-now.png
+- watch-session.png
+- watch-timer.png
+- watch-today.png
