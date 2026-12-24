@@ -1,0 +1,95 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "CF847B98-41B6-459D-A0E6-ECFA6379F262",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "B3199DD8-5DCB-47E4-9A94-F63A0C968948",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.49.45 AM",
+        "timestamp" : 1798094985.453
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "CF847B98-41B6-459D-A0E6-ECFA6379F262",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "2CD88981-E89C-458E-A5D4-C70BC36FBCE5",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.49.17 AM",
+        "timestamp" : 1798094957.565
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "CF847B98-41B6-459D-A0E6-ECFA6379F262",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "01C1643D-5668-4B4E-BE8C-6955FF88CE7F",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.48.56 AM",
+        "timestamp" : 1798094936.896
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "CF847B98-41B6-459D-A0E6-ECFA6379F262",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "C954E686-FE9E-4C50-BD82-24E749F7134F",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.48.41 AM",
+        "timestamp" : 1798094921.372
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "CF847B98-41B6-459D-A0E6-ECFA6379F262",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "1A8F9EDD-2C41-486F-92AA-6EF7FB3D3A98.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"Week\" Button`_0_B0C801A8-B61A-4136-B433-B6FB7CA1BC26.txt",
+        "timestamp" : 1798094857.547
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "CF847B98-41B6-459D-A0E6-ECFA6379F262",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "1517AF8E-0CCD-4268-932C-AA5490AA1366.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"screen-today\" Any`_0_D60DAC34-C8E4-4065-ADE0-999181FDF2DB.txt",
+        "timestamp" : 1798094844.857
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "CF847B98-41B6-459D-A0E6-ECFA6379F262",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "347357C2-A74B-4C8C-8ECC-92C3C1984B12.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-24 at 06.44.57 AM.mp4",
+        "timestamp" : 1798094697.016
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testEveryTabAndMoreOpens()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testEveryTabAndMoreOpens"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "CF847B98-41B6-459D-A0E6-ECFA6379F262",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "6F8119B3-1A76-4D4A-8136-82617641F551.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"screen-today\" Any`_0_48F7B85B-270B-4520-8677-1495237306FB.txt",
+        "timestamp" : 1798095402.748
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "CF847B98-41B6-459D-A0E6-ECFA6379F262",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "9DDD25C6-BDEE-4593-A3F7-B618778EC93A.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-24 at 06.51.46 AM.mp4",
+        "timestamp" : 1798095106.745
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testSafetyPages()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testSafetyPages"
+  }
+]

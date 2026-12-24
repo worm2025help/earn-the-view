@@ -1,0 +1,5 @@
+Query chain:
+ →Find: Target Application 'com.example.earntheview'
+  ↪︎Find: Descendants matching type Any
+    ↪︎Find: Elements matching predicate '"screen-today" IN identifiers'
+      ↪︎Find: First Match
