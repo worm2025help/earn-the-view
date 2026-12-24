@@ -201,6 +201,7 @@ private func inPlanOrder(_ ids: [String]) -> [String] {
 struct TodayHeader: View {
     @Environment(\.screenID) private var screenID        // the UI tests find the title as `screen-today` and the kicker as `band-kicker`
     @Environment(\.dynamicTypeSize) private var typeSize
+    @Environment(\.compactRows) private var compactRows
     let screen: TodayScreen
     let previous: () -> Void
     let today: () -> Void
@@ -231,10 +232,10 @@ struct TodayHeader: View {
                 .accessibilityIdentifier("today-count")
             }
         }
-        .padding(.horizontal, Space.margin).padding(.top, Space.s).padding(.bottom, 64)
+        .padding(.horizontal, Space.margin).padding(.top, Space.s).padding(.bottom, compactRows ? 44 : 64)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(alignment: .bottom) {
-            RidgeProgress(fraction: screen.fraction).frame(height: 56).accessibilityHidden(true)
+            RidgeProgress(fraction: screen.fraction).frame(height: compactRows ? 40 : 56).accessibilityHidden(true)
         }
         .background(Color.etv.spruce.ignoresSafeArea(edges: .top))
         .accessibilityElement(children: .contain)

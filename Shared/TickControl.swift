@@ -7,8 +7,15 @@ struct TickControl: View {
     let isOn: Bool
     let label: String
     var identifier: String? = nil
+    /// Mac rows: drawn 28 pt with a 36 pt hit area (a pointer, not a thumb).
+    var compact = false
     let action: () -> Void
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var hovering = false
+
+    private var drawn: CGFloat { compact ? 28 : Tap.tickDrawn }
+    private var hit: CGFloat { compact ? 36 : Tap.tick }
+    private var radius: CGFloat { compact ? 8 : Radius.tick }
 
     var body: some View {
         Button {
@@ -16,22 +23,26 @@ struct TickControl: View {
             action()
         } label: {
             ZStack {
-                RoundedRectangle(cornerRadius: Radius.tick, style: .continuous)
+                RoundedRectangle(cornerRadius: radius, style: .continuous)
                     .fill(isOn ? Color.etv.success : Color.clear)
-                RoundedRectangle(cornerRadius: Radius.tick, style: .continuous)
-                    .strokeBorder(isOn ? Color.etv.success : Color.etv.tickRing, lineWidth: 2.5)
+                RoundedRectangle(cornerRadius: radius, style: .continuous)
+                    .strokeBorder(isOn ? Color.etv.success : (hovering ? Color.etv.accent : Color.etv.tickRing), lineWidth: compact ? 2 : 2.5)
                 Image(systemName: "checkmark")
-                    .font(.system(size: 22, weight: .heavy))
+                    .font(.system(size: compact ? 14 : 22, weight: .heavy))
                     .foregroundColor(Color.etv.onSuccess)
                     .scaleEffect(isOn ? 1 : 0.4)
                     .opacity(isOn ? 1 : 0)
             }
-            .frame(width: Tap.tickDrawn, height: Tap.tickDrawn)
-            .frame(width: Tap.tick, height: Tap.tick)
+            .frame(width: drawn, height: drawn)
+            .frame(width: hit, height: hit)
             .contentShape(Rectangle())
             .animation(Motion.resolved(Motion.tick, reduceMotion: reduceMotion), value: isOn)
         }
         .buttonStyle(TickPressStyle(reduceMotion: reduceMotion))
+        #if os(macOS)
+        .onHover { hovering = $0 }
+        .modifier(MacRowStates(radius: radius, hoverFill: false))
+        #endif
         .accessibilityIdentifier(identifier ?? "tick-" + label)
         .accessibilityLabel(label)
         .accessibilityValue(isOn ? "done" : "not done")

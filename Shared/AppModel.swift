@@ -35,6 +35,8 @@ final class AppModel: ObservableObject {
 
     @Published var section: NavSection = .today
     @Published var enlarged: GIFRef?
+    /// Mac, wide window: the row picked on Today, shown in the Now panel (nil = the next unticked item).
+    @Published var selectedKey: String?
     @Published var errorText: String?
 
     private var ticker: Timer?

@@ -1,7 +1,8 @@
 import SwiftUI
 import EarnTheViewCore
 
-/// The third column of the Today screen on a wide window: the next unticked item with its big demo, cue, steps and the running timer.
+/// The third column of the Today screen on a wide window: the picked row, or the next unticked item,
+/// with its big demo, cue, steps, why and the running timer.
 @MainActor
 struct NowPanel: View {
     @EnvironmentObject var model: AppModel
@@ -9,7 +10,7 @@ struct NowPanel: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.m) {
-                if let n = model.nextItem {
+                if let n = model.selectedItem ?? model.nextItem {
                     content(n)
                 } else {
                     Text(model.nowItems.isEmpty ? "Nothing planned for this day." : "Everything on this day is ticked. Nice work.")
@@ -29,7 +30,13 @@ struct NowPanel: View {
     private func content(_ n: NowItem) -> some View {
         let item = n.item
         let gifs = GIFLibrary.available(item.demos ?? [])
-        Text("Up next").etv(.subhead).foregroundColor(Color.etv.textSecondary)
+        HStack {
+            Text(model.selectedItem == nil ? "Up next" : "Selected").etv(.subhead).foregroundColor(Color.etv.textSecondary)
+            Spacer(minLength: Space.s)
+            if model.selectedItem != nil {
+                Button("Show up next") { model.selectedKey = nil }.accessibilityIdentifier("now-clear")
+            }
+        }
         HStack(alignment: .firstTextBaseline, spacing: Space.s) {
             if let lab = item.label, !lab.isEmpty { Text(lab).etv(.title2).foregroundColor(Color.etv.accent) }
             Text(item.name).etv(.title2).foregroundColor(Color.etv.textPrimary).fixedSize(horizontal: false, vertical: true)
@@ -46,23 +53,9 @@ struct NowPanel: View {
                 .clipShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
         }
         if let cue = item.cue, !cue.isEmpty { RichText(cue, style: .callout, color: Color.etv.textSecondary) }
-        if let steps = item.steps, !steps.isEmpty {
-            VStack(alignment: .leading, spacing: Space.s) {
-                ForEach(Array(steps.enumerated()), id: \.offset) { i, s in
-                    HStack(alignment: .firstTextBaseline, spacing: Space.s) {
-                        Text("\(i + 1).").etv(.subhead).foregroundColor(Color.etv.textSecondary).frame(minWidth: 22, alignment: .trailing)
-                        RichText(s.text, style: .callout)
-                    }
-                }
-            }
-        }
-        if let demos = item.demos, !demos.isEmpty { DemoLinks(ids: unique(demos)) }
+        if let link = item.link, let url = URL(string: link) { Link(item.name, destination: url).foregroundColor(Color.etv.accent) }
+        ItemDetails(item: item, gifs: gifs)
     }
-}
-
-private func unique(_ ids: [String]) -> [String] {
-    var seen = Set<String>()
-    return ids.filter { seen.insert($0).inserted }
 }
 
 /// The running timer, as digits and a phase line (the dock below the window has the buttons).

@@ -38,9 +38,11 @@ struct MacCommands: Commands {
 
         CommandMenu("Session") {
             Button("Tick Next Item") { model.tickNext() }.keyboardShortcut(.return, modifiers: .command)
-            Button("Weight Up") { model.bumpWeight(up: true) }.keyboardShortcut(.upArrow, modifiers: [.command, .control])
-            Button("Weight Down") { model.bumpWeight(up: false) }.keyboardShortcut(.downArrow, modifiers: [.command, .control])
-            Button("Felt Easy") { model.toggleFeltEasy() }.keyboardShortcut("e", modifiers: .command)
+            Button("Select Next Item") { model.moveSelection(by: 1) }.keyboardShortcut(.downArrow, modifiers: [.command, .option])
+            Button("Select Previous Item") { model.moveSelection(by: -1) }.keyboardShortcut(.upArrow, modifiers: [.command, .option])
+            Button("Weight Up") { model.bumpWeight(up: true, picked: model.selectedItem) }.keyboardShortcut(.upArrow, modifiers: [.command, .control])
+            Button("Weight Down") { model.bumpWeight(up: false, picked: model.selectedItem) }.keyboardShortcut(.downArrow, modifiers: [.command, .control])
+            Button("Felt Easy") { model.toggleFeltEasy(picked: model.selectedItem) }.keyboardShortcut("e", modifiers: .command)
             Divider()
             Button("Start Rest") { model.startRest() }.keyboardShortcut("r", modifiers: .command)
             Button("Pause or Resume Timer") { model.togglePause() }.keyboardShortcut("p", modifiers: [.command, .shift])

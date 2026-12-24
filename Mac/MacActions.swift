@@ -22,6 +22,9 @@ extension AppModel {
         return nowItems.first { !doc.isTicked($0.key) }
     }
 
+    /// The row picked on Today, if any.
+    var selectedItem: NowItem? { nowItems.first { $0.key == selectedKey } }
+
     var autoRestOn: Bool { (UserDefaults.standard.object(forKey: "etv.autoRest") as? Bool) ?? true }
 
     /// Ticks the next item (and starts the rest after the second lift of a pair, like a tap on the tick does).
@@ -33,16 +36,17 @@ extension AppModel {
         if startsRest { startTimer(TimerSpec.rest(day: day)) }
     }
 
-    /// The lift the keyboard acts on: the next item that has a weight box, else the last one of the day.
-    private var liftTarget: PlanItem? {
+    /// The lift the keyboard acts on: `picked` if it is a lift, else the next item that has a weight box, else the last one of the day.
+    private func liftTarget(_ picked: NowItem?) -> PlanItem? {
+        if let p = picked, p.item.lift != nil { return p.item }
         if let n = nextItem, n.item.lift != nil { return n.item }
         let doc = data.dayDoc(viewing)
         return nowItems.first { $0.item.lift != nil && !doc.isTicked($0.key) }?.item ?? nowItems.last { $0.item.lift != nil }?.item
     }
 
     /// Weight up or down by one step (5 lb or 2.5 kg), the same arithmetic as the stepper.
-    func bumpWeight(up: Bool) {
-        guard let lift = liftTarget?.lift else { return }
+    func bumpWeight(up: Bool, picked: NowItem? = nil) {
+        guard let lift = liftTarget(picked)?.lift else { return }
         let hint = engine.liftHint(lift, on: viewing)
         let step: Double = hint.unit == "kg" ? 2.5 : 5
         let typed = Double(hint.currentWeightText.replacingOccurrences(of: ",", with: "."))
@@ -51,9 +55,16 @@ extension AppModel {
         act(.setLiftWeight(lift: lift, weight: value, day: viewing))
     }
 
-    func toggleFeltEasy() {
-        guard let lift = liftTarget?.lift else { return }
+    func toggleFeltEasy(picked: NowItem? = nil) {
+        guard let lift = liftTarget(picked)?.lift else { return }
         act(.toggleLiftEasy(lift: lift, day: viewing))
+    }
+
+    /// Moves the picked row up or down the day's list, starting from the next item.
+    func moveSelection(by step: Int) {
+        let keys = nowItems.map(\.key)
+        guard let from = keys.firstIndex(of: selectedKey ?? nextItem?.key ?? keys.first ?? "") else { return }
+        selectedKey = keys[max(0, min(keys.count - 1, from + step))]
     }
 
     func startRest() { startTimer(TimerSpec.rest(day: viewing)) }
