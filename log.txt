@@ -1,0 +1,19 @@
+iOS sim: iPhone 16 Pro / iOS 26.5
+com.example.earntheview: 19432
+com.example.earntheview: 21460
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: F5D6B75F-9CA1-4D37-9E2B-68EF79C6C98D (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/1-light.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: F5D6B75F-9CA1-4D37-9E2B-68EF79C6C98D (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/2-switched-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: F5D6B75F-9CA1-4D37-9E2B-68EF79C6C98D (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/3-switched-light.png
+com.example.earntheview: 23184
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: F5D6B75F-9CA1-4D37-9E2B-68EF79C6C98D (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/4-launched-dark.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: F5D6B75F-9CA1-4D37-9E2B-68EF79C6C98D (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/earn-the-view/earn-the-view/shots/5-switched-light.png
