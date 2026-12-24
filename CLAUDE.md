@@ -38,7 +38,8 @@ xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destin
   - Triage bug fixes.
   - Round 2: still thumbnails and lazy rows on Videos, Watch layout, large text and timer fixes, tomorrow and last-synced lines on the Watch, trend week labels, safety chips that jump to their check, Mac Week columns and 12-week grid.
 - Deferred:
-  - The Mac and iPhone UI tests have not been run on the merged code. Run them on an Apple-silicon runner or on the owner's Mac.
+  - The Mac UI tests have not been run on the merged code; they need an Apple-silicon runner. For the iPhone UI tests, see Known issues.
+  - The dark back arrow (iOS 26, light mode) has been checked only on the iOS 26.5 simulator.
   - The fix for the Mac opening no window on relaunch is unverified.
   - The Live Activity, complication and haptics have not been checked on a device.
   - The Reduce Motion fade has not been seen on screen.
@@ -46,7 +47,7 @@ xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destin
 - GitHub has been short of macOS runners since November 2026: jobs are cancelled after about 15 minutes with "not acquired by Runner". `macos-26-intel` works. Core tests also run on Linux. The `mac-catcher` branch has a Linux job that re-runs a workflow run until a Mac is free.
 
 ## Known issues
-- In light mode, the back button on the pages under More is a white arrow on pale green, which is hard to see.
+- The iPhone UI tests stall on `macos-26-intel`: 1 of 6 passed and 5 timed out waiting for the app to go idle. No check found wrong behaviour. Whether the app really freezes or the runner is too slow is not known yet.
 - The Mac Week columns and 12-week grid have been compiled but not seen on screen. The highlight on the current week may show as separate patches.
 - The denser Mac Today screen (3.8) is not built.
 
