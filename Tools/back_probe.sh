@@ -28,6 +28,6 @@ publish)
   git config user.email "noreply@example.com"
   git add -A
   git commit -q -m "Back button check for $GITHUB_SHA"
-  git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git" ci-shots:ci-shots-r5-back-probe
+  for i in 1 2 3 4 5 6; do git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/$GITHUB_REPOSITORY.git" ci-shots:ci-shots-r5-back-probe && break; sleep 20; done
   ;;
 esac
