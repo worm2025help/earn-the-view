@@ -117,6 +117,7 @@ struct PhoneRootView: View {
                     .navigationBarTitleDisplayMode(.inline)
                     .spruceNavBar()
                     .background(DarkBar().frame(width: 0, height: 0).accessibilityHidden(true))
+                    .modifier(ProbeBackButton())
             }
         }
     }
@@ -143,7 +144,110 @@ private struct DarkBar: UIViewControllerRepresentable {
             guard let navigation = navigationController else { return }
             navigation.navigationBar.barStyle = .black
             navigation.navigationBar.overrideUserInterfaceStyle = .dark
+            probe(navigation)
             navigation.setNeedsStatusBarAppearanceUpdate()
+        }
+
+        override func viewWillDisappear(_ animated: Bool) {
+            super.viewWillDisappear(animated)
+            if probeVariant == "e" { navigationController?.overrideUserInterfaceStyle = .unspecified }
+        }
+
+        private func probe(_ navigation: UINavigationController) {
+            let light = (view.window?.traitCollection.userInterfaceStyle ?? UIScreen.main.traitCollection.userInterfaceStyle) != .dark
+            let spruce = UIColor(Theme.spruce)
+            switch probeVariant {
+            case "b":
+                let stack = navigation.viewControllers
+                guard stack.count > 1 else { return }
+                let previous = stack[stack.count - 2].navigationItem
+                let item = previous.backBarButtonItem ?? UIBarButtonItem(title: "Back", style: .plain, target: nil, action: nil)
+                if #available(iOS 26.0, *) { item.hidesSharedBackground = true }
+                previous.backBarButtonItem = item
+                previous.backButtonDisplayMode = .minimal
+            case "c":
+                guard light, let image = UIImage(systemName: "chevron.backward")?.withTintColor(spruce, renderingMode: .alwaysOriginal),
+                      let top = navigation.topViewController else { return }
+                let bar = navigation.navigationBar
+                let appearance = UINavigationBarAppearance(barAppearance: top.navigationItem.standardAppearance ?? bar.standardAppearance)
+                appearance.setBackIndicatorImage(image, transitionMaskImage: image)
+                top.navigationItem.standardAppearance = appearance
+                top.navigationItem.scrollEdgeAppearance = appearance
+                top.navigationItem.compactAppearance = appearance
+                bar.standardAppearance = appearance
+                bar.scrollEdgeAppearance = appearance
+            case "d":
+                if light { navigation.navigationBar.tintColor = spruce }
+            case "e":
+                let style: UIUserInterfaceStyle = light ? .light : .dark
+                for child in navigation.viewControllers { child.overrideUserInterfaceStyle = style }
+                navigation.overrideUserInterfaceStyle = .dark
+            default:
+                break
+            }
+        }
+    }
+}
+
+private var probeVariant: String { UserDefaults.standard.string(forKey: "ETVBack") ?? "a" }
+
+/// f: our own back button on the spruce bar, without the system's glass circle.
+private struct ProbeBackButton: ViewModifier {
+    @Environment(\.dismiss) private var dismiss
+
+    func body(content: Self.Content) -> some View {
+        if probeVariant != "f" {
+            content
+        } else if #available(iOS 26.0, *) {
+            content
+                .navigationBarBackButtonHidden(true)
+                .toolbar {
+                    ToolbarItem(placement: .navigationBarLeading) { button }
+                        .sharedBackgroundVisibility(.hidden)
+                }
+                .background(SwipeBack().frame(width: 0, height: 0).accessibilityHidden(true))
+        } else {
+            content
+                .navigationBarBackButtonHidden(true)
+                .toolbar { ToolbarItem(placement: .navigationBarLeading) { button } }
+                .background(SwipeBack().frame(width: 0, height: 0).accessibilityHidden(true))
+        }
+    }
+
+    private var button: some View {
+        Button { dismiss() } label: {
+            Image(systemName: "chevron.backward")
+                .font(.system(size: 20, weight: .semibold))
+                .foregroundColor(.white)
+                .frame(width: 44, height: 44)
+                .contentShape(Rectangle())
+        }
+        .accessibilityLabel("Back")
+    }
+}
+
+/// Hiding the system back button also turns off the edge swipe; this turns it on again.
+private struct SwipeBack: UIViewControllerRepresentable {
+    func makeUIViewController(context: Context) -> Controller { Controller() }
+    func updateUIViewController(_ controller: Controller, context: Context) {}
+
+    final class Controller: UIViewController, UIGestureRecognizerDelegate {
+        private weak var previous: UIGestureRecognizerDelegate?
+
+        override func viewDidAppear(_ animated: Bool) {
+            super.viewDidAppear(animated)
+            guard let gesture = navigationController?.interactivePopGestureRecognizer else { return }
+            previous = gesture.delegate
+            gesture.delegate = self
+        }
+
+        override func viewWillDisappear(_ animated: Bool) {
+            super.viewWillDisappear(animated)
+            navigationController?.interactivePopGestureRecognizer?.delegate = previous
+        }
+
+        func gestureRecognizerShouldBegin(_ gestureRecognizer: UIGestureRecognizer) -> Bool {
+            (navigationController?.viewControllers.count ?? 0) > 1
         }
     }
 }

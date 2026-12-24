@@ -1,0 +1,40 @@
+name: probe
+
+on:
+  push:
+    branches: [r5-back-probe]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: macos-26-intel
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select newest Xcode
+        run: |
+          X=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          sudo xcode-select -s "$X/Contents/Developer"
+          xcodebuild -version
+
+      - name: Build once, take the screenshots
+        run: Tools/back_probe.sh shots
+
+      - name: Publish screenshots
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: Tools/back_probe.sh publish
+
+      - name: Back label, size, tap and swipe
+        timeout-minutes: 14
+        run: Tools/back_probe.sh test
+
+      - name: Publish again
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: Tools/back_probe.sh publish
