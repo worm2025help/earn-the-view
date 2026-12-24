@@ -122,13 +122,22 @@ struct PhoneRootView: View {
     }
 }
 
-/// Pushed pages only: in light mode they got dark status-bar text and a pale back button despite `spruceNavBar`,
-/// so tell the UIKit bar itself that it is dark.
+/// Pushed pages only: in light mode they got dark status-bar text despite `spruceNavBar`, so tell the UIKit bar itself
+/// that it is dark. iOS 26 still draws the back button's glass pale in light mode, so there the arrow is made dark.
 private struct DarkBar: UIViewControllerRepresentable {
     func makeUIViewController(context: Context) -> Controller { Controller() }
     func updateUIViewController(_ controller: Controller, context: Context) {}
 
     final class Controller: UIViewController {
+        override func viewDidLoad() {
+            super.viewDidLoad()
+            if #available(iOS 17.0, *) {
+                registerForTraitChanges([UITraitUserInterfaceStyle.self]) { (controller: Controller, _: UITraitCollection) in
+                    controller.darken()
+                }
+            }
+        }
+
         override func viewWillAppear(_ animated: Bool) {
             super.viewWillAppear(animated)
             darken()
@@ -143,7 +152,25 @@ private struct DarkBar: UIViewControllerRepresentable {
             guard let navigation = navigationController else { return }
             navigation.navigationBar.barStyle = .black
             navigation.navigationBar.overrideUserInterfaceStyle = .dark
+            if #available(iOS 26.0, *) { colorBackArrow(navigation) }
             navigation.setNeedsStatusBarAppearanceUpdate()
+        }
+
+        /// A spruce arrow on the pale circle in light mode; the system's own light arrow in dark mode.
+        /// Earlier iOS has no circle, so a spruce arrow would vanish into the bar there.
+        private func colorBackArrow(_ navigation: UINavigationController) {
+            guard let top = navigation.topViewController else { return }
+            // This controller's traits, not the bar's: the bar is forced dark above.
+            let arrow = traitCollection.userInterfaceStyle == .dark ? nil : UIImage(systemName: "chevron.backward")?
+                .withTintColor(UIColor(Theme.spruce), renderingMode: .alwaysOriginal)
+            let bar = navigation.navigationBar
+            let appearance = UINavigationBarAppearance(barAppearance: top.navigationItem.standardAppearance ?? bar.standardAppearance)
+            appearance.setBackIndicatorImage(arrow, transitionMaskImage: arrow)
+            top.navigationItem.standardAppearance = appearance
+            top.navigationItem.scrollEdgeAppearance = appearance
+            top.navigationItem.compactAppearance = appearance
+            bar.standardAppearance = appearance
+            bar.scrollEdgeAppearance = appearance
         }
     }
 }
