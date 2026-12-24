@@ -65,8 +65,9 @@ jobs:
           set -o pipefail
           eval "$(python3 Tools/pick_sims.py)"
           echo "iOS sim: $IOS_NAME"
+          SIM=$(xcrun simctl create etv-ui "$IOS_DT" "$IOS_RT")      # not every image has this model ready-made
           xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" \
-            -destination "platform=iOS Simulator,name=${IOS_NAME%% /*}" -only-testing:iOSUITests \
+            -destination "platform=iOS Simulator,id=$SIM" -only-testing:iOSUITests \
             -resultBundlePath "$RUNNER_TEMP/ios.xcresult" -derivedDataPath "$RUNNER_TEMP/dd/iosui" \
             -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO \
             2>&1 | tee ui-out/xcodebuild-ios.log
