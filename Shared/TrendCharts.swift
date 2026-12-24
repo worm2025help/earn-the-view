@@ -120,6 +120,8 @@ struct TrendCard: View {
             }
             chart
                 .frame(height: chartHeight(typeSize))
+                // the "retest" tags sit above the plot; with no change line there, they would run into the score
+                .padding(.top, trend.changeText.isEmpty && !typeSize.isAccessibilitySize ? Space.l : 0)
                 .accessibilityChartDescriptor(RatingChartDescriptor(trend: trend, lastWeek: lastWeek))
             if trend.points.isEmpty {
                 Text("Nothing rated yet. Rate it in the check-in and the dot lands here.").etv(.caption).foregroundColor(Color.etv.textSecondary)
@@ -356,7 +358,7 @@ struct RunChart: View {
         .chartXScale(domain: 0...44)       // room for the label after the longest bar (30 min)
         .chartXAxis(.hidden)
         .chartYAxis {
-            AxisMarks { v in
+            AxisMarks(preset: .extended, position: .leading) { v in       // beside the bars; the default draws the labels over them
                 AxisValueLabel {
                     if let s = v.as(String.self) { Text(s).etv(.caption).foregroundColor(Color.etv.textSecondary) }
                 }

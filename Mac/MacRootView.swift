@@ -38,11 +38,14 @@ struct MacRootView: View {
         } detail: {
             GeometryReader { g in
                 HStack(spacing: 0) {
-                    SectionView(section: model.section).frame(maxWidth: .infinity)
+                    let wide = model.section == .today && g.size.width >= 780
+                    SectionView(section: model.section).frame(maxWidth: .infinity).environment(\.compactRows, wide)
                     // the Now panel needs a wide window (1000 pt: sidebar 210 plus 790 here)
-                    if model.section == .today && g.size.width >= 780 {
+                    if wide {
                         Divider()
                         NowPanel().frame(width: 340)
+                            .onChange(of: model.viewing) { _ in model.selectedKey = nil }
+                            .onDisappear { model.selectedKey = nil }
                     }
                 }
             }

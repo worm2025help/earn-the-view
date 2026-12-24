@@ -8,7 +8,8 @@ struct EarnTheViewApp: App {
     init() {
         _ = Fonts.registered
         #if os(macOS)
-        UserDefaults.standard.register(defaults: ["NSQuitAlwaysKeepsWindows": false])   // never reopen with a stale or empty window set
+        // never reopen with a stale or empty window set; saved for this app, because a registered default loses to the system-wide setting
+        UserDefaults.standard.set(false, forKey: "NSQuitAlwaysKeepsWindows")
         #endif
     }      // register Barlow before the first view is drawn
 

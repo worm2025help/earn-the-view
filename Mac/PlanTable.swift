@@ -24,6 +24,15 @@ struct MacPlanTable: View {
                 row(r, longest: bar.label)
             }
         }
+        // one band across the whole row: a background on the `GridRow` would be drawn cell by cell, with gaps
+        .backgroundPreferenceValue(NowCells.self) { cells in
+            GeometryReader { g in
+                let row = cells.map { g[$0] }.reduce(CGRect.null) { $0.union($1) }
+                if !row.isNull {
+                    Theme.todayRow.frame(width: g.size.width, height: row.height).offset(y: row.minY)
+                }
+            }
+        }
     }
 
     private func row(_ r: PlanEngine.PlanTableRow, longest: String) -> some View {
@@ -34,7 +43,7 @@ struct MacPlanTable: View {
         if r.isCurrent { status.append("now") }
         if p.isEasy { status.append("easy") }
         return GridRow {
-            cell(r.weekText)
+            cell(r.weekText.withoutDots)
             cell(r.lifts)
             cell("\(r.thursday) hard / \(plainNumber(Double(p.thursday.restSeconds) / 60)) min rest")
             cell(r.run)
@@ -46,10 +55,16 @@ struct MacPlanTable: View {
         }
         .font(Fonts.body(14, r.isCurrent ? .bold : .regular))
         .padding(.vertical, 7)
-        .background(r.isCurrent ? Theme.todayRow : Color.clear)
+        .anchorPreference(key: NowCells.self, value: .bounds) { r.isCurrent ? [$0] : [] }
     }
 
     private func cell(_ text: String) -> some View {
         Text(text).fixedSize(horizontal: false, vertical: true)
     }
+}
+
+/// The cells of this week's row.
+private struct NowCells: PreferenceKey {
+    static let defaultValue: [Anchor<CGRect>] = []
+    static func reduce(value: inout [Anchor<CGRect>], nextValue: () -> [Anchor<CGRect>]) { value += nextValue() }
 }

@@ -37,8 +37,10 @@ xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destin
   - Watch fixes.
   - Triage bug fixes.
   - Round 2: still thumbnails and lazy rows on Videos, Watch layout, large text and timer fixes, tomorrow and last-synced lines on the Watch, trend week labels, safety chips that jump to their check, Mac Week columns and 12-week grid.
+  - Dark back arrow fix (iOS 26, light mode).
+  - Denser Mac Today (3.8): compact rows, a picked row shown in the Now panel, hover and focus rings, picked-row shortcuts, chart label fixes.
 - Deferred:
-  - The Mac UI tests have not been run on the merged code; they need an Apple-silicon runner. For the iPhone UI tests, see Known issues.
+  - The Mac UI tests have not been run on the merged code; they need an Apple-silicon runner. Picking rows, hover, focus and shortcuts on the Mac have not been tried by real clicks or keys. For the iPhone UI tests, see Known issues.
   - The dark back arrow (iOS 26, light mode) has been checked only on the iOS 26.5 simulator.
   - The fix for the Mac opening no window on relaunch is unverified.
   - The Live Activity, complication and haptics have not been checked on a device.
@@ -47,9 +49,9 @@ xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destin
 - GitHub has been short of macOS runners since November 2026: jobs are cancelled after about 15 minutes with "not acquired by Runner". `macos-26-intel` works. Core tests also run on Linux. The `mac-catcher` branch has a Linux job that re-runs a workflow run until a Mac is free.
 
 ## Known issues
-- The iPhone UI tests stall on `macos-26-intel`: 1 of 6 passed and 5 timed out waiting for the app to go idle. No check found wrong behaviour. Whether the app really freezes or the runner is too slow is not known yet.
-- The Mac Week columns and 12-week grid have been compiled but not seen on screen. The highlight on the current week may show as separate patches.
-- The denser Mac Today screen (3.8) is not built.
+- The iPhone UI tests stall on `macos-26-intel`: 1 of 6 passed and 5 timed out waiting for the app to go idle. No check found wrong behaviour. The app sat at about 0% CPU while the runner was heavily overloaded, so no app freeze was found; the slow runner is the likely cause, not proven.
+- Mac windows cannot be shown on Intel runners. The Mac screens were checked by drawing them offscreen (`NSHostingView` in a window that is never shown, then `cacheDisplay`); see the throwaway `mac-snap` branch, which must not be merged. These drawings do not show real window chrome or clicks.
+- Mac lift rows are taller than the 52 pt in the spec, because the weight stepper sits under the name. The right-click row menu and hover callouts in `docs/design/07-mac.md` are not built.
 
 ## Next steps
 1. Run both UI test suites on the merged code, on Apple silicon or the owner's Mac, and confirm that the Mac app opens a window on relaunch.

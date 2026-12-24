@@ -22,6 +22,16 @@ struct RichText: View {
     }
 }
 
+private struct CompactRowsKey: EnvironmentKey { static let defaultValue = false }
+
+extension EnvironmentValues {
+    /// The Mac's denser Today: set while the Now panel is beside the list.
+    var compactRows: Bool {
+        get { self[CompactRowsKey.self] }
+        set { self[CompactRowsKey.self] = newValue }
+    }
+}
+
 @MainActor
 struct ItemRow: View {
     @EnvironmentObject var model: AppModel
@@ -32,6 +42,7 @@ struct ItemRow: View {
     let item: PlanItem
     let day: Day
     @State private var expanded = false
+    @Environment(\.compactRows) private var compactRows
 
     private var key: String { session.id + ":" + item.id }
     private var spokenName: String {
@@ -41,6 +52,45 @@ struct ItemRow: View {
     }
 
     var body: some View {
+        if compactRows { compactRow } else { fullRow }
+    }
+
+    /// Mac with the Now panel open: tick, name, dose and controls. Picking the row shows its demo, cue, steps and why in the panel.
+    private var compactRow: some View {
+        let on = model.data.dayDoc(day).isTicked(key)
+        let selected = model.selectedKey == key
+        return VStack(alignment: .leading, spacing: 0) {
+            HStack(alignment: .center, spacing: Space.s) {
+                TickControl(isOn: on, label: spokenName, identifier: "tick-" + key, compact: true) { toggle(on: on) }
+                Button { model.selectedKey = selected ? nil : key } label: {
+                    VStack(alignment: .leading, spacing: 0) {
+                        nameText
+                        RichText(item.dose, style: .subhead, color: Color.etv.accent)
+                    }
+                    .padding(.vertical, Space.xs).padding(.horizontal, Space.s)
+                    .background(RoundedRectangle(cornerRadius: Radius.field, style: .continuous).fill(selected ? Color.etv.accentTint : Color.clear))
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                #if os(macOS)
+                .modifier(MacRowStates(hoverFill: !selected))
+                #endif
+                .help(InlineMarkup.plainText(item.cue ?? ""))
+                .accessibilityIdentifier("more-" + key)
+                .accessibilityLabel(spokenName)
+                .accessibilityHint("Shows the demo, cue and steps beside the list")
+                .accessibilityAddTraits(selected ? .isSelected : [])
+                timerButton(model.engine)
+            }
+            if let lift = item.lift {
+                LiftControls(liftKey: lift, day: day, compact: true).padding(.leading, 52).padding(.bottom, Space.xs)
+            }
+        }
+        .padding(.vertical, Space.xs)
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    @ViewBuilder private var fullRow: some View {
         let engine = model.engine
         let on = model.data.dayDoc(day).isTicked(key)
         let gifs = GIFLibrary.available(item.demos ?? [])
@@ -75,7 +125,7 @@ struct ItemRow: View {
 
             timerButton(engine)
 
-            if expanded { details(gifs: gifs).expandFade(true) }
+            if expanded { ItemDetails(item: item, gifs: gifs).expandFade(true) }
             if hasMore {
                 Button {
                     withAnimation(Motion.resolved(Motion.expand, reduceMotion: reduceMotion)) { expanded.toggle() }
@@ -98,6 +148,21 @@ struct ItemRow: View {
     // MARK: pieces
 
     @ViewBuilder private var nameLine: some View {
+        if let link = item.link, let url = URL(string: link) {
+            nameLayout { Link(destination: url) { Text(item.name).etv(.itemName).foregroundColor(Color.etv.accent) } }
+        } else {
+            nameText
+        }
+    }
+
+    private var nameText: some View {
+        nameLayout {
+            Text(item.name).etv(.itemName).foregroundColor(Color.etv.textPrimary)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
+    private func nameLayout<Name: View>(@ViewBuilder _ name: () -> Name) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: Space.s) {
             if let lab = item.label, !lab.isEmpty {
                 Text(lab).etv(.title3)
@@ -105,12 +170,7 @@ struct ItemRow: View {
                     .padding(.horizontal, Space.s).padding(.vertical, Space.xxs)
                     .background(RoundedRectangle(cornerRadius: Radius.tag, style: .continuous).fill(Color.etv.separator))
             }
-            if let link = item.link, let url = URL(string: link) {
-                Link(destination: url) { Text(item.name).etv(.itemName).foregroundColor(Color.etv.accent) }
-            } else {
-                Text(item.name).etv(.itemName).foregroundColor(Color.etv.textPrimary)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
+            name()
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
@@ -124,8 +184,8 @@ struct ItemRow: View {
                 Label(title, systemImage: "timer")
                     .etv(.subhead)
                     .foregroundColor(phases ? Color.etv.onAccent : Color.etv.accent)
-                    .padding(.horizontal, Space.l)
-                    .frame(minHeight: Tap.minimum)
+                    .padding(.horizontal, compactRows ? Space.m : Space.l)
+                    .frame(minHeight: compactRows ? 28 : Tap.minimum)
                     .background(Capsule().fill(phases ? Color.etv.accent : Color.clear))
                     .overlay(Capsule().strokeBorder(Color.etv.accent, lineWidth: phases ? 0 : 1.5))
                     .contentShape(Capsule())
@@ -136,7 +196,24 @@ struct ItemRow: View {
         }
     }
 
-    @ViewBuilder private func details(gifs: [String]) -> some View {
+    // MARK: the tick
+
+    private func toggle(on: Bool) {
+        // Asked before the tick changes the data: the rest starts only when the second lift of a pair (A2, B2) goes ON.
+        let startsRest = autoRest && model.engine.startsRest(afterTicking: key, on: day)
+        if !on && model.selectedKey == key { model.selectedKey = nil }      // done with it: the Now panel goes back to what is next
+        model.act(.toggleTick(key: key, day: day))      // the core also records last time's weight if the box was empty
+        if startsRest { model.startTimer(TimerSpec.rest(day: day)) }
+    }
+}
+
+/// Everything about an item beyond its cue: more demos, steps, demo links and why. Under the row on the iPhone, in the Now panel on the Mac.
+@MainActor
+struct ItemDetails: View {
+    let item: PlanItem
+    let gifs: [String]
+
+    var body: some View {
         VStack(alignment: .leading, spacing: Space.m) {
             if gifs.count > 1 {
                 FlowLayout(spacing: Space.s) {
@@ -173,15 +250,6 @@ struct ItemRow: View {
         var seen = Set<String>()
         return ids.filter { seen.insert($0).inserted }
     }
-
-    // MARK: the tick
-
-    private func toggle(on: Bool) {
-        // Asked before the tick changes the data: the rest starts only when the second lift of a pair (A2, B2) goes ON.
-        let startsRest = autoRest && model.engine.startsRest(afterTicking: key, on: day)
-        model.act(.toggleTick(key: key, day: day))      // the core also records last time's weight if the box was empty
-        if startsRest { model.startTimer(TimerSpec.rest(day: day)) }
-    }
 }
 
 // MARK: - Lift controls: stepper, tap-to-type, "Felt easy", "Use N lb"
@@ -191,7 +259,11 @@ struct LiftControls: View {
     @EnvironmentObject var model: AppModel
     let liftKey: String
     let day: Day
+    /// Mac rows: a 28 pt stepper with the unit beside the number.
+    var compact = false
     @State private var entering = false
+    private var stepSize: CGFloat { compact ? 28 : Tap.stepper }
+    private var minHeight: CGFloat { compact ? 28 : Tap.minimum }
 
     var body: some View {
         let engine = model.engine
@@ -216,7 +288,7 @@ struct LiftControls: View {
                         .etv(.subhead)
                         .foregroundColor(Color.etv.achievement)
                         .padding(.horizontal, Space.l)
-                        .frame(minHeight: Tap.minimum)
+                        .frame(minHeight: minHeight)
                         .overlay(Capsule().strokeBorder(Color.etv.achievement, lineWidth: 1.5))
                         .contentShape(Capsule())
                 }
@@ -236,11 +308,11 @@ struct LiftControls: View {
                 set(max(0, (current ?? step) - step))
             }
             Button { entering = true } label: {
-                VStack(spacing: 0) {
-                    Text(current.map(plainNumber) ?? "–").etv(.numeralM).foregroundColor(Color.etv.textPrimary)
+                (compact ? AnyLayout(HStackLayout(alignment: .firstTextBaseline, spacing: Space.xs)) : AnyLayout(VStackLayout(spacing: 0))) {
+                    Text(current.map(plainNumber) ?? "–").etv(compact ? .title3 : .numeralM).foregroundColor(Color.etv.textPrimary)
                     Text(unit).etv(.caption).foregroundColor(Color.etv.textSecondary)
                 }
-                .frame(minWidth: 72, minHeight: Tap.stepper)
+                .frame(minWidth: 72, minHeight: stepSize)
                 .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
@@ -269,9 +341,9 @@ struct LiftControls: View {
             Haptics.step()
             action()
         } label: {
-            Image(systemName: symbol).font(.system(size: 18, weight: .bold))
+            Image(systemName: symbol).font(.system(size: compact ? 13 : 18, weight: .bold))
                 .foregroundColor(Color.etv.textPrimary)
-                .frame(width: Tap.stepper, height: Tap.stepper)
+                .frame(width: stepSize, height: stepSize)
                 .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
@@ -285,12 +357,12 @@ struct LiftControls: View {
             model.act(.toggleLiftEasy(lift: liftKey, day: day))
         } label: {
             HStack(spacing: Space.s) {
-                Image(systemName: hint.feltEasyOn ? "checkmark.square.fill" : "square").font(.system(size: 22))
+                Image(systemName: hint.feltEasyOn ? "checkmark.square.fill" : "square").font(.system(size: compact ? 17 : 22))
                     .foregroundColor(hint.feltEasyOn ? Color.etv.achievement : Color.etv.tickRing)
                     .accessibilityHidden(true)
                 Text(hint.chipLabel).etv(.subhead).foregroundColor(Color.etv.textPrimary)
             }
-            .frame(minHeight: Tap.minimum, alignment: .leading)
+            .frame(minHeight: minHeight, alignment: .leading)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
