@@ -120,6 +120,8 @@ struct TrendCard: View {
             }
             chart
                 .frame(height: chartHeight(typeSize))
+                // the "retest" tags sit above the plot; with no change line there, they would run into the score
+                .padding(.top, trend.changeText.isEmpty && !typeSize.isAccessibilitySize ? Space.l : 0)
                 .accessibilityChartDescriptor(RatingChartDescriptor(trend: trend, lastWeek: lastWeek))
             if trend.points.isEmpty {
                 Text("Nothing rated yet. Rate it in the check-in and the dot lands here.").etv(.caption).foregroundColor(Color.etv.textSecondary)
