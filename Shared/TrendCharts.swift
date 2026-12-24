@@ -356,7 +356,7 @@ struct RunChart: View {
         .chartXScale(domain: 0...44)       // room for the label after the longest bar (30 min)
         .chartXAxis(.hidden)
         .chartYAxis {
-            AxisMarks { v in
+            AxisMarks(preset: .extended, position: .leading) { v in       // beside the bars; the default draws the labels over them
                 AxisValueLabel {
                     if let s = v.as(String.self) { Text(s).etv(.caption).foregroundColor(Color.etv.textSecondary) }
                 }

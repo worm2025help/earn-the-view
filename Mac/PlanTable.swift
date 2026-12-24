@@ -43,7 +43,7 @@ struct MacPlanTable: View {
         if r.isCurrent { status.append("now") }
         if p.isEasy { status.append("easy") }
         return GridRow {
-            cell(r.weekText)
+            cell(r.weekText.withoutDots)
             cell(r.lifts)
             cell("\(r.thursday) hard / \(plainNumber(Double(p.thursday.restSeconds) / 60)) min rest")
             cell(r.run)
