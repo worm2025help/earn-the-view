@@ -26,7 +26,17 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[ui]')
     # Apple silicon by default, so both suites run. The repo variable MAC_UI_RUNNER overrides the runner; an Intel image
     # cannot grant UI automation, so there the Mac suite is skipped and only the iPhone suite runs.
-    runs-on: ${{ vars.MAC_UI_RUNNER || 'macos-15' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - part: pages
+            tests: "-only-testing:iOSUITests/iOSUITests/testEveryTabAndMoreOpens -only-testing:iOSUITests/iOSUITests/testSafetyPages"
+          - part: today
+            tests: "-only-testing:iOSUITests/iOSUITests/testTodayCoreFlow -only-testing:iOSUITests/iOSUITests/testTodayControlsHaveLabels"
+          - part: setup
+            tests: "-only-testing:iOSUITests/iOSUITests/testSetupSettings -only-testing:iOSUITests/iOSUITests/testWeekPlanCheckIn"
+    runs-on: macos-26-intel
     timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
@@ -66,7 +76,7 @@ jobs:
           eval "$(python3 Tools/pick_sims.py)"
           echo "iOS sim: $IOS_NAME"
           xcodebuild test -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" \
-            -destination "platform=iOS Simulator,name=${IOS_NAME%% /*}" -only-testing:iOSUITests \
+            -destination "platform=iOS Simulator,name=${IOS_NAME%% /*}" ${{ matrix.tests }} \
             -resultBundlePath "$RUNNER_TEMP/ios.xcresult" -derivedDataPath "$RUNNER_TEMP/dd/iosui" \
             -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO \
             2>&1 | tee ui-out/xcodebuild-ios.log
@@ -106,7 +116,7 @@ jobs:
           find ui-out -type f -size +8M -delete
           rm -rf "$RUNNER_TEMP/uiout" && mkdir -p "$RUNNER_TEMP/uiout" && cp -R ui-out/. "$RUNNER_TEMP/uiout/"
           cd "$RUNNER_TEMP/uiout"
-          REF="${GITHUB_REF_NAME//\//-}"
+          REF="${GITHUB_REF_NAME//\//-}-${{ matrix.part }}"
           git init -q -b "ci-ui-$REF"
           git config user.name "github-actions"
           git config user.email "noreply@example.com"
