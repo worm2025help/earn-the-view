@@ -1,0 +1,7 @@
+Xcode 26.6
+Build version 17F113
+4
+15032385536
+Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
+source ref: head
+sim: iPhone 16 Pro / iOS 26.5

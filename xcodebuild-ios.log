@@ -1,0 +1,183 @@
+104339 Command line invocation:
+104339     /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" -destination "platform=iOS Simulator,id=F4B2B500-006A-4A72-BD07-C369F437E207" -derivedDataPath /Users/runner/work/_temp/dd "-only-testing:iOSUITests/iOSUITests/testEveryTabAndMoreOpens" "-only-testing:iOSUITests/iOSUITests/testTodayCoreFlow" -resultBundlePath /Users/runner/work/_temp/ios.xcresult
+104339 
+104343 Resolve Package Graph
+104401 
+104401 
+104401 Resolved source packages:
+104401   EarnTheViewCore: /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore @ local
+104401 
+104401 Writing result bundle at path:
+104401 	/Users/runner/work/_temp/ios.xcresult
+104401 
+104430 2026-12-24 10:44:30.273074+0000 iOSUITests-Runner[56116:148895] [Default] Running tests...
+104458     t =      nans Interface orientation changed to Portrait
+104458 Test Suite 'Selected tests' started at 2026-12-24 10:44:57.647.
+104458 Test Suite 'iOSUITests.xctest' started at 2026-12-24 10:44:57.648.
+104458 Test Suite 'iOSUITests' started at 2026-12-24 10:44:57.649.
+104459 Test Case '-[iOSUITests.iOSUITests testEveryTabAndMoreOpens]' started.
+104459     t =     0.00s Start Test at 2026-12-24 10:44:57.653
+104508     t =    10.56s Set Up
+104508     t =    10.58s     Open com.example.earntheview
+104508     t =    10.58s         Launch com.example.earntheview
+104512 2026-12-24 10:45:12.230 xcodebuild[54385:144484] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+104512 2026-12-24 10:45:12.230 xcodebuild[54385:144484] [MT] IDELaunchParametersSnapshot: no debugger version
+104524     t =    27.10s             Setting up automation session
+104531     t =    34.00s             Wait for com.example.earntheview to idle
+104551     t =    53.40s     Waiting 30.0s for "screen-today" Any to exist
+104553     t =    54.41s         Checking `Expect predicate `existsNoRetry == 1` for object "screen-today" Any`
+104553     t =    54.41s             Checking existence of `"screen-today" Any`
+104600     t =    63.26s Waiting 8.0s for "Week" Button to exist
+104602     t =    64.27s     Checking `Expect predicate `existsNoRetry == 1` for object "Week" Button`
+104602     t =    64.27s         Checking existence of `"Week" Button`
+104604     t =    66.92s Tap "Week" Button
+104604     t =    66.92s     Wait for com.example.earntheview to idle
+104604     t =    66.93s     Find the "Week" Button
+104606     t =    68.56s     Check for interrupting elements affecting "Week" Button
+104608     t =    70.64s     Synthesize event
+104609     t =    71.31s     Wait for com.example.earntheview to idle
+104615     t =    77.36s Checking existence of `"screen-week" Any`
+104616     t =    79.16s Waiting 8.0s for "12 weeks" Button to exist
+104618     t =    80.19s     Checking `Expect predicate `existsNoRetry == 1` for object "12 weeks" Button`
+104618     t =    80.27s         Checking existence of `"12 weeks" Button`
+104618     t =    81.25s Tap "12 weeks" Button
+104618     t =    81.25s     Wait for com.example.earntheview to idle
+104619     t =    81.25s     Find the "12 weeks" Button
+104619     t =    81.59s     Check for interrupting elements affecting "12 weeks" Button
+104619     t =    81.89s     Synthesize event
+104619     t =    82.23s     Wait for com.example.earntheview to idle
+104633     t =    95.44s Checking existence of `"screen-plan" Any`
+104707     t =   126.52s Checking existence of `"screen-plan" Any` (retry 1)
+104735     t =   157.58s Checking existence of `"screen-plan" Any` (retry 2)
+104814 /Users/runner/work/earn-the-view/earn-the-view/iOSUITests/iOSUITests.swift:65: error: -[iOSUITests.iOSUITests testEveryTabAndMoreOpens] : Failed to get matching snapshots: Timed out while evaluating UI query.
+104814     t =   193.95s Tear Down
+104818 Test Case '-[iOSUITests.iOSUITests testEveryTabAndMoreOpens]' failed (200.446 seconds).
+104818 Test Case '-[iOSUITests.iOSUITests testTodayCoreFlow]' started.
+104818     t =     0.00s Start Test at 2026-12-24 10:48:18.099
+104818     t =     0.03s Set Up
+104818     t =     0.04s     Open com.example.earntheview
+104818     t =     0.04s         Launch com.example.earntheview
+104818     t =     0.04s             Terminate com.example.earntheview:57800
+104821 2026-12-24 10:48:21.121 xcodebuild[54385:144484] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+104821 2026-12-24 10:48:21.121 xcodebuild[54385:144484] [MT] IDELaunchParametersSnapshot: no debugger version
+104821     t =     3.68s             Wait for accessibility to load
+104827     t =     9.57s             Setting up automation session
+104828     t =    10.59s             Wait for com.example.earntheview to idle
+104839     t =    20.57s     Waiting 30.0s for "screen-today" Any to exist
+104839     t =    21.58s         Checking `Expect predicate `existsNoRetry == 1` for object "screen-today" Any`
+104840     t =    21.58s             Checking existence of `"screen-today" Any`
+104859     t =    40.97s Waiting 8.0s for "More" Button to exist
+104901     t =    42.00s     Checking `Expect predicate `existsNoRetry == 1` for object "More" Button`
+104903     t =    42.00s         Checking existence of `"More" Button`
+104907     t =    48.47s Tap "More" Button
+104907     t =    48.47s     Wait for com.example.earntheview to idle
+104908     t =    48.48s     Find the "More" Button
+104911     t =    53.22s     Check for interrupting elements affecting "ellipsis.circle" Button
+104913     t =    55.34s     Synthesize event
+104914     t =    56.07s     Wait for com.example.earntheview to idle
+104919     t =    60.89s Waiting 8.0s for Any (First Match) to exist
+104920     t =    61.91s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+104920     t =    61.91s         Checking existence of `Any (First Match)`
+104920     t =    62.51s Tap Any (First Match)
+104920     t =    62.51s     Wait for com.example.earntheview to idle
+104920     t =    62.52s     Find the Any (First Match)
+104920     t =    62.86s     Check for interrupting elements affecting "Setup" Button
+104921     t =    63.45s     Synthesize event
+104922     t =    63.83s     Wait for com.example.earntheview to idle
+104925     t =    66.80s Checking existence of `"screen-setup" Any`
+104926     t =    68.87s Waiting 8.0s for "setup-start-today" Any to exist
+104928     t =    69.90s     Checking `Expect predicate `existsNoRetry == 1` for object "setup-start-today" Any`
+104928     t =    69.92s         Checking existence of `"setup-start-today" Any`
+104929     t =    71.01s Checking existence of `"setup-start-today" Any`
+104930     t =    72.35s Find the "setup-start-today" Any
+104931     t =    73.46s Checking existence of `"setup-start-today" Any`
+104933     t =    75.42s Tap "setup-start-today" Any
+104933     t =    75.42s     Wait for com.example.earntheview to idle
+104933     t =    75.43s     Find the "setup-start-today" Any
+104934     t =    76.53s     Check for interrupting elements affecting "setup-start-today" Button
+104935     t =    77.59s     Synthesize event
+104936     t =    78.03s     Wait for com.example.earntheview to idle
+104937     t =    79.61s Waiting 8.0s for "Today" Button to exist
+104938     t =    80.65s     Checking `Expect predicate `existsNoRetry == 1` for object "Today" Button`
+104939     t =    80.66s         Checking existence of `"Today" Button`
+104939     t =    81.75s Tap "Today" Button
+104939     t =    81.75s     Wait for com.example.earntheview to idle
+104939     t =    81.76s     Find the "Today" Button
+104940     t =    82.47s     Check for interrupting elements affecting "sun.max" Button
+104941     t =    83.33s     Synthesize event
+104943     t =    83.70s     Wait for com.example.earntheview to idle
+104951     t =    93.18s Checking existence of `"screen-today" Any`
+104956     t =    98.27s Find the "band-kicker" Any
+105008     t =   110.55s Find the "band-kicker" Any
+105021     t =   123.56s Find the "tick-ten:br" Any
+105041     t =   142.70s Find the "tick-ten:br" Any
+105058     t =   160.20s Waiting 8.0s for "tick-ten:br" Any to exist
+105059     t =   161.22s     Checking `Expect predicate `existsNoRetry == 1` for object "tick-ten:br" Any`
+105059     t =   161.22s         Checking existence of `"tick-ten:br" Any`
+105106     t =   168.55s         Capturing element debug description
+105107     t =   168.55s     Checking existence of `"tick-ten:br" Any`
+105124     t =   186.38s Checking existence of `"tick-ten:br" Any`
+105136     t =   198.55s Find the "tick-ten:br" Any
+105144     t =   206.03s Checking existence of `"tick-ten:br" Any`
+105149     t =   211.06s Tap "tick-ten:br" Any
+105149     t =   211.06s     Wait for com.example.earntheview to idle
+105149     t =   211.06s     Find the "tick-ten:br" Any
+105153     t =   215.05s     Check for interrupting elements affecting "tick-ten:br" Button
+105155     t =   217.16s     Synthesize event
+105155     t =   217.67s     Wait for com.example.earntheview to idle
+105157     t =   218.92s Find the "tick-ten:br" Any
+105204     t =   226.58s Find the "tick-ten:br" Any
+105210     t =   232.08s Waiting 8.0s for "tick-ten:br" Any to exist
+105211     t =   233.09s     Checking `Expect predicate `existsNoRetry == 1` for object "tick-ten:br" Any`
+105211     t =   233.09s         Checking existence of `"tick-ten:br" Any`
+105218     t =   238.92s Checking existence of `"tick-ten:br" Any`
+105238     t =   259.99s Find the "tick-ten:br" Any
+105303     t =   284.90s Checking existence of `"tick-ten:br" Any`
+105311     t =   292.89s Tap "tick-ten:br" Any
+105311     t =   292.89s     Wait for com.example.earntheview to idle
+105311     t =   292.90s     Find the "tick-ten:br" Any
+105324     t =   305.15s     Check for interrupting elements affecting "tick-ten:br" Button
+105327     t =   308.67s     Synthesize event
+105329     t =   309.73s     Wait for com.example.earntheview to idle
+105330     t =   310.65s Find the "tick-ten:br" Any
+105341     t =   323.60s Find the "tick-ten:br" Any
+105355     t =   336.89s Waiting 8.0s for "why-session-gym" Any to exist
+105357     t =   337.91s     Checking `Expect predicate `existsNoRetry == 1` for object "why-session-gym" Any`
+105358     t =   337.91s         Checking existence of `"why-session-gym" Any`
+105404     t =   345.20s         Capturing element debug description
+105406     t =   345.21s     Checking existence of `"why-session-gym" Any`
+105430     t =   372.29s Checking existence of `"why-session-gym" Any`
+105444     t =   385.84s Find the "why-session-gym" Any
+105458     t =   400.81s Swipe up Target Application 'com.example.earntheview'
+105459     t =   400.81s     Wait for com.example.earntheview to idle
+105459     t =   400.82s     Find the Target Application 'com.example.earntheview'
+105500     t =   402.10s     Check for interrupting elements affecting "Earn the View" Application
+105501     t =   403.61s     Synthesize event
+105502     t =   404.17s     Wait for com.example.earntheview to idle
+105504     t =   406.25s Checking existence of `"why-session-gym" Button`
+105535     t =   437.29s Checking existence of `"why-session-gym" Button` (retry 1)
+105609     t =   467.85s Checking existence of `"why-session-gym" Button` (retry 2)
+105609 /Users/runner/work/earn-the-view/earn-the-view/iOSUITests/iOSUITests.swift:47: error: -[iOSUITests.iOSUITests testTodayCoreFlow] : Failed to get matching snapshots: Lost connection to the application (pid 59150). (Underlying Error: Couldn’t communicate with a helper application. Try your operation again. If that fails, quit and relaunch the application and try again. The connection to service created from an endpoint was invalidated: Failed to check-in, peer may have been unloaded: mach_error=10000003.)
+105609     t =   467.89s Tear Down
+105613     t =   475.27s Checking for crash reports corresponding to unexpected termination of com.example.earntheview
+105633 Test Case '-[iOSUITests.iOSUITests testTodayCoreFlow]' failed (495.316 seconds).
+105633 Test Suite 'iOSUITests' failed at 2026-12-24 10:56:33.418.
+105634 	 Executed 2 tests, with 2 failures (0 unexpected) in 695.761 (695.770) seconds
+105634 Test Suite 'iOSUITests.xctest' failed at 2026-12-24 10:56:33.425.
+105634 	 Executed 2 tests, with 2 failures (0 unexpected) in 695.761 (695.776) seconds
+105634 Test Suite 'Selected tests' failed at 2026-12-24 10:56:33.430.
+105634 	 Executed 2 tests, with 2 failures (0 unexpected) in 695.761 (695.783) seconds
+105911 2026-12-24 10:59:11.098 xcodebuild[54385:144484] [MT] IDETestOperationsObserverDebug: 907.016 elapsed -- Testing started completed.
+105911 2026-12-24 10:59:11.098 xcodebuild[54385:144484] [MT] IDETestOperationsObserverDebug: 0.001 sec, +0.001 sec -- start
+105911 2026-12-24 10:59:11.098 xcodebuild[54385:144484] [MT] IDETestOperationsObserverDebug: 907.016 sec, +907.014 sec -- end
+105912 
+105912 Test session results, code coverage, and logs:
+105912 	/Users/runner/work/_temp/ios.xcresult
+105912 
+105912 Failing tests:
+105912 	iOSUITests.testEveryTabAndMoreOpens()
+105912 	iOSUITests.testTodayCoreFlow()
+105912 
+105912 ** TEST EXECUTE FAILED **
+105912 
+105929 Testing started

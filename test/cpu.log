@@ -1,0 +1,434 @@
+== 104330 pid=none load={ 10.55 30.38 76.91 }
+  PID  %CPU      TIME COMM
+ 1010  82.8   0:03.84 sysmond
+ 5889  40.1  14:51.34 diagnosticd
+ 5919  24.4   8:49.92 apsd
+ 5930  19.0   7:09.66 diagnosticd
+54385  12.7   0:00.12 xcodebuild
+ 1040   3.2   3:50.30 provjobd3947909572
+== 104340 pid=none load={ 13.62 30.41 76.38 }
+  PID  %CPU      TIME COMM
+54385  83.6   0:06.89 xcodebuild
+ 5889  40.6  14:55.47 diagnosticd
+ 1040  30.2   3:53.17 provjobd3947909572
+ 5919  26.1   8:52.79 apsd
+ 1010  25.8   0:03.93 sysmond
+ 5930  20.4   7:11.67 diagnosticd
+== 104351 pid=none load={ 12.21 29.56 75.54 }
+  PID  %CPU      TIME COMM
+10354  58.0   0:16.06 com.apple.MapKit.SnapshotService
+ 1040  39.6   3:54.22 provjobd3947909572
+ 5919  38.6   8:56.24 apsd
+55174  37.9   0:00.37 (xpcproxy_sim)
+ 5889  36.8  15:00.55 diagnosticd
+55153  22.6   0:03.16 swift-frontend
+== 104403 pid=none load={ 15.96 29.80 75.09 }
+  PID  %CPU      TIME COMM
+ 5889  71.3  15:08.08 diagnosticd
+ 5919  48.8   9:01.77 apsd
+54385  46.0   0:09.03 xcodebuild
+ 5930  36.5   7:17.84 diagnosticd
+ 1040  29.6   3:57.71 provjobd3947909572
+ 1010  26.1   0:04.45 sysmond
+== 104417 pid=none load={ 52.54 36.80 76.52 }
+  PID  %CPU      TIME COMM
+ 5889  54.9  15:18.03 diagnosticd
+56124  41.8   0:00.47 DTServiceHub
+ 5919  41.5   9:08.93 apsd
+ 1010  36.6   0:04.85 sysmond
+ 5930  22.7   7:22.60 diagnosticd
+ 1040  20.8   3:59.11 provjobd3947909572
+== 104435 pid=none load={ 110.36 50.31 80.64 }
+  PID  %CPU      TIME COMM
+ 7714  66.1   0:05.74 Family
+ 5889  56.0  15:25.17 diagnosticd
+ 5836  52.6   1:22.77 SpringBoard
+ 5919  36.8   9:14.38 apsd
+56116  32.8   0:05.05 iOSUITests-Runner
+ 5930  29.3   7:26.05 diagnosticd
+== 104448 pid=none load={ 152.33 61.27 84.18 }
+  PID  %CPU      TIME COMM
+ 5836 102.2   1:30.30 SpringBoard
+ 5889  60.9  15:30.64 diagnosticd
+ 5919  45.2   9:18.55 apsd
+ 7714  38.0   0:11.88 Family
+ 5930  32.0   7:28.74 diagnosticd
+56116  11.9   0:10.80 iOSUITests-Runner
+== 104500 pid=none load={ 183.23 72.72 87.87 }
+  PID  %CPU      TIME COMM
+57238  88.3   0:01.62 VTEncoderXPCService
+ 5889  53.9  15:40.66 diagnosticd
+ 5919  38.2   9:27.11 apsd
+ 1040  27.2   4:06.64 provjobd3947909572
+ 5930  26.2   7:33.66 diagnosticd
+57332  19.8   0:00.10 ps
+== 104523 pid=57800 load={ 208.43 87.31 92.68 }
+APP 57800  46.9   0:02.23  10540 Rs  
+  PID  %CPU      TIME COMM
+57238  94.1   0:13.67 VTEncoderXPCService
+57800  58.8   0:02.33 EarnTheView
+57829  47.5   0:00.33 managedappdistributiond
+57824  39.6   0:00.82 EarnTheViewLiveActivity
+ 5889  29.7  15:51.87 diagnosticd
+ 5919  16.2   9:34.84 apsd
+== 104539 pid=57800 load={ 197.61 91.10 93.95 }
+APP 57800 186.3   0:14.35 210156 Rs  
+  PID  %CPU      TIME COMM
+57800 135.7   0:14.37 EarnTheView
+ 1040  41.7   4:10.69 provjobd3947909572
+ 5889  34.5  15:57.34 diagnosticd
+ 1010  25.6   0:06.52 sysmond
+ 5919  19.6   9:38.10 apsd
+ 5930  17.5   7:41.73 diagnosticd
+== 104553 pid=57800 load={ 192.80 95.14 95.34 }
+APP 57800  11.0   0:24.49 335760 Rs  
+  PID  %CPU      TIME COMM
+57238 208.9   0:29.50 VTEncoderXPCService
+ 5889  37.9  16:02.62 diagnosticd
+ 5865  22.9   1:26.19 backboardd
+ 5919  16.6   9:41.54 apsd
+ 5930  15.1   7:44.33 diagnosticd
+ 5687  14.1   0:34.90 SimRenderServer
+== 104612 pid=57800 load={ 215.58 106.52 99.40 }
+APP 57800  88.5   0:30.87 350088 Rs  
+  PID  %CPU      TIME COMM
+57800  88.5   0:30.88 EarnTheView
+57238  33.2   0:56.51 VTEncoderXPCService
+ 5889  28.0  16:07.73 diagnosticd
+ 1040  27.9   4:13.73 provjobd3947909572
+ 1010  17.8   0:06.76 sysmond
+58439  17.0   0:00.09 (diskutil)
+== 104626 pid=57800 load={ 245.67 120.39 104.54 }
+APP 57800   0.1   0:40.31 374632 Rs  
+  PID  %CPU      TIME COMM
+57238 108.5   1:30.27 VTEncoderXPCService
+ 5865  76.2   1:59.17 backboardd
+ 5889  52.5  16:24.70 diagnosticd
+ 5930  36.3   7:53.95 diagnosticd
+ 5763  33.7   0:55.05 SimMetalHost
+ 5919  20.0   9:53.99 apsd
+== 104744 pid=57800 load={ 348.13 186.79 131.71 }
+APP 57800   2.7   0:42.43 374728 Rs  
+  PID  %CPU      TIME COMM
+57238  83.6   3:40.83 VTEncoderXPCService
+ 5865  79.3   2:50.56 backboardd
+ 5889  55.7  16:52.27 diagnosticd
+ 5930  26.5   8:05.67 diagnosticd
+ 5763  24.6   1:11.55 SimMetalHost
+59058  24.3   0:00.78 (mlhostd)
+== 104826 pid=59150 load={ 352.96 198.41 137.17 }
+APP 59150  62.4   0:02.96  66888 Rs  
+  PID  %CPU      TIME COMM
+59150  62.4   0:02.96 EarnTheView
+ 5889  59.1  16:59.73 diagnosticd
+ 5919  45.5  10:13.05 apsd
+59259  22.9   0:00.47 (managedappdistri)
+ 5930  20.4   8:09.20 diagnosticd
+ 1040  18.0   4:17.63 provjobd3947909572
+== 104837 pid=59150 load={ 354.33 206.24 141.03 }
+APP 59150   8.5   0:13.02 339440 Rs  
+  PID  %CPU      TIME COMM
+57238 168.5   4:00.56 VTEncoderXPCService
+ 5889  43.9  17:09.21 diagnosticd
+ 5865  24.6   2:55.23 backboardd
+ 5919  24.5  10:19.65 apsd
+ 5930  23.5   8:13.79 diagnosticd
+59946  19.8   0:00.15 (xpcproxy_sim)
+== 104903 pid=59150 load={ 379.52 226.38 150.58 }
+APP 59150  21.1   0:16.20 341636 Rs  
+  PID  %CPU      TIME COMM
+57238 157.2   4:50.10 VTEncoderXPCService
+ 5889  29.3  17:20.45 diagnosticd
+ 5865  27.2   3:02.68 backboardd
+60058  26.2   0:00.70 (managedappdistri)
+ 5919  18.6  10:26.84 apsd
+ 5930  15.3   8:18.93 diagnosticd
+== 104929 pid=59150 load={ 372.53 232.51 154.10 }
+APP 59150  66.7   0:26.54 366840 Rs  
+  PID  %CPU      TIME COMM
+ 5889  69.3  17:27.89 diagnosticd
+59150  58.2   0:26.54 EarnTheView
+60249  31.8   0:00.21 managedappdistributiond
+ 5930  31.5   8:22.45 diagnosticd
+ 1010  28.6   0:07.94 sysmond
+ 5919  27.5  10:31.28 apsd
+== 104940 pid=59150 load={ 352.58 236.98 157.52 }
+APP 59150  47.4   0:36.01 369288 Rs  
+  PID  %CPU      TIME COMM
+57238 192.8   5:12.48 VTEncoderXPCService
+ 5865  67.7   3:11.94 backboardd
+59150  47.4   0:36.07 EarnTheView
+ 5763  39.7   1:22.65 SimMetalHost
+ 5889  16.2  17:35.35 diagnosticd
+ 5687  11.6   1:07.19 SimRenderServer
+== 105003 pid=59150 load={ 349.43 243.73 161.79 }
+APP 59150   5.8   0:38.91 369192 Ss  
+  PID  %CPU      TIME COMM
+57238 155.3   5:51.90 VTEncoderXPCService
+ 5889  40.3  17:44.54 diagnosticd
+60899  28.5   0:00.18 (xpcproxy_sim)
+ 5865  26.6   3:18.26 backboardd
+ 5919  22.7  10:41.23 apsd
+ 5930  19.9   8:30.16 diagnosticd
+== 105027 pid=59150 load={ 354.74 253.38 167.64 }
+APP 59150   6.4   0:39.73 369148 Ss  
+  PID  %CPU      TIME COMM
+57238 145.8   6:39.89 VTEncoderXPCService
+ 5889  41.7  17:56.35 diagnosticd
+ 5865  25.7   3:25.75 backboardd
+61017  25.5   0:00.47 (managedappdistri)
+ 5930  23.0   8:35.67 diagnosticd
+ 5919  21.1  10:49.04 apsd
+== 105054 pid=59150 load={ 364.14 263.70 173.84 }
+APP 59150   1.5   0:40.51 369148 Ss  
+  PID  %CPU      TIME COMM
+57238 183.7   7:24.21 VTEncoderXPCService
+ 5889  46.8  18:06.69 diagnosticd
+ 5919  31.5  10:55.83 apsd
+ 5930  28.0   8:40.37 diagnosticd
+ 5865  21.2   3:31.73 backboardd
+ 5687  14.3   1:18.08 SimRenderServer
+== 105117 pid=59150 load={ 368.56 271.21 178.61 }
+APP 59150   2.7   0:41.47 369148 Ss  
+  PID  %CPU      TIME COMM
+57238 164.1   8:06.85 VTEncoderXPCService
+ 5889  65.5  18:16.96 diagnosticd
+ 5930  36.7   8:45.24 diagnosticd
+ 5919  35.0  11:02.79 apsd
+ 5865  24.2   3:37.11 backboardd
+ 5687  14.8   1:21.25 SimRenderServer
+== 105139 pid=59150 load={ 375.66 280.67 184.71 }
+APP 59150   9.4   0:42.44 369096 Ss  
+  PID  %CPU      TIME COMM
+57238 197.5   8:45.26 VTEncoderXPCService
+ 5889  39.9  18:26.35 diagnosticd
+ 5865  23.2   3:42.13 backboardd
+ 5930  19.4   8:49.65 diagnosticd
+ 1040  17.5   4:28.59 provjobd3947909572
+ 5687  14.3   1:24.24 SimRenderServer
+== 105156 pid=59150 load={ 380.19 286.32 188.40 }
+APP 59150  47.2   0:45.34 370084 Rs  
+  PID  %CPU      TIME COMM
+57238 159.3   9:15.38 VTEncoderXPCService
+59150  38.5   0:45.41 EarnTheView
+ 5889  27.6  18:32.32 diagnosticd
+ 5865  26.9   3:45.93 backboardd
+ 5687  14.2   1:26.53 SimRenderServer
+ 5930  13.7   8:52.45 diagnosticd
+== 105212 pid=59150 load={ 385.00 291.97 192.12 }
+APP 59150  16.3   0:47.54 370092 Ss  
+  PID  %CPU      TIME COMM
+57238 184.5   9:44.98 VTEncoderXPCService
+ 5889  33.6  18:39.19 diagnosticd
+ 5865  24.0   3:50.82 backboardd
+ 5930  18.0   8:55.63 diagnosticd
+ 5919  16.3  11:14.98 apsd
+ 5687  12.1   1:29.26 SimRenderServer
+== 105232 pid=59150 load={ 410.02 305.14 199.75 }
+APP 59150   1.1   0:48.23 370112 Ss  
+  PID  %CPU      TIME COMM
+57238 164.3  10:14.72 VTEncoderXPCService
+ 5889  32.0  18:45.07 diagnosticd
+ 5865  24.7   3:56.99 backboardd
+  432  18.5   0:02.17 com.apple.quicklook.ThumbnailsAgent
+ 5919  16.2  11:18.18 apsd
+  472  15.6   0:10.15 chronod
+== 105300 pid=59150 load={ 444.07 323.45 210.04 }
+APP 59150   2.2   0:49.16 370112 Ss  
+  PID  %CPU      TIME COMM
+57238 174.0  11:06.59 VTEncoderXPCService
+62479  26.8   0:00.40 (mlhostd)
+ 5889  26.5  18:56.81 diagnosticd
+ 5865  22.2   4:05.77 backboardd
+   92  18.7   0:02.60 UserEventAgent
+ 5930  14.8   9:03.81 diagnosticd
+== 105329 pid=59150 load={ 465.68 338.22 218.65 }
+APP 59150   7.1   0:51.61 370360 Rs  
+  PID  %CPU      TIME COMM
+57238 168.3  11:50.72 VTEncoderXPCService
+ 5889  33.4  19:06.62 diagnosticd
+ 5865  25.9   4:12.12 backboardd
+ 5930  14.9   9:08.35 diagnosticd
+ 5919  14.4  11:31.84 apsd
+ 5687  12.8   1:41.10 SimRenderServer
+== 105355 pid=59150 load={ 488.89 358.12 230.72 }
+APP 59150   2.6   0:52.96 370352 Ss  
+  PID  %CPU      TIME COMM
+57238 202.1  12:49.35 VTEncoderXPCService
+10354  51.6   0:19.48 com.apple.MapKit.SnapshotService
+ 5889  43.1  19:19.49 diagnosticd
+ 5919  23.4  11:39.95 apsd
+ 5930  19.9   9:14.26 diagnosticd
+ 5865  19.8   4:21.17 backboardd
+== 105426 pid=59150 load={ 497.32 368.48 237.39 }
+APP 59150   1.2   0:54.40 370464 Ss  
+  PID  %CPU      TIME COMM
+57238 188.0  13:28.82 VTEncoderXPCService
+ 5889  31.4  19:27.49 diagnosticd
+ 5865  25.1   4:26.04 backboardd
+ 5930  16.6   9:17.95 diagnosticd
+ 5687  14.9   1:49.20 SimRenderServer
+ 5919  12.3  11:44.18 apsd
+== 105447 pid=59150 load={ 511.08 379.95 244.55 }
+APP 59150   4.5   0:55.88 370352 Ss  
+  PID  %CPU      TIME COMM
+57238 173.0  14:07.64 VTEncoderXPCService
+ 5889  34.9  19:35.24 diagnosticd
+ 5865  29.9   4:31.64 backboardd
+ 5930  16.2   9:21.55 diagnosticd
+ 5687  15.9   1:52.47 SimRenderServer
+ 5919  14.6  11:48.31 apsd
+== 105509 pid=59150 load={ 524.97 393.72 253.44 }
+APP 59150   2.7   0:58.95 370684 Ss  
+  PID  %CPU      TIME COMM
+57238 181.7  14:54.67 VTEncoderXPCService
+ 5865  55.8   4:47.46 backboardd
+ 5763  36.8   2:05.55 SimMetalHost
+ 5889  32.7  19:44.79 diagnosticd
+63629  22.8   0:00.84 (managedappdistri)
+ 5687  17.9   1:57.34 SimRenderServer
+== 105542 pid=59150 load={ 543.24 414.86 267.62 }
+APP 59150   1.8   0:59.68 370636 Ss  
+  PID  %CPU      TIME COMM
+57238 171.9  15:51.60 VTEncoderXPCService
+ 5865  44.8   5:08.10 backboardd
+ 5889  32.3  19:55.53 diagnosticd
+ 5763  31.5   2:19.85 SimMetalHost
+ 5687  20.5   2:03.00 SimRenderServer
+ 5919  16.3  11:59.79 apsd
+== 105620 pid=none load={ 512.02 418.73 273.33 }
+  PID  %CPU      TIME COMM
+ 5919  41.9  12:06.15 apsd
+ 5889  41.3  20:04.22 diagnosticd
+  440  28.2   0:44.20 bird
+ 1010  26.7   0:10.71 sysmond
+ 1040  26.3   4:43.58 provjobd3947909572
+62545  25.7   0:07.43 ReportCrash
+== 105632 pid=none load={ 434.78 406.23 271.41 }
+  PID  %CPU      TIME COMM
+ 5889  42.8  20:13.31 diagnosticd
+ 5930  33.0   9:38.90 diagnosticd
+ 5919  32.3  12:15.78 apsd
+ 1040  26.4   4:45.13 provjobd3947909572
+54385  19.0   0:29.82 xcodebuild
+55977  15.2   0:03.42 testmanagerd
+== 105645 pid=none load={ 401.89 400.13 270.82 }
+  PID  %CPU      TIME COMM
+ 5889  76.6  20:21.80 diagnosticd
+ 5919  58.6  12:22.85 apsd
+ 5930  37.2   9:43.18 diagnosticd
+62216  31.8   0:13.29 ReportCrash
+ 1040  24.5   4:48.46 provjobd3947909572
+62545  15.9   0:12.25 ReportCrash
+== 105657 pid=none load={ 366.27 392.41 270.33 }
+  PID  %CPU      TIME COMM
+ 5889  60.7  20:30.48 diagnosticd
+ 5919  47.5  12:28.92 apsd
+55977  38.4   0:03.59 testmanagerd
+ 5930  28.8   9:47.29 diagnosticd
+21048  24.6   0:02.06 UserNotificationCenter
+  472  22.9   0:10.31 chronod
+== 105708 pid=none load={ 337.60 385.42 269.28 }
+  PID  %CPU      TIME COMM
+ 5889  70.6  20:38.94 diagnosticd
+ 5919  52.5  12:35.88 apsd
+ 5930  33.2   9:51.61 diagnosticd
+ 1040  31.4   4:52.76 provjobd3947909572
+ 1010  27.5   0:11.30 sysmond
+62216  25.1   0:18.08 ReportCrash
+== 105719 pid=none load={ 315.27 379.08 268.39 }
+  PID  %CPU      TIME COMM
+ 5889  85.0  20:48.39 diagnosticd
+ 5919  68.6  12:44.26 apsd
+ 5930  42.1   9:56.46 diagnosticd
+66281  32.2   0:01.19 xcodebuild
+62216  23.4   0:21.42 ReportCrash
+  254  22.9   1:00.91 storagekitd
+== 105731 pid=none load={ 302.48 374.22 267.95 }
+  PID  %CPU      TIME COMM
+ 5889  39.6  20:55.32 diagnosticd
+ 1040  29.9   4:56.72 provjobd3947909572
+62216  29.7   0:23.81 ReportCrash
+ 5919  25.2  12:49.95 apsd
+64813  20.1   0:01.09 simctl
+ 5930  19.7   9:59.94 diagnosticd
+== 105743 pid=none load={ 270.22 363.63 266.04 }
+  PID  %CPU      TIME COMM
+ 5889  55.0  21:01.96 diagnosticd
+ 5919  53.7  12:54.99 apsd
+ 1010  30.1   0:11.73 sysmond
+ 5930  30.0  10:03.30 diagnosticd
+62216  29.3   0:27.17 ReportCrash
+ 1040  26.6   4:57.33 provjobd3947909572
+== 105754 pid=none load={ 230.97 352.16 263.11 }
+  PID  %CPU      TIME COMM
+ 5889  48.7  21:05.58 diagnosticd
+ 5929  47.8   0:42.01 nsurlsessiond
+ 5951  41.0   0:52.11 mobileassetd
+ 7673  35.5   0:08.01 com.apple.StreamingUnzipService
+67648  27.8   0:00.34 (managedappdistri)
+67631  24.0   0:00.43 (mlhostd)
+== 105807 pid=none load={ 213.00 342.18 261.10 }
+  PID  %CPU      TIME COMM
+ 7673  56.9   0:10.43 com.apple.StreamingUnzipService
+68132  55.7   0:02.80 lsdiagnose
+ 5889  52.4  21:11.66 diagnosticd
+ 5930  31.8  10:07.58 diagnosticd
+ 5929  25.4   0:43.82 nsurlsessiond
+67988  16.9   0:00.68 log
+== 105822 pid=none load={ 205.30 336.34 259.98 }
+  PID  %CPU      TIME COMM
+68132 134.8   0:14.94 lsdiagnose
+ 5889  40.1  21:17.85 diagnosticd
+ 5919  22.1  13:03.69 apsd
+ 5930  20.9  10:10.78 diagnosticd
+ 1010  19.5   0:12.17 sysmond
+ 1040  17.6   5:01.13 provjobd3947909572
+== 105832 pid=none load={ 191.31 326.90 257.95 }
+  PID  %CPU      TIME COMM
+ 5929  66.9   0:46.59 nsurlsessiond
+ 5889  47.2  21:26.27 diagnosticd
+68132  32.4   0:20.01 lsdiagnose
+ 5951  29.4   0:55.77 mobileassetd
+   95  16.6   0:32.11 fseventsd
+ 5919  14.3  13:09.28 apsd
+== 105844 pid=none load={ 180.26 320.07 256.33 }
+  PID  %CPU      TIME COMM
+ 5889  71.6  21:34.80 diagnosticd
+ 5919  47.8  13:14.88 apsd
+68132  45.7   0:24.72 lsdiagnose
+ 5930  39.7  10:19.07 diagnosticd
+ 1040  29.9   5:05.13 provjobd3947909572
+62216  15.4   0:36.48 ReportCrash
+== 105857 pid=none load={ 186.93 314.66 255.51 }
+  PID  %CPU      TIME COMM
+68132 117.6   0:37.17 lsdiagnose
+ 5889  53.1  21:41.36 diagnosticd
+70139  52.1   0:00.41 managedappdistributiond
+ 5919  38.5  13:19.89 apsd
+ 1010  36.3   0:12.69 sysmond
+ 5930  24.3  10:22.25 diagnosticd
+== 105908 pid=none load={ 192.70 311.70 255.15 }
+  PID  %CPU      TIME COMM
+68132 123.6   0:53.15 lsdiagnose
+ 5889  60.4  21:47.68 diagnosticd
+ 5919  42.3  13:24.81 apsd
+ 5930  38.2  10:25.47 diagnosticd
+70328  32.1   0:00.58 (managedappdistri)
+ 1040  15.1   5:08.01 provjobd3947909572
+== 105919 pid=none load={ 194.42 308.13 254.54 }
+  PID  %CPU      TIME COMM
+54385  65.4   0:35.12 xcodebuild
+ 5889  65.1  21:55.49 diagnosticd
+ 5919  50.1  13:30.22 apsd
+71041  47.2   0:00.26 (mlhostd)
+ 5930  28.5  10:29.20 diagnosticd
+ 1040  26.9   5:10.76 provjobd3947909572
+== 105930 pid=none load={ 188.78 303.17 253.41 }
+  PID  %CPU      TIME COMM
+ 5889  85.0  22:04.37 diagnosticd
+ 5930  47.9  10:33.55 diagnosticd
+ 5919  46.8  13:37.00 apsd
+ 1010  31.2   0:12.96 sysmond
+71160  20.2   0:00.08 mdworker_shared
+71159  13.3   0:00.09 mdworker_shared

@@ -1,0 +1,7 @@
+104814 /Users/runner/work/earn-the-view/earn-the-view/iOSUITests/iOSUITests.swift:65: error: -[iOSUITests.iOSUITests testEveryTabAndMoreOpens] : Failed to get matching snapshots: Timed out while evaluating UI query.
+104818 Test Case '-[iOSUITests.iOSUITests testEveryTabAndMoreOpens]' failed (200.446 seconds).
+105609 /Users/runner/work/earn-the-view/earn-the-view/iOSUITests/iOSUITests.swift:47: error: -[iOSUITests.iOSUITests testTodayCoreFlow] : Failed to get matching snapshots: Lost connection to the application (pid 59150). (Underlying Error: Couldn’t communicate with a helper application. Try your operation again. If that fails, quit and relaunch the application and try again. The connection to service created from an endpoint was invalidated: Failed to check-in, peer may have been unloaded: mach_error=10000003.)
+105633 Test Case '-[iOSUITests.iOSUITests testTodayCoreFlow]' failed (495.316 seconds).
+105634 	 Executed 2 tests, with 2 failures (0 unexpected) in 695.761 (695.770) seconds
+105634 	 Executed 2 tests, with 2 failures (0 unexpected) in 695.761 (695.776) seconds
+105634 	 Executed 2 tests, with 2 failures (0 unexpected) in 695.761 (695.783) seconds

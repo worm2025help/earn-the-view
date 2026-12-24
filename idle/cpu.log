@@ -1,0 +1,122 @@
+== 102131 pid=none load={ 313.02 285.44 154.26 }
+  PID  %CPU      TIME COMM
+ 1383  78.4   1:05.76 diskimagesiod
+ 6126  30.3   0:14.55 iconservicesagent
+ 7672  23.1   1:06.34 STExtractionService
+ 7733  21.5   0:13.20 BackgroundShortcutRunner
+ 7597  20.7   0:00.63 bulletindistributord
+ 7594  18.4   0:00.62 pairedsyncd
+== 102157 pid=none load={ 230.17 268.37 151.19 }
+  PID  %CPU      TIME COMM
+ 6177  74.3   0:04.61 suggestd
+ 7733  63.7   0:19.56 BackgroundShortcutRunner
+ 6126  34.7   0:18.56 iconservicesagent
+ 5852  29.7   0:21.52 healthd
+ 5889  28.0   2:59.06 diagnosticd
+ 1383  24.6   1:08.74 diskimagesiod
+== 102207 pid=none load={ 195.75 259.74 149.50 }
+  PID  %CPU      TIME COMM
+ 1010  19.8   0:01.23 sysmond
+  474   6.7   1:07.99 ReportCrash
+  709   3.2   0:05.67 coresymbolicationd
+ 5836   0.6   0:47.56 SpringBoard
+ 5889   0.6   3:00.22 diagnosticd
+ 5840   0.6   0:08.00 runningboardd
+== 102218 pid=none load={ 165.95 251.25 147.77 }
+  PID  %CPU      TIME COMM
+  474  35.0   1:10.38 ReportCrash
+ 1383  31.9   1:09.16 diskimagesiod
+  440  29.1   0:33.37 bird
+ 5889  18.0   3:00.46 diagnosticd
+ 5836  15.9   0:47.75 SpringBoard
+ 5930   8.8   1:20.25 diagnosticd
+== 102259 pid=10260 load={ 232.18 254.92 154.33 }
+APP 10260   6.4   0:10.86 262052 Rs  
+  PID  %CPU      TIME COMM
+ 5768  24.8   0:17.16 launchd_sim
+ 5865  22.7   0:39.40 backboardd
+10347  19.2   0:00.96 IntentsExtension
+10313  18.0   0:01.62 (NewsTag)
+ 1040  16.9   0:51.90 provjobd3947909572
+10355  16.7   0:00.55 geoanalyticsd
+== 102324 pid=10260 load={ 270.28 262.08 159.23 }
+APP 10260   0.0   0:11.86 262504 Ss  
+  PID  %CPU      TIME COMM
+10293  44.4   0:02.31 GeneralMapsWidget
+ 7672  35.7   1:15.48 STExtractionService
+10287  30.3   0:05.03 ScreenTimeWidgetExtension
+ 5865  23.6   0:44.71 backboardd
+ 1040  17.8   0:53.71 provjobd3947909572
+10296  14.1   0:03.86 CalendarWidgetExtension
+== 102336 pid=10260 load={ 286.46 266.07 162.45 }
+APP 10260   0.0   0:11.89 262436 Ss  
+  PID  %CPU      TIME COMM
+11012  43.4   0:00.93 PassbookWidgetsExtension-iPhone
+11030  31.7   0:00.39 mlhostd
+10296  31.4   0:06.33 CalendarWidgetExtension
+10998  28.1   0:01.66 HealthBalanceWidgetExtension
+10992  27.1   0:01.77 FitnessWidget
+  474  25.4   1:15.33 ReportCrash
+== 102347 pid=10260 load={ 298.65 269.36 164.83 }
+APP 10260   0.0   0:11.92 262436 Ss  
+  PID  %CPU      TIME COMM
+ 5865  30.8   0:51.85 backboardd
+ 1040  26.6   0:57.22 provjobd3947909572
+ 1383  22.3   1:20.82 diskimagesiod
+ 5763  15.2   0:25.90 SimMetalHost
+ 5889  15.1   3:17.30 diagnosticd
+11722  14.6   0:00.14 SearchUploadWorker
+== 102401 pid=10260 load={ 252.59 260.68 163.56 }
+APP 10260   0.8   0:11.94 262376 Ss  
+  PID  %CPU      TIME COMM
+ 5889  44.0   3:22.54 diagnosticd
+ 1040  32.8   0:57.98 provjobd3947909572
+ 5865  30.1   0:55.22 backboardd
+ 5930  21.9   1:30.78 diagnosticd
+ 5919  21.5   1:08.00 apsd
+ 1010  12.1   0:02.21 sysmond
+== 102412 pid=10260 load={ 222.36 253.95 162.31 }
+APP 10260   0.0   0:12.06 262604 Ss  
+  PID  %CPU      TIME COMM
+ 5889  78.0   3:26.63 diagnosticd
+ 5951  45.5   0:14.95 mobileassetd
+ 5919  41.4   1:09.19 apsd
+ 5930  32.1   1:32.75 diagnosticd
+ 5865  30.2   0:59.24 backboardd
+12036  15.6   0:00.73 AccessibilityControlsExtension
+== 102426 pid=10260 load={ 188.59 244.90 160.68 }
+APP 10260   0.0   0:12.07 262476 Ss  
+  PID  %CPU      TIME COMM
+ 7733  49.1   0:32.52 BackgroundShortcutRunner
+ 5889  42.8   3:36.61 diagnosticd
+ 5951  31.9   0:24.42 mobileassetd
+ 5865  31.3   1:04.62 backboardd
+ 5919  23.8   1:15.16 apsd
+ 5930  22.7   1:37.65 diagnosticd
+== 102443 pid=10260 load={ 192.16 242.51 161.27 }
+APP 10260   0.0   0:12.10 262472 Ss  
+  PID  %CPU      TIME COMM
+   95  43.8   0:20.60 fseventsd
+ 5889  35.0   3:40.74 diagnosticd
+10296  25.3   0:12.68 CalendarWidgetExtension
+ 5865  25.3   1:07.46 backboardd
+ 1040  23.1   1:03.74 provjobd3947909572
+ 1010  19.9   0:02.97 sysmond
+== 102454 pid=10260 load={ 183.01 238.87 160.93 }
+APP 10260   0.0   0:12.11 262460 Ss  
+  PID  %CPU      TIME COMM
+13094  45.0   0:01.30 PassbookWidgetsExtension-iPad
+ 5889  37.7   3:45.55 diagnosticd
+13097  31.6   0:01.22 NewsTodayIntents
+  474  31.5   1:18.17 ReportCrash
+ 5865  24.9   1:10.42 backboardd
+   95  22.2   0:24.17 fseventsd
+== 102509 pid=10260 load={ 235.43 247.10 165.69 }
+APP 10260   0.0   0:12.13 262456 Ss  
+  PID  %CPU      TIME COMM
+ 5889  50.8   3:53.64 diagnosticd
+ 5930  30.0   1:45.63 diagnosticd
+13397  29.4   0:00.77 RemindersIntentsExtension
+13410  28.6   0:00.23 CalendarWidgetExtension
+13368  22.0   0:00.92 SleepWidgetExtension
+ 5865  21.7   1:14.91 backboardd
