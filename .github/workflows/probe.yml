@@ -10,7 +10,7 @@ permissions:
 jobs:
   probe:
     runs-on: macos-26-intel
-    timeout-minutes: 30
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
 
@@ -20,20 +20,11 @@ jobs:
           sudo xcode-select -s "$X/Contents/Developer"
           xcodebuild -version
 
-      - name: Build once, take the screenshots
-        run: Tools/back_probe.sh shots
-
-      - name: Publish screenshots
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: Tools/back_probe.sh publish
-
-      - name: Back label, size, tap and swipe
-        timeout-minutes: 14
+      - name: Build and check
+        timeout-minutes: 48
         run: Tools/back_probe.sh test
 
-      - name: Publish again
+      - name: Publish
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
