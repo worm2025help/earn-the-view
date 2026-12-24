@@ -103,7 +103,7 @@ struct PlanView: View {
                     ForEach(s.rows, id: \.week) { r in
                         Divider().gridCellUnsizedAxes(.horizontal)
                         GridRow {
-                            Text(r.weekText).font(Fonts.body(15, .semibold))
+                            Text(r.weekText.withoutDots).font(Fonts.body(15, .semibold))
                             Text(r.lifts)
                             Text(r.thursday)
                             Text(r.run)
