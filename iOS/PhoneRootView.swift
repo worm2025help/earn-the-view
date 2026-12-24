@@ -123,7 +123,7 @@ struct PhoneRootView: View {
 }
 
 /// Pushed pages only: in light mode they got dark status-bar text and a pale back button despite `spruceNavBar`,
-/// so tell the UIKit bar itself that it is dark.
+/// so tell the UIKit bar, and every view in it, that it is dark.
 private struct DarkBar: UIViewControllerRepresentable {
     func makeUIViewController(context: Context) -> Controller { Controller() }
     func updateUIViewController(_ controller: Controller, context: Context) {}
@@ -137,13 +137,21 @@ private struct DarkBar: UIViewControllerRepresentable {
         override func viewDidAppear(_ animated: Bool) {
             super.viewDidAppear(animated)
             darken()
+            // Once more after SwiftUI has finished updating the bar and the back button exists.
+            DispatchQueue.main.async { [weak self] in self?.darken() }
         }
 
         private func darken() {
             guard let navigation = navigationController else { return }
             navigation.navigationBar.barStyle = .black
-            navigation.navigationBar.overrideUserInterfaceStyle = .dark
+            // iOS 26 left the back button's glass light in light mode with only the bar itself set.
+            darkenTree(navigation.navigationBar)
             navigation.setNeedsStatusBarAppearanceUpdate()
+        }
+
+        private func darkenTree(_ view: UIView) {
+            view.overrideUserInterfaceStyle = .dark
+            for child in view.subviews { darkenTree(child) }
         }
     }
 }
