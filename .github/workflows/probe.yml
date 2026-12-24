@@ -1,0 +1,79 @@
+name: probe
+on:
+  push:
+    branches: ['r6-stall-probe*']
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: macos-26-intel
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Setup
+        run: |
+          X=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          sudo xcode-select -s "$X/Contents/Developer"
+          mkdir -p out
+          { xcodebuild -version; sysctl -n hw.ncpu hw.memsize machdep.cpu.brand_string; } | tee out/machine.txt
+          REF=$(cat .github/probe/ref 2>/dev/null || true)
+          if [ -n "$REF" ]; then
+            git checkout -q "$REF" -- . ':(exclude).github'
+            git status --short | head -40
+          fi
+          echo "source ref: ${REF:-head}" >> out/machine.txt
+          eval "$(python3 Tools/pick_sims.py)"
+          SIM=$(xcrun simctl create etv-ui "$IOS_DT" "$IOS_RT")
+          echo "SIM=$SIM" >> "$GITHUB_ENV"
+          echo "sim: $IOS_NAME" >> out/machine.txt
+      - name: Build once
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" \
+            -destination "platform=iOS Simulator,id=$SIM" -derivedDataPath "$RUNNER_TEMP/dd" \
+            -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO 2>&1 | tail -n 300 > out/build.log
+      - name: Idle app, no test attached
+        run: |
+          xcrun simctl boot "$SIM" || true
+          xcrun simctl bootstatus "$SIM" -b > /dev/null
+          sleep 90
+          APP="$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/EarnTheView.app"
+          xcrun simctl install "$SIM" "$APP"
+          bash .github/probe/monitor.sh out/idle "$SIM" & M=$!
+          xcrun simctl launch "$SIM" com.example.earntheview -ETVFreshStore YES -ETVDate 2026-12-21
+          sleep 240
+          kill $M
+          xcrun simctl terminate "$SIM" com.example.earntheview || true
+      - name: Two UI tests with the monitor
+        timeout-minutes: 45
+        run: |
+          set -o pipefail
+          bash .github/probe/monitor.sh out/test "$SIM" & M=$!
+          xcodebuild test-without-building -project EarnTheView.xcodeproj -scheme "EarnTheView iOS" \
+            -destination "platform=iOS Simulator,id=$SIM" -derivedDataPath "$RUNNER_TEMP/dd" \
+            -only-testing:iOSUITests/iOSUITests/testEveryTabAndMoreOpens \
+            -only-testing:iOSUITests/iOSUITests/testTodayCoreFlow \
+            -resultBundlePath "$RUNNER_TEMP/ios.xcresult" 2>&1 | while IFS= read -r l; do printf '%s %s\n' "$(date -u +%H%M%S)" "$l"; done > out/xcodebuild-ios.log
+          R=$?
+          kill $M
+          exit $R
+      - name: Publish logs
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set +e +o pipefail
+          grep -E "Test Case .*(passed|failed)|error:|Executed [0-9]+ test|idle notification" out/xcodebuild-ios.log > out/summary.txt
+          cat out/summary.txt
+          if [ -f out/xcodebuild-ios.log ]; then tail -n 6000 out/xcodebuild-ios.log > t && mv t out/xcodebuild-ios.log; fi
+          rm -rf "$RUNNER_TEMP/pub" && mkdir -p "$RUNNER_TEMP/pub" && cp -R out/. "$RUNNER_TEMP/pub/"
+          cd "$RUNNER_TEMP/pub"
+          REF="${GITHUB_REF_NAME//\//-}"
+          git init -q -b "ci-logs-$REF"
+          git config user.name "github-actions"
+          git config user.email "noreply@example.com"
+          git add -A
+          git commit -q -m "Probe logs for run ${{ github.run_number }} (${{ github.sha }})"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" "ci-logs-$REF:ci-logs-$REF"
