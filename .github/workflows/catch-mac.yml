@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 350
     env:
       GH_TOKEN: ${{ github.token }}
-      RUNS: "51436698908 51436697108"      # r3-header-ci: build, screenshots
+      RUNS: "51489904417"      # main-ui-ci: UI tests on Apple silicon
     steps:
       - uses: actions/checkout@v4
       - run: bash Tools/catch_mac.sh
