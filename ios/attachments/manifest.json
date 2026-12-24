@@ -1,0 +1,203 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "7F1E193B-49BD-40E5-B57B-63929973CA8E.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "failure accessibility tree of Today (61 controls checked)_0_72C83692-C744-4A17-B8F2-C7609962045D.png",
+        "timestamp" : 1798094640.266
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "1A7325BA-558B-435E-99E5-B439E3580655.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "public.plain-text_0_066CF0BB-9DD7-48B9-B51B-2A3D6704F2D1.txt",
+        "timestamp" : 1798094638.898
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testTodayControlsHaveLabels()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testTodayControlsHaveLabels"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "911407F6-A092-43B2-B8C1-53AA6C76B5FA",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-24 at 06.50.03 AM",
+        "timestamp" : 1798095003.18
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "DF888CDF-6DDC-4958-A3A7-FB19070292A7",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.50.03 AM",
+        "timestamp" : 1798095003.637
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "F7D0A8E8-B5DC-4A42-9212-F85AFB9935A9",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-24 at 06.49.26 AM",
+        "timestamp" : 1798094966.419
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "41BFB536-E61F-4326-AF03-FABC07882D33",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.49.26 AM",
+        "timestamp" : 1798094966.937
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "FA1CBA71-C8A0-4681-8D20-35CE2619BC80",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-24 at 06.48.57 AM",
+        "timestamp" : 1798094937.365
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "13C5ED70-0EA1-4A87-925A-9668BCFE7487",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.48.58 AM",
+        "timestamp" : 1798094938.582
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "94BBDB04-4942-403E-B5C2-12DD5A50ED06",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-24 at 06.46.38 AM",
+        "timestamp" : 1798094798.068
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "1FED6465-CE73-47C0-8C54-D9CFE4A14BAD",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.46.38 AM",
+        "timestamp" : 1798094798.729
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "81ABBD0F-2B92-40E5-9FFA-EEC6F02B1B6B",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-24 at 06.46.21 AM",
+        "timestamp" : 1798094781.531
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "0E4AC75B-A523-4E2F-944E-CC130D8FB169",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.46.22 AM",
+        "timestamp" : 1798094782.083
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "7846D6D7-3DE5-4979-8490-92C58702F60E",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-12-24 at 06.46.04 AM",
+        "timestamp" : 1798094764.871
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "51F5EB6E-D58A-4C82-9EB6-06040B815D2E",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.46.05 AM",
+        "timestamp" : 1798094765.494
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "48FB7041-0A41-4911-A0FC-40E1162F7733",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.45.50 AM",
+        "timestamp" : 1798094750.304
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "963DE6B3-FAE6-49CA-AC16-25FF7EEE2423",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.45.34 AM",
+        "timestamp" : 1798094734.69
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "FDC29080-6505-477C-9A42-B106039335C0",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.45.08 AM",
+        "timestamp" : 1798094708.436
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "F0DC927E-BB84-4DF2-BF1D-BD99B97EDAC8",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.45.03 AM",
+        "timestamp" : 1798094703.634
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "B8DDD40E-CEB7-4D09-B53E-427920924A8C",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.44.52 AM",
+        "timestamp" : 1798094692.128
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "83A93820-86A2-46E3-8B98-354FD6DE6860",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.44.45 AM",
+        "timestamp" : 1798094685.766
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C4060A7-6745-427D-AD68-94CB9D8F3911",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "3BE2F93D-FE99-4628-A6F8-6BE440BF5E4F.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-24 at 06.44.07 AM.mp4",
+        "timestamp" : 1798094647.817
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testTodayCoreFlow()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testTodayCoreFlow"
+  }
+]
