@@ -1,0 +1,318 @@
+Building for debugging...
+[0/8] /Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/.build/x86_64-apple-macosx/debug/EarnTheViewCorePackageTests.derived/runner.swift
+[1/8] Write sources
+[4/8] Copying Golden
+[5/8] Write swift-version-7974D3F7F03D5E95.txt
+[7/26] Compiling EarnTheViewCore Day.swift
+[8/26] Compiling EarnTheViewCore DemoData.swift
+[9/26] Compiling EarnTheViewCore FileStore.swift
+[10/26] Compiling EarnTheViewCore InlineMarkup.swift
+[11/26] Compiling EarnTheViewCore JSONValue.swift
+[12/26] Compiling EarnTheViewCore LiftCarry.swift
+[13/31] Compiling EarnTheViewCore PlanEngine.swift
+[14/31] Compiling EarnTheViewCore PlanLogic.swift
+[15/31] Compiling EarnTheViewCore PlanModels.swift
+[16/31] Compiling EarnTheViewCore Presentation.swift
+[17/31] Compiling EarnTheViewCore ScreenText.swift
+[18/31] Emitting module EarnTheViewCore
+[19/31] Compiling EarnTheViewCore ActionCoding.swift
+[20/31] Compiling EarnTheViewCore Actions.swift
+[21/31] Compiling EarnTheViewCore AppCore.swift
+[22/31] Compiling EarnTheViewCore CheckIn.swift
+[23/31] Compiling EarnTheViewCore Content.generated.swift
+[24/31] Compiling EarnTheViewCore ContentTypes.swift
+[25/31] Compiling EarnTheViewCore SessionTimer.swift
+[26/31] Compiling EarnTheViewCore Store.swift
+[27/31] Compiling EarnTheViewCore Sync.swift
+[28/31] Compiling EarnTheViewCore Trends.swift
+[29/31] Compiling EarnTheViewCore WatchToday.swift
+[30/43] Compiling EarnTheViewCoreTests LiftCarryTests.swift
+[31/43] Compiling EarnTheViewCoreTests LogicParityTests.swift
+[32/43] Compiling EarnTheViewCoreTests PlainFieldsTests.swift
+[33/43] Compiling EarnTheViewCoreTests PlanParityTests.swift
+[34/43] Compiling EarnTheViewCoreTests AppUsageTests.swift
+[35/43] Compiling EarnTheViewCoreTests ContentAndStoreTests.swift
+[36/43] Compiling EarnTheViewCoreTests DemoDataTests.swift
+[37/43] Compiling EarnTheViewCoreTests GoldenSupport.swift
+[38/43] Emitting module EarnTheViewCoreTests
+[39/43] Compiling EarnTheViewCoreTests StepATests.swift
+/Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Tests/EarnTheViewCoreTests/SyncTests.swift:158:37: warning: variable 'log' was never mutated; consider changing to 'let' constant
+156 | 
+157 |     func testPhoneChangesWhileWatchHasPendingAreKept() {
+158 |         var phone = baseData(); var log = AppliedLog()
+    |                                     `- warning: variable 'log' was never mutated; consider changing to 'let' constant
+159 |         var watch = WatchReplica(installTag: "t")
+160 |         watch.receive(SyncEnvelope.make(from: phone, applied: log, today: start, sentAt: 1))
+[40/43] Compiling EarnTheViewCoreTests SyncTests.swift
+/Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Tests/EarnTheViewCoreTests/SyncTests.swift:158:37: warning: variable 'log' was never mutated; consider changing to 'let' constant
+156 | 
+157 |     func testPhoneChangesWhileWatchHasPendingAreKept() {
+158 |         var phone = baseData(); var log = AppliedLog()
+    |                                     `- warning: variable 'log' was never mutated; consider changing to 'let' constant
+159 |         var watch = WatchReplica(installTag: "t")
+160 |         watch.receive(SyncEnvelope.make(from: phone, applied: log, today: start, sentAt: 1))
+[41/43] Compiling EarnTheViewCoreTests TimerAndWatchTests.swift
+/Users/runner/work/earn-the-view/earn-the-view/EarnTheViewCore/Tests/EarnTheViewCoreTests/SyncTests.swift:158:37: warning: variable 'log' was never mutated; consider changing to 'let' constant
+156 | 
+157 |     func testPhoneChangesWhileWatchHasPendingAreKept() {
+158 |         var phone = baseData(); var log = AppliedLog()
+    |                                     `- warning: variable 'log' was never mutated; consider changing to 'let' constant
+159 |         var watch = WatchReplica(installTag: "t")
+160 |         watch.receive(SyncEnvelope.make(from: phone, applied: log, today: start, sentAt: 1))
+[42/46] Compiling EarnTheViewCoreTests TrendsTests.swift
+[43/46] Compiling EarnTheViewCoreTests WebExportTests.swift
+[44/46] Compiling EarnTheViewCoreTests resource_bundle_accessor.swift
+[45/48] Compiling EarnTheViewCorePackageTests runner.swift
+[46/48] Emitting module EarnTheViewCorePackageTests
+[46/48] Write Objects.LinkFileList
+[47/48] Linking EarnTheViewCorePackageTests
+Build complete! (69.37s)
+Test Suite 'All tests' started at 2026-12-24 12:50:40.691.
+Test Suite 'EarnTheViewCorePackageTests.xctest' started at 2026-12-24 12:50:40.695.
+Test Suite 'ActionCodingTests' started at 2026-12-24 12:50:40.695.
+Test Case '-[EarnTheViewCoreTests.ActionCodingTests testRecordAndEnvelopeSurviveTheDictionaryPlumbing]' started.
+Test Case '-[EarnTheViewCoreTests.ActionCodingTests testRecordAndEnvelopeSurviveTheDictionaryPlumbing]' passed (0.005 seconds).
+Test Case '-[EarnTheViewCoreTests.ActionCodingTests testRejectsNewerVersionUnknownAndIncomplete]' started.
+Test Case '-[EarnTheViewCoreTests.ActionCodingTests testRejectsNewerVersionUnknownAndIncomplete]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.ActionCodingTests testRoundTripEveryCase]' started.
+Test Case '-[EarnTheViewCoreTests.ActionCodingTests testRoundTripEveryCase]' passed (0.002 seconds).
+Test Case '-[EarnTheViewCoreTests.ActionCodingTests testStableWireFormat]' started.
+Test Case '-[EarnTheViewCoreTests.ActionCodingTests testStableWireFormat]' passed (0.000 seconds).
+Test Suite 'ActionCodingTests' passed at 2026-12-24 12:50:40.705.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.008 (0.009) seconds
+Test Suite 'AppCoreTests' started at 2026-12-24 12:50:40.705.
+Test Case '-[EarnTheViewCoreTests.AppCoreTests testFirstLaunchSavesStartAndActionsPersist]' started.
+Test Case '-[EarnTheViewCoreTests.AppCoreTests testFirstLaunchSavesStartAndActionsPersist]' passed (0.009 seconds).
+Test Case '-[EarnTheViewCoreTests.AppCoreTests testImportExportAndCorruptFileBlocksSaving]' started.
+Test Case '-[EarnTheViewCoreTests.AppCoreTests testImportExportAndCorruptFileBlocksSaving]' passed (0.007 seconds).
+Test Case '-[EarnTheViewCoreTests.AppCoreTests testTimerAutoTicksTheItem]' started.
+Test Case '-[EarnTheViewCoreTests.AppCoreTests testTimerAutoTicksTheItem]' passed (0.002 seconds).
+Test Suite 'AppCoreTests' passed at 2026-12-24 12:50:40.724.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.018 (0.019) seconds
+Test Suite 'AppCoreTimerTests' started at 2026-12-24 12:50:40.724.
+Test Case '-[EarnTheViewCoreTests.AppCoreTimerTests testAddTimerSeconds]' started.
+Test Case '-[EarnTheViewCoreTests.AppCoreTimerTests testAddTimerSeconds]' passed (0.000 seconds).
+Test Suite 'AppCoreTimerTests' passed at 2026-12-24 12:50:40.725.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'AppUsageTests' started at 2026-12-24 12:50:40.725.
+Test Case '-[EarnTheViewCoreTests.AppUsageTests testAbsurdNumbersDoNotTrap]' started.
+Test Case '-[EarnTheViewCoreTests.AppUsageTests testAbsurdNumbersDoNotTrap]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.AppUsageTests testEveryCoreCallTheViewsMake]' started.
+Test Case '-[EarnTheViewCoreTests.AppUsageTests testEveryCoreCallTheViewsMake]' passed (0.009 seconds).
+Test Suite 'AppUsageTests' passed at 2026-12-24 12:50:40.735.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.010 (0.010) seconds
+Test Suite 'ContentAndStoreTests' started at 2026-12-24 12:50:40.735.
+Test Case '-[EarnTheViewCoreTests.ContentAndStoreTests testBadImportGivesEmptyData]' started.
+Test Case '-[EarnTheViewCoreTests.ContentAndStoreTests testBadImportGivesEmptyData]' passed (0.000 seconds).
+Test Case '-[EarnTheViewCoreTests.ContentAndStoreTests testDayArithmeticMatchesKnownDates]' started.
+Test Case '-[EarnTheViewCoreTests.ContentAndStoreTests testDayArithmeticMatchesKnownDates]' passed (0.074 seconds).
+Test Case '-[EarnTheViewCoreTests.ContentAndStoreTests testStaticContentMatchesTheWebApp]' started.
+Test Case '-[EarnTheViewCoreTests.ContentAndStoreTests testStaticContentMatchesTheWebApp]' passed (0.137 seconds).
+Test Case '-[EarnTheViewCoreTests.ContentAndStoreTests testUnknownFieldsRoundTrip]' started.
+Test Case '-[EarnTheViewCoreTests.ContentAndStoreTests testUnknownFieldsRoundTrip]' passed (0.005 seconds).
+Test Suite 'ContentAndStoreTests' passed at 2026-12-24 12:50:40.953.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.217 (0.218) seconds
+Test Suite 'DemoDataTests' started at 2026-12-24 12:50:40.953.
+Test Case '-[EarnTheViewCoreTests.DemoDataTests testDemoDataGivesProgressionHintTicksAndCheckIn]' started.
+Test Case '-[EarnTheViewCoreTests.DemoDataTests testDemoDataGivesProgressionHintTicksAndCheckIn]' passed (0.002 seconds).
+Test Suite 'DemoDataTests' passed at 2026-12-24 12:50:40.955.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'FileStoreTests' started at 2026-12-24 12:50:40.955.
+Test Case '-[EarnTheViewCoreTests.FileStoreTests testCorruptFileThrowsInsteadOfBeingOverwrittenBlindly]' started.
+Test Case '-[EarnTheViewCoreTests.FileStoreTests testCorruptFileThrowsInsteadOfBeingOverwrittenBlindly]' passed (0.002 seconds).
+Test Case '-[EarnTheViewCoreTests.FileStoreTests testDailyBackupKeepsFirstStateOfTheDay]' started.
+Test Case '-[EarnTheViewCoreTests.FileStoreTests testDailyBackupKeepsFirstStateOfTheDay]' passed (0.015 seconds).
+Test Case '-[EarnTheViewCoreTests.FileStoreTests testImportReplacesEverythingAfterValidation]' started.
+Test Case '-[EarnTheViewCoreTests.FileStoreTests testImportReplacesEverythingAfterValidation]' passed (0.006 seconds).
+Test Case '-[EarnTheViewCoreTests.FileStoreTests testMissingFileIsEmptyAndSaveLoadRoundTrips]' started.
+Test Case '-[EarnTheViewCoreTests.FileStoreTests testMissingFileIsEmptyAndSaveLoadRoundTrips]' passed (0.003 seconds).
+Test Suite 'FileStoreTests' passed at 2026-12-24 12:50:40.983.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.027 (0.028) seconds
+Test Suite 'InlineMarkupTests' started at 2026-12-24 12:50:40.983.
+Test Case '-[EarnTheViewCoreTests.InlineMarkupTests testBasicRuns]' started.
+Test Case '-[EarnTheViewCoreTests.InlineMarkupTests testBasicRuns]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.InlineMarkupTests testNestedAndUnclosedAndUnknown]' started.
+Test Case '-[EarnTheViewCoreTests.InlineMarkupTests testNestedAndUnclosedAndUnknown]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.InlineMarkupTests testNoRawMarkupAnywhere]' started.
+Test Case '-[EarnTheViewCoreTests.InlineMarkupTests testNoRawMarkupAnywhere]' passed (2.488 seconds).
+Test Suite 'InlineMarkupTests' passed at 2026-12-24 12:50:43.474.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 2.490 (2.491) seconds
+Test Suite 'LiftCarryTests' started at 2026-12-24 12:50:43.474.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testClearedBoxThenTickCarriesAgain]' started.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testClearedBoxThenTickCarriesAgain]' passed (0.003 seconds).
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testKilogramsAreCarriedInTheCurrentUnit]' started.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testKilogramsAreCarriedInTheCurrentUnit]' passed (0.004 seconds).
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testPlainDataActionsAreUntouched]' started.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testPlainDataActionsAreUntouched]' passed (0.002 seconds).
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testRestStartsOnlyAfterTheSecondOfAPair]' started.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testRestStartsOnlyAfterTheSecondOfAPair]' passed (0.004 seconds).
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testSuggestedWeightFollowsTheProgressionRule]' started.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testSuggestedWeightFollowsTheProgressionRule]' passed (0.002 seconds).
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testTickAllCarriesOnlyWhenTickingOn]' started.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testTickAllCarriesOnlyWhenTickingOn]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testTickWithEmptyBoxRecordsLastWeight]' started.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testTickWithEmptyBoxRecordsLastWeight]' passed (0.002 seconds).
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testTypedWeightIsKept]' started.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testTypedWeightIsKept]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testUntickingAndNoHistoryWriteNothing]' started.
+Test Case '-[EarnTheViewCoreTests.LiftCarryTests testUntickingAndNoHistoryWriteNothing]' passed (0.002 seconds).
+Test Suite 'LiftCarryTests' passed at 2026-12-24 12:50:43.499.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.020 (0.025) seconds
+Test Suite 'LogicParityTests' started at 2026-12-24 12:50:43.499.
+Test Case '-[EarnTheViewCoreTests.LogicParityTests testActionReplayMatchesWebAppState]' started.
+Test Case '-[EarnTheViewCoreTests.LogicParityTests testActionReplayMatchesWebAppState]' passed (0.098 seconds).
+Test Case '-[EarnTheViewCoreTests.LogicParityTests testCheckInActionsAndBenchmarks]' started.
+Test Case '-[EarnTheViewCoreTests.LogicParityTests testCheckInActionsAndBenchmarks]' passed (0.020 seconds).
+Test Case '-[EarnTheViewCoreTests.LogicParityTests testEnsureStartOnFirstLaunch]' started.
+Test Case '-[EarnTheViewCoreTests.LogicParityTests testEnsureStartOnFirstLaunch]' passed (0.061 seconds).
+Test Case '-[EarnTheViewCoreTests.LogicParityTests testWeightHintCases]' started.
+Test Case '-[EarnTheViewCoreTests.LogicParityTests testWeightHintCases]' passed (0.445 seconds).
+Test Suite 'LogicParityTests' passed at 2026-12-24 12:50:44.125.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.624 (0.626) seconds
+Test Suite 'PlainFieldsTests' started at 2026-12-24 12:50:44.125.
+Test Case '-[EarnTheViewCoreTests.PlainFieldsTests testNamesAndTitlesAreMarkupFree]' started.
+Test Case '-[EarnTheViewCoreTests.PlainFieldsTests testNamesAndTitlesAreMarkupFree]' passed (0.266 seconds).
+Test Suite 'PlainFieldsTests' passed at 2026-12-24 12:50:44.391.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.266 (0.266) seconds
+Test Suite 'PlanParityTests' started at 2026-12-24 12:50:44.391.
+Test Case '-[EarnTheViewCoreTests.PlanParityTests testEveryScenarioMatchesTheJavaScript]' started.
+Test Case '-[EarnTheViewCoreTests.PlanParityTests testEveryScenarioMatchesTheJavaScript]' passed (72.446 seconds).
+Test Case '-[EarnTheViewCoreTests.PlanParityTests testPlanItemsAreUnique]' started.
+Test Case '-[EarnTheViewCoreTests.PlanParityTests testPlanItemsAreUnique]' passed (0.014 seconds).
+Test Suite 'PlanParityTests' passed at 2026-12-24 12:51:56.853.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 72.461 (72.462) seconds
+Test Suite 'PresentationTests' started at 2026-12-24 12:51:56.853.
+Test Case '-[EarnTheViewCoreTests.PresentationTests testCheckInScreenTrendAndBenchmarkText]' started.
+Test Case '-[EarnTheViewCoreTests.PresentationTests testCheckInScreenTrendAndBenchmarkText]' passed (0.003 seconds).
+Test Case '-[EarnTheViewCoreTests.PresentationTests testDateText]' started.
+Test Case '-[EarnTheViewCoreTests.PresentationTests testDateText]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.PresentationTests testMediaMetadataMatchesDemoIds]' started.
+Test Case '-[EarnTheViewCoreTests.PresentationTests testMediaMetadataMatchesDemoIds]' passed (0.012 seconds).
+Test Case '-[EarnTheViewCoreTests.PresentationTests testTodayHeaderInAndBeforeThePlan]' started.
+Test Case '-[EarnTheViewCoreTests.PresentationTests testTodayHeaderInAndBeforeThePlan]' passed (0.003 seconds).
+Test Case '-[EarnTheViewCoreTests.PresentationTests testWeekAndPlanScreens]' started.
+Test Case '-[EarnTheViewCoreTests.PresentationTests testWeekAndPlanScreens]' passed (0.003 seconds).
+Test Suite 'PresentationTests' passed at 2026-12-24 12:51:56.877.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.022 (0.024) seconds
+Test Suite 'SessionTimerTests' started at 2026-12-24 12:51:56.877.
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testPauseResumeKeepsRemainingTime]' started.
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testPauseResumeKeepsRemainingTime]' passed (0.002 seconds).
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testPlanTimerSpecs]' started.
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testPlanTimerSpecs]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testRunWalkPhasesAndAutoTick]' started.
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testRunWalkPhasesAndAutoTick]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testSingleHoldCountsDownAndFinishes]' started.
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testSingleHoldCountsDownAndFinishes]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testStopAndPerSideAndIntervals]' started.
+Test Case '-[EarnTheViewCoreTests.SessionTimerTests testStopAndPerSideAndIntervals]' passed (0.001 seconds).
+Test Suite 'SessionTimerTests' passed at 2026-12-24 12:51:56.882.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+Test Suite 'SyncEngineTests' started at 2026-12-24 12:51:56.882.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testAppliedLogIsBounded]' started.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testAppliedLogIsBounded]' passed (0.002 seconds).
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testEnvelopeSizeAndShrinking]' started.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testEnvelopeSizeAndShrinking]' passed (0.113 seconds).
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testOfflineQueueThenReconcileEqualsDirectApplication]' started.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testOfflineQueueThenReconcileEqualsDirectApplication]' passed (0.028 seconds).
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testOrderMattersAndIsByTimestamp]' started.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testOrderMattersAndIsByTimestamp]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testPhoneAppliesInTimestampOrderAndDedupes]' started.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testPhoneAppliesInTimestampOrderAndDedupes]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testPhoneChangesWhileWatchHasPendingAreKept]' started.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testPhoneChangesWhileWatchHasPendingAreKept]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testReplicaPersistence]' started.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testReplicaPersistence]' passed (0.005 seconds).
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testSliceKeepsOnlyWhatTheWatchNeeds]' started.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testSliceKeepsOnlyWhatTheWatchNeeds]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testStaleEnvelopeIsIgnoredAndSameTimestampAccepted]' started.
+Test Case '-[EarnTheViewCoreTests.SyncEngineTests testStaleEnvelopeIsIgnoredAndSameTimestampAccepted]' passed (0.001 seconds).
+Test Suite 'SyncEngineTests' passed at 2026-12-24 12:51:57.036.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.151 (0.154) seconds
+Test Suite 'TimerAndWatchTests' started at 2026-12-24 12:51:57.036.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testAddSecondsAfterFinishIsIgnored]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testAddSecondsAfterFinishIsIgnored]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testAddSecondsReplaysTheCountdown]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testAddSecondsReplaysTheCountdown]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testAddSecondsWhilePausedAndRemovingTime]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testAddSecondsWhilePausedAndRemovingTime]' passed (0.000 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testAddSecondsWhileRunning]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testAddSecondsWhileRunning]' passed (0.000 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testFinerHapticMap]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testFinerHapticMap]' passed (0.002 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testKilogramStep]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testKilogramStep]' passed (0.003 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testLastSyncedText]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testLastSyncedText]' passed (0.000 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testNextUpWalksTheDay]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testNextUpWalksTheDay]' passed (0.008 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testPhaseLengthResetsOnTheNextPhase]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testPhaseLengthResetsOnTheNextPhase]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testRestIsRecognised]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testRestIsRecognised]' passed (0.000 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testTomorrowSurvivesTheSyncedSlice]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testTomorrowSurvivesTheSyncedSlice]' passed (0.002 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testUpcomingPhaseEnds]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testUpcomingPhaseEnds]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testWatchItemsCarryLiftFields]' started.
+Test Case '-[EarnTheViewCoreTests.TimerAndWatchTests testWatchItemsCarryLiftFields]' passed (0.006 seconds).
+Test Suite 'TimerAndWatchTests' passed at 2026-12-24 12:51:57.065.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 0.026 (0.029) seconds
+Test Suite 'TrendsTests' started at 2026-12-24 12:51:57.065.
+Test Case '-[EarnTheViewCoreTests.TrendsTests testDayCompleteSummary]' started.
+Test Case '-[EarnTheViewCoreTests.TrendsTests testDayCompleteSummary]' passed (0.007 seconds).
+Test Case '-[EarnTheViewCoreTests.TrendsTests testLiftHistoryIsOldestFirstConvertedAndSkipsEmptyLogs]' started.
+Test Case '-[EarnTheViewCoreTests.TrendsTests testLiftHistoryIsOldestFirstConvertedAndSkipsEmptyLogs]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.TrendsTests testLiftNames]' started.
+Test Case '-[EarnTheViewCoreTests.TrendsTests testLiftNames]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.TrendsTests testRatingTrendNeedsThreePointsAndBreaksAtMissedWeeks]' started.
+Test Case '-[EarnTheViewCoreTests.TrendsTests testRatingTrendNeedsThreePointsAndBreaksAtMissedWeeks]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.TrendsTests testRatingTrendsReadTheCheckIns]' started.
+Test Case '-[EarnTheViewCoreTests.TrendsTests testRatingTrendsReadTheCheckIns]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.TrendsTests testWeekDoneFraction]' started.
+Test Case '-[EarnTheViewCoreTests.TrendsTests testWeekDoneFraction]' passed (0.016 seconds).
+Test Suite 'TrendsTests' passed at 2026-12-24 12:51:57.093.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.027 (0.028) seconds
+Test Suite 'WatchGlueTests' started at 2026-12-24 12:51:57.093.
+Test Case '-[EarnTheViewCoreTests.WatchGlueTests testAppCoreApplyRemote]' started.
+Test Case '-[EarnTheViewCoreTests.WatchGlueTests testAppCoreApplyRemote]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.WatchGlueTests testHapticCues]' started.
+Test Case '-[EarnTheViewCoreTests.WatchGlueTests testHapticCues]' passed (0.001 seconds).
+Test Suite 'WatchGlueTests' passed at 2026-12-24 12:51:57.095.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'WatchTodayTests' started at 2026-12-24 12:51:57.095.
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testEveryDayOfTheCycleBuildsCleanly]' started.
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testEveryDayOfTheCycleBuildsCleanly]' passed (0.425 seconds).
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testGymHeavyMonday]' started.
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testGymHeavyMonday]' passed (0.003 seconds).
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testRunDayThursdayHikeEasyWeekPreStart]' started.
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testRunDayThursdayHikeEasyWeekPreStart]' passed (0.010 seconds).
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testShortCue]' started.
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testShortCue]' passed (0.001 seconds).
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testSwaps]' started.
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testSwaps]' passed (0.005 seconds).
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testTickStateAndCounts]' started.
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testTickStateAndCounts]' passed (0.003 seconds).
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testWatchTickMatchesPhoneTick]' started.
+Test Case '-[EarnTheViewCoreTests.WatchTodayTests testWatchTickMatchesPhoneTick]' passed (0.006 seconds).
+Test Suite 'WatchTodayTests' passed at 2026-12-24 12:51:57.550.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.453 (0.455) seconds
+Test Suite 'WebExportTests' started at 2026-12-24 12:51:57.550.
+Test Case '-[EarnTheViewCoreTests.WebExportTests testWebExportImportsAndRoundTrips]' started.
+Test Case '-[EarnTheViewCoreTests.WebExportTests testWebExportImportsAndRoundTrips]' passed (0.002 seconds).
+Test Suite 'WebExportTests' passed at 2026-12-24 12:51:57.552.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'ZParityReportTests' started at 2026-12-24 12:51:57.552.
+Test Case '-[EarnTheViewCoreTests.ZParityReportTests testReport]' started.
+Test Case '-[EarnTheViewCoreTests.ZParityReportTests testReport]' passed (0.001 seconds).
+Test Suite 'ZParityReportTests' passed at 2026-12-24 12:51:57.553.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'EarnTheViewCorePackageTests.xctest' passed at 2026-12-24 12:51:57.554.
+	 Executed 87 tests, with 0 failures (0 unexpected) in 76.828 (76.858) seconds
+Test Suite 'All tests' passed at 2026-12-24 12:51:57.554.
+	 Executed 87 tests, with 0 failures (0 unexpected) in 76.828 (76.863) seconds
+full data 90490 B; envelope 8829 B; window 2026-12-21…2027-01-18
+PARITY TALLY: actionSteps=103, benchmarkDeltas=208, bootCases=4, checkInCases=13, days=2984, items=39058, liftHintCases=864, liftHints=490, sessions=6972, weekParams=952
+◇ Test run started.
+↳ Testing Library Version: 1902
+↳ Target Platform: x86_64-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
