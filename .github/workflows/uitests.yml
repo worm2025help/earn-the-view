@@ -26,7 +26,11 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[ui]')
     # Apple silicon by default, so both suites run. The repo variable MAC_UI_RUNNER overrides the runner; an Intel image
     # cannot grant UI automation, so there the Mac suite is skipped and only the iPhone suite runs.
-    runs-on: ${{ vars.MAC_UI_RUNNER || 'macos-15' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, macos-15]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
