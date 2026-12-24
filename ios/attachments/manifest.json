@@ -1,0 +1,77 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C0091C8-4F10-4E12-A666-843107D981CB",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "8B03B8C8-781B-4F79-9E36-73A25CBE6409.jpeg",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screenshot 2026-12-24 at 06.42.08 AM.jpeg",
+        "timestamp" : 1798094528.017
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testSetupSettings()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testSetupSettings"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C0091C8-4F10-4E12-A666-843107D981CB",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "087A1CA3-3947-4BD5-A828-9159C3B5984D",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.46.30 AM",
+        "timestamp" : 1798094790.631
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C0091C8-4F10-4E12-A666-843107D981CB",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "B029989F-C21A-4F47-A900-3E7DB0B164A8",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.46.00 AM",
+        "timestamp" : 1798094760.518
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C0091C8-4F10-4E12-A666-843107D981CB",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "D69F0C9F-8DEB-468C-B558-87A27878456E",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.45.54 AM",
+        "timestamp" : 1798094754.676
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C0091C8-4F10-4E12-A666-843107D981CB",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "473C54F7-A0CD-4A8B-8E66-7383C9E42634",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.45.39 AM",
+        "timestamp" : 1798094739.436
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C0091C8-4F10-4E12-A666-843107D981CB",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "684B5532-98EF-45C9-A0C4-B102468783FB",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-12-24 at 06.45.30 AM",
+        "timestamp" : 1798094730.79
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9C0091C8-4F10-4E12-A666-843107D981CB",
+        "deviceName" : "etv-ui",
+        "exportedFileName" : "3F223901-1D84-4192-BB44-CBF1A1874D11.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-12-24 at 06.43.22 AM.mp4",
+        "timestamp" : 1798094602.887
+      }
+    ],
+    "testIdentifier" : "iOSUITests/testWeekPlanCheckIn()",
+    "testIdentifierURL" : "test://com.apple.xcode/EarnTheView/iOSUITests/iOSUITests/testWeekPlanCheckIn"
+  }
+]
